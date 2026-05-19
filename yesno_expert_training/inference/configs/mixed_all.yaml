@@ -1,0 +1,24 @@
+# Mixed-all Yes/No expert inference config.
+
+domain: mixed_all
+
+# Use the merged model produced by yesno_expert_training/configs/mixed_all.yaml.
+# If you only kept the LoRA adapter, this may also point to:
+# /share/home/group5/workspace_egocross/output/yesno_experts_lora/mixed_all
+model_dir: /share/home/group5/workspace_egocross/output/yesno_experts_merged/mixed_all
+
+# Full EgoCross test JSON. This script does not filter by domain.
+input_json: /share/home/group5/workspace_egocross/EgoCross_test/egocross_testbed/test.json
+output_json: /share/home/group5/workspace_egocross/output/yesno_experts_test_eval/mixed_all_predictions.json
+
+# Match the mixed Yes/No training config.
+max_frames: 16
+detail_max_frames: 16
+text_prior: false
+score_mode: next-token
+save_details: true
+max_samples: 0
+
+# Candidate spelling must match training defaults.
+yes_candidates: Yes, Yes
+no_candidates: No, No

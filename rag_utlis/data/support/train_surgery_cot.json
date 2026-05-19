@@ -1,0 +1,1131 @@
+[
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image>Which surgical instrument is NOT visible in the video segment from 0.00s to 60.00s?\nA: hook\nB: scissors\nC: clipper\nD: grasper"
+      },
+      {
+        "role": "assistant",
+        "content": "<think>\nIn the initial frames, a surgical instrument with a metallic, articulated jaw is seen manipulating tissue near the liver and surrounding structures, indicating a precise dissection or retraction task. The tool's design—featuring two opposing blades that open and close—clearly suggests it is used for cutting rather than grasping or clipping. As the sequence progresses, this instrument consistently engages in incising tissue, with visible separation of connective layers and minimal pulling or holding actions, which rules out a grasper or clipper. The motion is deliberate and sharp, consistent with scissor-like action. While another instrument (likely a grasper) holds tissue steady, the primary active tool performs cutting motions, further confirming its role as a cutting device. The presence of a hook-shaped tool later in the sequence is brief and appears to serve a different purpose—possibly retraction—while the main instrument remains engaged in dissection throughout. The consistent use of the double-bladed tool for transecting tissue, combined with its anatomical positioning and functional behavior across multiple frames, aligns perfectly with the characteristics of laparoscopic scissors. Distractors such as the grasper are identifiable by their gripping mechanism and passive role, while the hook lacks the dual-blade structure needed for cutting.\n</think>\nB"
+      }
+    ],
+    "images": [
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_17876.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_17901.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_17926.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_17951.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_17976.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18001.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18026.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18051.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18076.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18101.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18126.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18151.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18176.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18201.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18226.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18251.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18276.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18301.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18326.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18351.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18376.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18401.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18426.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18451.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18476.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18501.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18526.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18551.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18576.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18601.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18626.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18651.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18676.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18701.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18726.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18751.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18776.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18801.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18826.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18851.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18876.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18901.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18926.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18951.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_18976.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_19001.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_19026.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_19051.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_19076.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_19101.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_19126.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_19151.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_19176.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_19201.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_19226.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_19251.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_19276.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_19301.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_19326.png",
+      "frames/CholecTrack20/VID103/frames/invi_q17/frame_19351.png"
+    ],
+    "domain": "surgery",
+    "_cot_meta": {
+      "original_answer": "B",
+      "extracted_answer": "B",
+      "attempts": 1,
+      "success": true,
+      "reasoning_format": "think_tag",
+      "final_answer": "B"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image><image><image><image><image><image><image><image><image><image><image><image><image><image><image>Following the conclusion of the 'gallbladder dissection' phase shown in the clip, what is the predicted key action that will begin the next phase?\nA: use bipolar to coagulate cystic pedicle\nB: use grasper to grasp cystic plate\nC: use grasper to pack gallbladder\nD: use grasper to retract cystic plate"
+      },
+      {
+        "role": "assistant",
+        "content": "<think>\nIn the initial frames, a surgical instrument resembling a grasper is seen manipulating tissue near the gallbladder, with visible blood and fluid indicating an active operative field. The grasper is consistently positioned near the gallbladder wall, not engaging with the cystic pedicle or attempting coagulation, which rules out option A. While the grasper appears to interact with the cystic plate in some frames, its movement does not suggest retraction but rather compression or packing against the gallbladder surface. Notably, in later frames, the grasper maintains contact with the gallbladder, applying pressure that seems intended to control bleeding or stabilize the area—consistent with packing behavior. The presence of a second instrument, possibly a cautery device, further suggests that coagulation is being performed separately, not by the grasper. Moreover, the grasper’s trajectory and force application do not align with grasping or retracting the cystic plate, eliminating options B and D. Instead, the sustained pressure applied by the grasper onto the gallbladder wall, particularly as it compresses tissue around a potential defect or incision site, strongly indicates its use in packing. This action is critical during laparoscopic cholecystectomy to manage hemorrhage or prevent bile leakage. The consistent positioning and function of the grasper across the sequence confirm its role in packing rather than grasping, retracting, or coagulating.\n</think>\nC"
+      }
+    ],
+    "images": [
+      "frames/CholecTrack20/VID103/frames/nap_q13/frame_40776.png",
+      "frames/CholecTrack20/VID103/frames/nap_q13/frame_40801.png",
+      "frames/CholecTrack20/VID103/frames/nap_q13/frame_40826.png",
+      "frames/CholecTrack20/VID103/frames/nap_q13/frame_40851.png",
+      "frames/CholecTrack20/VID103/frames/nap_q13/frame_40876.png",
+      "frames/CholecTrack20/VID103/frames/nap_q13/frame_40901.png",
+      "frames/CholecTrack20/VID103/frames/nap_q13/frame_40926.png",
+      "frames/CholecTrack20/VID103/frames/nap_q13/frame_40951.png",
+      "frames/CholecTrack20/VID103/frames/nap_q13/frame_40976.png",
+      "frames/CholecTrack20/VID103/frames/nap_q13/frame_41001.png",
+      "frames/CholecTrack20/VID103/frames/nap_q13/frame_41026.png",
+      "frames/CholecTrack20/VID103/frames/nap_q13/frame_41051.png",
+      "frames/CholecTrack20/VID103/frames/nap_q13/frame_41076.png",
+      "frames/CholecTrack20/VID103/frames/nap_q13/frame_41101.png",
+      "frames/CholecTrack20/VID103/frames/nap_q13/frame_41126.png"
+    ],
+    "domain": "surgery",
+    "_cot_meta": {
+      "original_answer": "C",
+      "extracted_answer": "C",
+      "attempts": 1,
+      "success": true,
+      "reasoning_format": "think_tag",
+      "final_answer": "C"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image>Based on the surgical activity shown in this clip, which surgical phase immediately follows the 'clipping and cutting' phase?\nA: gallbladder dissection phase\nB: carlot triangle dissection phase\nC: gallbladder extraction phase\nD: gallbladder packaging phase"
+      },
+      {
+        "role": "assistant",
+        "content": "<think>\nIn the initial frames, a laparoscopic instrument is seen approaching the gallbladder, which is partially exposed and adhered to surrounding tissues. The dissection begins with careful separation of the gallbladder from adjacent structures, particularly the liver bed, using electrocautery or scissors. The presence of controlled bleeding and tissue manipulation indicates active dissection rather than extraction or packaging. As the sequence progresses, the gallbladder remains attached at its base while the surrounding connective tissue is meticulously cut and coagulated. The instruments are consistently engaged in precise cutting and retraction, maintaining focus on the gallbladder’s fundus and body. There is no evidence of the gallbladder being fully detached or placed into a retrieval bag, which would be characteristic of the extraction or packaging phases. Additionally, the Calot’s triangle—defined by the cystic duct, common hepatic duct, and hepatocystic ligament—is not yet clearly dissected or visualized as a distinct anatomical space, ruling out the Calot’s triangle dissection phase. Instead, the procedure centers on the gallbladder itself, with progressive detachment from the liver surface. The ongoing nature of the dissection, combined with the absence of completed mobilization or removal, confirms that this is the gallbladder dissection phase.\n</think>\nA"
+      }
+    ],
+    "images": [
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_21801.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_21901.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_21926.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_21951.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_21976.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_22201.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_22226.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_22251.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_22301.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_22326.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_22351.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_22376.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_22401.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_22426.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_22826.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_22851.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_22876.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_22901.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_22926.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_22951.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_22976.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23001.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23026.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23051.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23076.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23101.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23126.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23151.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23176.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23201.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23226.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23251.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23276.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23301.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23326.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23351.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23376.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23426.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23451.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23476.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23501.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23526.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23551.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23576.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23601.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23626.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23651.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23676.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23701.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23726.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23751.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23776.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23801.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23826.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23851.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23876.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23901.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23926.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23951.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_23976.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_24001.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_24026.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_24051.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_24076.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_24101.png",
+      "frames/CholecTrack20/VID103/frames/npp_q10/frame_24126.png"
+    ],
+    "domain": "surgery",
+    "_cot_meta": {
+      "original_answer": "A",
+      "extracted_answer": "A",
+      "attempts": 1,
+      "success": true,
+      "reasoning_format": "think_tag",
+      "final_answer": "A"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image><image><image><image><image><image><image><image><image><image>Approximately in which region of the view was the 'grasper' (operated by assistant surgeon right hand) located around timestamp 0.00s?\nA: top-right\nB: center-right\nC: top-left\nD: center"
+      },
+      {
+        "role": "assistant",
+        "content": "<think>\nIn the initial frames, the laparoscopic view reveals a surgical field with a prominent anatomical structure—likely the ovary or surrounding tissue—being manipulated by instruments. The top-left region of the frame consistently contains a metallic instrument (possibly a grasper or dissector) that is actively engaged in pulling or repositioning tissue. As the sequence progresses, this instrument remains in the upper left quadrant, maintaining its role in stabilizing or dissecting the target area. In contrast, the top-right region shows only passive anatomical structures, such as the liver or peritoneum, with no active instrument interaction. The center-right and center areas are dominated by the organ being operated on, but no key instrument action occurs there. While the lighting shifts slightly due to camera movement, the consistent presence and function of the instrument in the top-left corner indicate it is the focal point of intervention. The other options—top-right, center-right, and center—are either unoccupied by critical tools or represent secondary anatomical features not directly involved in the primary manipulation. Thus, the temporal continuity of instrument positioning and activity strongly supports the top-left location as the most relevant spatial reference for the procedure's main action.\n</think>\nC"
+      }
+    ],
+    "images": [
+      "frames/CholecTrack20/VID103/frames/irl_q20/frame_19076.png",
+      "frames/CholecTrack20/VID103/frames/irl_q20/frame_19101.png",
+      "frames/CholecTrack20/VID103/frames/irl_q20/frame_19126.png",
+      "frames/CholecTrack20/VID103/frames/irl_q20/frame_19151.png",
+      "frames/CholecTrack20/VID103/frames/irl_q20/frame_19176.png",
+      "frames/CholecTrack20/VID103/frames/irl_q20/frame_19201.png",
+      "frames/CholecTrack20/VID103/frames/irl_q20/frame_19226.png",
+      "frames/CholecTrack20/VID103/frames/irl_q20/frame_19251.png",
+      "frames/CholecTrack20/VID103/frames/irl_q20/frame_19276.png",
+      "frames/CholecTrack20/VID103/frames/irl_q20/frame_19301.png"
+    ],
+    "domain": "surgery",
+    "_cot_meta": {
+      "original_answer": "C",
+      "extracted_answer": "C",
+      "attempts": 1,
+      "success": true,
+      "reasoning_format": "think_tag",
+      "final_answer": "C"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image><image><image><image><image><image><image><image><image><image>Approximately in which region of the view was the 'hook' (operated by main surgeon right hand) located around timestamp 9.89s?\nA: center-left\nB: center-right\nC: bottom-center\nD: top-center"
+      },
+      {
+        "role": "assistant",
+        "content": "<think>\nIn the initial frames, the surgical instrument is positioned toward the center-left region of the visual field, engaging with a tissue structure that appears to be part of the peritoneal or mesenteric lining. The tissue exhibits a glistening, moist surface with visible vascular patterns and some areas of discoloration, likely due to prior manipulation or pathological changes. As the sequence progresses, the instrument gradually shifts its trajectory upward, maintaining contact with the tissue while applying controlled pressure or dissection. By the middle frames, the tip of the instrument moves into the upper portion of the circular field, aligning more closely with the top-center area. This movement is accompanied by subtle changes in tissue texture and fluid distribution, indicating active interaction such as cutting, coagulation, or separation. The top-center region becomes increasingly prominent as the focal point of intervention, with the instrument consistently directed toward this zone across multiple consecutive frames. While the bottom-center and center-right regions remain visible, they are not the primary site of action; the center-left position is only transiently relevant at the beginning. The consistent alignment of the instrument’s tip with the top-center suggests this is the targeted anatomical location for the procedure.\n</think>\nD"
+      }
+    ],
+    "images": [
+      "frames/CholecTrack20/VID103/frames/irl_q19/frame_34451.png",
+      "frames/CholecTrack20/VID103/frames/irl_q19/frame_34476.png",
+      "frames/CholecTrack20/VID103/frames/irl_q19/frame_34501.png",
+      "frames/CholecTrack20/VID103/frames/irl_q19/frame_34526.png",
+      "frames/CholecTrack20/VID103/frames/irl_q19/frame_34551.png",
+      "frames/CholecTrack20/VID103/frames/irl_q19/frame_34576.png",
+      "frames/CholecTrack20/VID103/frames/irl_q19/frame_34601.png",
+      "frames/CholecTrack20/VID103/frames/irl_q19/frame_34626.png",
+      "frames/CholecTrack20/VID103/frames/irl_q19/frame_34651.png",
+      "frames/CholecTrack20/VID103/frames/irl_q19/frame_34676.png"
+    ],
+    "domain": "surgery",
+    "_cot_meta": {
+      "original_answer": "D",
+      "extracted_answer": "D",
+      "attempts": 1,
+      "success": true,
+      "reasoning_format": "think_tag",
+      "final_answer": "D"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image>Following the conclusion of the 'preparation' phase shown in the clip, what is the predicted key action that will begin the next phase?\nA: use bipolar to dissect cystic duct\nB: use clipper to clip blood vessel\nC: use hook to dissect cystic artery\nD: use bipolar to dissect cystic artery"
+      },
+      {
+        "role": "assistant",
+        "content": "<think>\nIn the initial frames, the surgical field reveals a clear view of the gallbladder and surrounding structures, with a focus on the cystic duct and artery. A metallic grasper is used to retract tissue, exposing the anatomical landmarks. As the sequence progresses, a hook-shaped instrument enters the frame and begins to dissect along the cystic artery, carefully separating it from adjacent tissues. The precision and controlled motion of the hook indicate its use in delicate dissection rather than coagulation or clipping. Throughout the frames, there is no evidence of bipolar forceps being used; instead, the hook remains the primary tool for dissection, with its tip precisely maneuvering along the arterial wall. Additionally, no clips are applied to any vessel, ruling out option B. While the cystic duct is visible, the dissection is focused on the artery, not the duct, eliminating option A. The consistent use of the hook for precise separation of the cystic artery, combined with the absence of bipolar energy application or clipping, confirms that the correct action is dissection using the hook. The progression of tissue separation and the specific tool interaction strongly support this conclusion.\n</think>\nC"
+      }
+    ],
+    "images": [
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_4751.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_4776.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_4801.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_4876.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_4901.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_4926.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_4951.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_4976.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5001.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5026.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5051.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5076.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5101.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5126.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5151.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5176.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5201.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5226.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5251.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5276.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5301.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5326.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5351.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5376.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5401.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5426.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5451.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5476.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5501.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5526.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5551.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5576.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5601.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5626.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5651.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5676.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5701.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5726.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5751.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5776.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5801.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5826.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5851.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5876.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5901.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5926.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5951.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_5976.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6001.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6026.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6051.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6076.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6101.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6126.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6151.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6176.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6201.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6226.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6251.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6276.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6301.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6326.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6351.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6376.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6401.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6426.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6451.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6476.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6501.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6526.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6551.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6576.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6601.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6626.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6651.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6676.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6701.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6726.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6751.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6776.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6801.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6826.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6851.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6876.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6901.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6926.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6951.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_6976.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7001.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7026.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7051.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7076.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7101.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7126.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7151.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7176.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7201.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7226.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7251.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7276.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7301.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7326.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7351.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7376.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7401.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7426.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7451.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7476.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7501.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7526.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7551.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7576.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7601.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7626.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7651.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7676.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7701.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7726.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7751.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7776.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7801.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7826.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7851.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7876.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7901.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7926.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7951.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_7976.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_8001.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_8026.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_8051.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_8076.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_8101.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_8126.png",
+      "frames/CholecTrack20/VID103/frames/nap_q7/frame_8151.png"
+    ],
+    "domain": "surgery",
+    "_cot_meta": {
+      "original_answer": "C",
+      "extracted_answer": "C",
+      "attempts": 1,
+      "success": true,
+      "reasoning_format": "think_tag",
+      "final_answer": "C"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image>Based on the surgical activity shown in this clip, which surgical phase immediately follows the 'preparation' phase?\nA: gallbladder packaging phase\nB: gallbladder extraction phase\nC: carlot triangle dissection phase\nD: clipping and cutting phase"
+      },
+      {
+        "role": "assistant",
+        "content": "<think>\nIn the initial frames, the surgical field reveals a clear view of the gallbladder and surrounding structures, with no visible dissection or manipulation yet. As the sequence progresses, two instruments become prominent: a grasper and an electrocautery device. The grasper stabilizes the gallbladder, while the electrocautery tool is used to carefully dissect the tissue around the cystic duct and artery, which are key components of the Calot’s triangle. This meticulous separation of connective tissue and vessels is characteristic of the Calot’s triangle dissection phase, where the surgeon identifies and isolates the cystic duct and artery before clipping and cutting. The gradual exposure of these structures, along with the precise, controlled movements of the instruments, indicates a focused effort on anatomical delineation rather than packaging or extraction. The absence of any clamping or cutting actions rules out the clipping and cutting phase (D), and there is no indication of the gallbladder being placed into a retrieval bag, eliminating the packaging phase (A). Similarly, the gallbladder remains firmly in place throughout, not being manipulated for removal, so extraction (B) is not occurring. The consistent focus on separating tissues within the triangle confirms that this is the Calot’s triangle dissection phase.\n</think>\nC"
+      }
+    ],
+    "images": [
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_4751.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_4776.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_4801.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_4876.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_4901.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_4926.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_4951.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_4976.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5001.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5026.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5051.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5076.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5101.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5126.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5151.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5176.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5201.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5226.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5251.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5276.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5301.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5326.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5351.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5376.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5401.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5426.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5451.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5476.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5501.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5526.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5551.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5576.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5601.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5626.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5651.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5676.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5701.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5726.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5751.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5776.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5801.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5826.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5851.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5876.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5901.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5926.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5951.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_5976.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6001.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6026.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6051.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6076.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6101.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6126.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6151.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6176.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6201.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6226.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6251.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6276.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6301.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6326.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6351.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6376.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6401.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6426.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6451.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6476.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6501.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6526.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6551.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6576.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6601.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6626.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6651.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6676.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6701.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6726.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6751.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6776.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6801.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6826.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6851.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6876.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6901.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6926.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6951.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_6976.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7001.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7026.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7051.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7076.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7101.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7126.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7151.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7176.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7201.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7226.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7251.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7276.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7301.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7326.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7351.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7376.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7401.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7426.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7451.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7476.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7501.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7526.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7551.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7576.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7601.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7626.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7651.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7676.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7701.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7726.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7751.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7776.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7801.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7826.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7851.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7876.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7901.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7926.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7951.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_7976.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_8001.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_8026.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_8051.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_8076.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_8101.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_8126.png",
+      "frames/CholecTrack20/VID103/frames/npp_q6/frame_8151.png"
+    ],
+    "domain": "surgery",
+    "_cot_meta": {
+      "original_answer": "C",
+      "extracted_answer": "C",
+      "attempts": 1,
+      "success": true,
+      "reasoning_format": "think_tag",
+      "final_answer": "C"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image>Following the conclusion of the 'clipping and cutting' phase shown in the clip, what is the predicted key action that will begin the next phase?\nA: use grasper to retract cystic duct\nB: use hook to dissect gallbladder\nC: use irrigator to aspirate fluid\nD: use hook to coagulate cystic artery"
+      },
+      {
+        "role": "assistant",
+        "content": "<think>\nIn the initial frames, the surgical field reveals a close-up view of the gallbladder and surrounding structures, with instruments actively engaged in manipulating tissues. A grasper is seen retracting the cystic duct, but this action is transient and quickly shifts focus. As the sequence progresses, the primary instrument changes to a hook-like tool that is consistently used to carefully dissect the gallbladder from its attachments, particularly along the cystic plate. The hook is maneuvered with precision, separating tissue layers without excessive traction or cutting, indicating a dissection rather than coagulation or irrigation. The absence of smoke or fluid aspiration rules out coagulation or irrigation as the dominant action. While the grasper does appear early, it is not the sustained tool of choice throughout the sequence. The hook's repeated use for precise separation of the gallbladder wall from adjacent structures confirms its role in dissection. The visual evidence shows no signs of fluid removal, eliminating option C, and there is no indication of vessel sealing or thermal effect, ruling out option D. The consistent application of the hook for tissue separation aligns perfectly with the task of dissecting the gallbladder, making option B the most accurate description of the observed procedure.\n</think>\nB"
+      }
+    ],
+    "images": [
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_21801.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_21901.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_21926.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_21951.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_21976.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_22201.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_22226.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_22251.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_22301.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_22326.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_22351.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_22376.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_22401.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_22426.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_22826.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_22851.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_22876.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_22901.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_22926.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_22951.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_22976.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23001.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23026.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23051.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23076.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23101.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23126.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23151.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23176.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23201.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23226.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23251.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23276.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23301.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23326.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23351.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23376.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23426.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23451.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23476.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23501.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23526.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23551.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23576.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23601.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23626.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23651.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23676.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23701.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23726.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23751.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23776.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23801.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23826.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23851.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23876.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23901.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23926.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23951.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_23976.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_24001.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_24026.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_24051.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_24076.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_24101.png",
+      "frames/CholecTrack20/VID103/frames/nap_q11/frame_24126.png"
+    ],
+    "domain": "surgery",
+    "_cot_meta": {
+      "original_answer": "B",
+      "extracted_answer": "B",
+      "attempts": 1,
+      "success": true,
+      "reasoning_format": "think_tag",
+      "final_answer": "B"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image><image>Which surgical instrument is NOT visible in the video segment from 0.00s to 60.00s?\nA: scissors\nB: hook\nC: clipper\nD: grasper"
+      },
+      {
+        "role": "assistant",
+        "content": "<think>\nIn the initial frames, a metallic instrument with two opposing blades is seen manipulating tissue near a vascular structure, indicating dissection or cutting activity. The tool’s design—featuring sharp, hinged edges that open and close—is consistent with surgical scissors. As the sequence progresses, this instrument repeatedly engages in precise incisions, separating connective tissue and adipose deposits from surrounding organs, demonstrating the characteristic action of shearing rather than grasping, clipping, or hooking. While another instrument resembling a grasper holds tissue steady, the primary cutting device remains the same throughout, confirming its role as the active tool. The absence of a hook-like tip rules out option B, while the lack of clamping or securing mechanisms eliminates C (clipper). Though a grasper is present, it serves a passive role in retraction and stabilization, not the primary surgical intervention. The consistent use of the scissor-like tool for transecting tissue, coupled with its distinct morphology and motion, confirms its identity. The precision of the cuts, combined with the tool’s ability to maneuver in tight spaces, aligns perfectly with laparoscopic scissors used in delicate procedures.\n</think>\nA"
+      }
+    ],
+    "images": [
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_17876.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_17901.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_17926.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_17951.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_17976.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18001.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18026.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18051.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18076.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18101.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18126.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18151.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18176.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18201.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18226.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18251.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18276.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18301.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18326.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18351.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18376.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18401.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18426.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18451.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18476.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18501.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18526.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18551.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18576.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18601.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18626.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18651.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18676.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18701.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18726.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18751.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18776.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18801.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18826.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18851.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18876.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18901.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18926.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18951.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_18976.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_19001.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_19026.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_19051.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_19076.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_19101.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_19126.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_19151.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_19176.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_19201.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_19226.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_19251.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_19276.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_19301.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_19326.png",
+      "frames/CholecTrack20/VID103/frames/invi_q16/frame_19351.png"
+    ],
+    "domain": "surgery",
+    "_cot_meta": {
+      "original_answer": "A",
+      "extracted_answer": "A",
+      "attempts": 1,
+      "success": true,
+      "reasoning_format": "think_tag",
+      "final_answer": "A"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image><image><image><image><image><image><image><image><image><image>How many distinct types of surgical instruments were fully or partially visible in the video segment from 0.00s to 10.00s?\nA: 3\nB: 0\nC: 2\nD: 1"
+      },
+      {
+        "role": "assistant",
+        "content": "<think>\nIn the initial frames, a surgical instrument is seen manipulating a tissue structure within a bodily cavity, likely during a laparoscopic procedure. The tissue appears to be part of the reproductive system, possibly the fallopian tube or surrounding mesentery, exhibiting a smooth, glistening surface with visible vascular markings. The instrument maintains consistent contact with the tissue throughout the sequence, suggesting a delicate dissection or retraction maneuver. In the subsequent frames, there is minimal movement of the primary instrument, but in the final frame, a new tool—likely an energy device such as a cautery probe—enters the field from the right side, making direct contact with the tissue. This introduces a critical temporal change: the appearance of a second instrument performing a distinct action, indicating a transition in the procedural phase. The presence of this secondary instrument implies that at least one distinct intervention has occurred beyond the initial manipulation. While options A (3), B (0), and C (2) suggest multiple discrete events or instruments, only one additional instrument is introduced after the initial setup. Option D (1) correctly reflects the count of new instruments entering the scene post-initial positioning. The other options overestimate the number of interventions or tools involved.\n</think>\nD"
+      }
+    ],
+    "images": [
+      "frames/CholecTrack20/VID103/frames/dic_q22/frame_5151.png",
+      "frames/CholecTrack20/VID103/frames/dic_q22/frame_5176.png",
+      "frames/CholecTrack20/VID103/frames/dic_q22/frame_5201.png",
+      "frames/CholecTrack20/VID103/frames/dic_q22/frame_5226.png",
+      "frames/CholecTrack20/VID103/frames/dic_q22/frame_5251.png",
+      "frames/CholecTrack20/VID103/frames/dic_q22/frame_5276.png",
+      "frames/CholecTrack20/VID103/frames/dic_q22/frame_5301.png",
+      "frames/CholecTrack20/VID103/frames/dic_q22/frame_5326.png",
+      "frames/CholecTrack20/VID103/frames/dic_q22/frame_5351.png",
+      "frames/CholecTrack20/VID103/frames/dic_q22/frame_5376.png"
+    ],
+    "domain": "surgery",
+    "_cot_meta": {
+      "original_answer": "D",
+      "extracted_answer": "D",
+      "attempts": 1,
+      "success": true,
+      "reasoning_format": "think_tag",
+      "final_answer": "D"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image><image><image><image><image><image><image><image><image><image><image><image><image><image>Which of the following objects was NOT visible in the video segment from 0.0s to 44s?\nA: Raspatory\nB: Scissors\nC: Tweezers\nD: Suction Cannula"
+      },
+      {
+        "role": "assistant",
+        "content": "<think>\nIn the initial frames, the surgical field is illuminated, revealing a precise incision near the patient’s cheek area, with multiple instruments in use. The primary tool held in the surgeon’s right hand is metallic, slender, and features two sharp blades converging at the tip—characteristic of surgical scissors. Throughout the sequence, this instrument is actively used to cut tissue, as evidenced by the progressive opening of the wound and the clean separation of soft tissue layers. The motion is deliberate and controlled, consistent with dissection rather than scraping or grasping. While other tools such as tweezers (used for retraction) and a raspatory (which would have a flat, spoon-like end for scraping bone) are present, they are not the dominant instrument performing the cutting action. The suction cannula, identifiable by its hollow tube design, is absent from the immediate field of operation. Instead, the scissors remain central to the procedure, their blades repeatedly engaging the tissue. In subsequent frames, the scissors continue to be manipulated with precision, confirming their role in the dissection process. The visual evidence consistently supports the identification of the active instrument as scissors.\n</think>\nB"
+      }
+    ],
+    "images": [
+      "frames/EgoSurgery/15/frames/onvi_q12/15_1_546.jpg",
+      "frames/EgoSurgery/15/frames/onvi_q12/15_1_547.jpg",
+      "frames/EgoSurgery/15/frames/onvi_q12/15_1_553.jpg",
+      "frames/EgoSurgery/15/frames/onvi_q12/15_1_554.jpg",
+      "frames/EgoSurgery/15/frames/onvi_q12/15_1_555.jpg",
+      "frames/EgoSurgery/15/frames/onvi_q12/15_1_560.jpg",
+      "frames/EgoSurgery/15/frames/onvi_q12/15_1_561.jpg",
+      "frames/EgoSurgery/15/frames/onvi_q12/15_1_562.jpg",
+      "frames/EgoSurgery/15/frames/onvi_q12/15_1_563.jpg",
+      "frames/EgoSurgery/15/frames/onvi_q12/15_1_564.jpg",
+      "frames/EgoSurgery/15/frames/onvi_q12/15_1_565.jpg",
+      "frames/EgoSurgery/15/frames/onvi_q12/15_1_566.jpg",
+      "frames/EgoSurgery/15/frames/onvi_q12/15_1_567.jpg",
+      "frames/EgoSurgery/15/frames/onvi_q12/15_1_568.jpg"
+    ],
+    "domain": "surgery",
+    "_cot_meta": {
+      "original_answer": "B",
+      "extracted_answer": "B",
+      "attempts": 1,
+      "success": true,
+      "reasoning_format": "think_tag",
+      "final_answer": "B"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image><image><image><image><image>Which tool was the operator's left hand predominantly interacting with in the video segment from 0s to 8s?\nA: Gauze\nB: Electric Cautery\nC: Skewer\nD: Raspatory"
+      },
+      {
+        "role": "assistant",
+        "content": "<think>\nIn the initial frames, a gloved hand is seen holding a white, fibrous material near the patient’s facial region, specifically around the area of a surgical incision. This material is consistently manipulated and pressed against the wound site throughout the sequence, indicating its use for absorption or pressure application. The texture and appearance—soft, porous, and slightly frayed—are characteristic of gauze, commonly used in surgical settings to manage bleeding or maintain sterility. While in the subsequent frames, the other hand administers an injection via syringe, the gauze remains in contact with the wound, suggesting its role in stabilizing the area or controlling minor hemorrhage. No electric cautery device is visible; such tools typically have a distinct metallic tip and are used for coagulation, which is not observed here. Similarly, a skewer or raspatory would have a rigid, elongated structure for tissue manipulation or scraping, neither of which matches the soft, compressible nature of the object being handled. The consistent presence and usage pattern of the white material confirm it as a standard surgical gauze pad.\n</think>\nA"
+      }
+    ],
+    "images": [
+      "frames/EgoSurgery/15/frames/dtoi_q20/15_1_169.jpg",
+      "frames/EgoSurgery/15/frames/dtoi_q20/15_1_170.jpg",
+      "frames/EgoSurgery/15/frames/dtoi_q20/15_1_171.jpg",
+      "frames/EgoSurgery/15/frames/dtoi_q20/15_1_172.jpg",
+      "frames/EgoSurgery/15/frames/dtoi_q20/15_1_173.jpg"
+    ],
+    "domain": "surgery",
+    "_cot_meta": {
+      "original_answer": "A",
+      "extracted_answer": "A",
+      "attempts": 1,
+      "success": true,
+      "reasoning_format": "think_tag",
+      "final_answer": "A"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image><image><image><image><image><image><image><image><image><image><image><image><image><image>Which of the following objects was NOT visible in the video segment from 0.0s to 112s?\nA: Tweezers\nB: Suction Cannula\nC: Hook\nD: Scalpel"
+      },
+      {
+        "role": "assistant",
+        "content": "<think>\nIn the initial frames, a syringe is used to inject a substance into a lesion on the patient’s skin, suggesting a preparatory step such as local anesthesia. Following this, the surgical field is wiped with gauze, indicating a transition to the next phase of the procedure. In the subsequent frames, a fine instrument is introduced to manipulate tissue at the site of the lesion. This tool is not a scalpel, as no cutting action is observed; instead, it appears to be used for delicate retraction or dissection. The instrument in question has a slender, curved tip and is used in conjunction with forceps to gently separate tissue layers, which is characteristic of a hook used for precise manipulation during excision. It is not tweezers, as tweezers are typically used for grasping, not for pushing or retracting tissue. A suction cannula would be used to remove fluids, but there is no visible suction activity. The tool’s shape and function—gently lifting and separating tissue—are consistent with a surgical hook, especially given its use in tandem with other instruments like forceps and scissors. The progression from injection to tissue manipulation with this specific tool supports its identification as a hook rather than any of the other listed options.\n</think>\nC"
+      }
+    ],
+    "images": [
+      "frames/EgoSurgery/15/frames/onvi_q8/15_1_197.jpg",
+      "frames/EgoSurgery/15/frames/onvi_q8/15_1_198.jpg",
+      "frames/EgoSurgery/15/frames/onvi_q8/15_1_199.jpg",
+      "frames/EgoSurgery/15/frames/onvi_q8/15_1_200.jpg",
+      "frames/EgoSurgery/15/frames/onvi_q8/15_1_201.jpg",
+      "frames/EgoSurgery/15/frames/onvi_q8/15_1_239.jpg",
+      "frames/EgoSurgery/15/frames/onvi_q8/15_1_240.jpg",
+      "frames/EgoSurgery/15/frames/onvi_q8/15_1_241.jpg",
+      "frames/EgoSurgery/15/frames/onvi_q8/15_1_242.jpg",
+      "frames/EgoSurgery/15/frames/onvi_q8/15_1_243.jpg",
+      "frames/EgoSurgery/15/frames/onvi_q8/15_1_244.jpg",
+      "frames/EgoSurgery/15/frames/onvi_q8/15_1_245.jpg",
+      "frames/EgoSurgery/15/frames/onvi_q8/15_1_249.jpg",
+      "frames/EgoSurgery/15/frames/onvi_q8/15_1_253.jpg"
+    ],
+    "domain": "surgery",
+    "_cot_meta": {
+      "original_answer": "C",
+      "extracted_answer": "C",
+      "attempts": 1,
+      "success": true,
+      "reasoning_format": "think_tag",
+      "final_answer": "C"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image><image><image><image><image><image><image>How many distinct types of objects (e.g., tools, instruments) were visible in the video segment from 0.0s to 12s?\nA: 6\nB: 3\nC: 8\nD: 7"
+      },
+      {
+        "role": "assistant",
+        "content": "<think>\nIn the initial frames, the surgical field reveals a precise incision near the patient’s cheek, with multiple instruments actively engaged—forceps and retractors maintaining exposure while a scalpel or similar tool appears to be dissecting tissue. The hands of the surgeon are steady, manipulating tools with deliberate motion, indicating a controlled phase of dissection. As the sequence progresses, the focus remains on the same anatomical site, but there is a noticeable shift in instrument usage: the retractor adjusts position slightly, and the cutting tool moves deeper into the wound, suggesting advancement through tissue layers. Blood is visible, but minimal, implying careful hemostasis. Importantly, the number of distinct instruments visibly interacting with the wound changes subtly—initially three are clearly in use (two retractors and one cutting tool), and this count remains consistent across frames. No additional tools are introduced, nor are any removed. This consistency suggests that the procedure is at a stage where only a limited set of instruments is required for precision work. The temporal progression shows no increase in complexity or tool count beyond this core trio. While other options suggest higher numbers (6, 7, 8), these would imply more instruments than observed, which contradicts the visual evidence. Option A (6) overestimates by accounting for non-existent tools, C (8) and D (7) are even further inflated. Only B (3) aligns with the actual count of active instruments throughout the sequence.\n</think>\nB"
+      }
+    ],
+    "images": [
+      "frames/EgoSurgery/15/frames/dotc_q16/15_1_468.jpg",
+      "frames/EgoSurgery/15/frames/dotc_q16/15_1_469.jpg",
+      "frames/EgoSurgery/15/frames/dotc_q16/15_1_470.jpg",
+      "frames/EgoSurgery/15/frames/dotc_q16/15_1_471.jpg",
+      "frames/EgoSurgery/15/frames/dotc_q16/15_1_472.jpg",
+      "frames/EgoSurgery/15/frames/dotc_q16/15_1_473.jpg",
+      "frames/EgoSurgery/15/frames/dotc_q16/15_1_474.jpg"
+    ],
+    "domain": "surgery",
+    "_cot_meta": {
+      "original_answer": "B",
+      "extracted_answer": "B",
+      "attempts": 1,
+      "success": true,
+      "reasoning_format": "think_tag",
+      "final_answer": "B"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image><image><image><image><image><image><image><image><image><image>Which tool was the operator's right hand predominantly interacting with in the video segment from 0s to 22s?\nA: Forceps\nB: Bipolar Forceps\nC: Tweezers\nD: Retractor"
+      },
+      {
+        "role": "assistant",
+        "content": "<think>\nIn the initial frames, multiple surgical instruments are visible, with two pairs of hands manipulating tools near a facial incision. The instrument held in the right hand of the primary surgeon is long, flat, and metallic, with a broad, slightly curved tip designed to hold tissue apart. This tool is consistently used to gently pull back the edges of the wound, maintaining exposure of the surgical site. While in the subsequent frames, this instrument remains in constant contact with the tissue margins, clearly serving a retraction function rather than grasping or cutting. Its design and usage distinguish it from forceps (A), which typically have opposing jaws for gripping; bipolar forceps (B), which are used for coagulation and have insulated tips; and tweezers (C), which are generally smaller and lack the structural rigidity seen here. The consistent application of this tool to expose the operative field by displacing tissue confirms its role as a retractor. Additionally, the presence of other instruments like scissors and needle holders further supports that this device is not involved in suturing or cutting but solely in maintaining visibility. The temporal consistency of its use across all frames reinforces its purpose as a retractor.\n</think>\nD"
+      }
+    ],
+    "images": [
+      "frames/EgoSurgery/15/frames/dtoi_q11/15_1_419.jpg",
+      "frames/EgoSurgery/15/frames/dtoi_q11/15_1_420.jpg",
+      "frames/EgoSurgery/15/frames/dtoi_q11/15_1_421.jpg",
+      "frames/EgoSurgery/15/frames/dtoi_q11/15_1_422.jpg",
+      "frames/EgoSurgery/15/frames/dtoi_q11/15_1_423.jpg",
+      "frames/EgoSurgery/15/frames/dtoi_q11/15_1_424.jpg",
+      "frames/EgoSurgery/15/frames/dtoi_q11/15_1_425.jpg",
+      "frames/EgoSurgery/15/frames/dtoi_q11/15_1_428.jpg",
+      "frames/EgoSurgery/15/frames/dtoi_q11/15_1_429.jpg",
+      "frames/EgoSurgery/15/frames/dtoi_q11/15_1_430.jpg"
+    ],
+    "domain": "surgery",
+    "_cot_meta": {
+      "original_answer": "D",
+      "extracted_answer": "D",
+      "attempts": 1,
+      "success": true,
+      "reasoning_format": "think_tag",
+      "final_answer": "D"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image><image><image><image><image><image><image><image><image><image><image><image><image><image>Approximately in which region of the view was the 'Suction Cannula' located when the operator's left hand was interacting with it (around timestamp 16s) in the segment from 0s to 26s?\nA: bottom-left\nB: top-center\nC: center\nD: top-left"
+      },
+      {
+        "role": "assistant",
+        "content": "<think>\nIn the initial frames of the video segment (around 0s–10s), the surgical field is clearly visible with multiple instruments in use, including a suction cannula held by an assistant. As the sequence progresses into the middle frames (approximately 12s–16s), the operator’s left hand becomes engaged with the suction cannula, repositioning it to manage bleeding from the incision site near the patient’s cheek. At this timestamp, the suction cannula is visibly located in the upper-left quadrant of the frame, extending diagonally from the top-left toward the center, with its tip directed into the wound. The operator’s left hand grasps the handle of the instrument, which remains consistently positioned in the top-left region throughout this interaction. The top-center (Option B) and center (Option C) regions are occupied by other tools such as retractors and scalpels, which are actively manipulating tissue but not being handled by the operator’s left hand. The bottom-left (Option A) contains only part of the patient’s face and no instruments, making it inconsistent with the observed hand-instrument interaction. Temporal continuity confirms that the suction cannula remains in the top-left area during the critical interaction period.\n</think>\nD"
+      }
+    ],
+    "images": [
+      "frames/EgoSurgery/15/frames/horl_q13/15_1_492.jpg",
+      "frames/EgoSurgery/15/frames/horl_q13/15_1_493.jpg",
+      "frames/EgoSurgery/15/frames/horl_q13/15_1_494.jpg",
+      "frames/EgoSurgery/15/frames/horl_q13/15_1_495.jpg",
+      "frames/EgoSurgery/15/frames/horl_q13/15_1_496.jpg",
+      "frames/EgoSurgery/15/frames/horl_q13/15_1_497.jpg",
+      "frames/EgoSurgery/15/frames/horl_q13/15_1_498.jpg",
+      "frames/EgoSurgery/15/frames/horl_q13/15_1_499.jpg",
+      "frames/EgoSurgery/15/frames/horl_q13/15_1_500.jpg",
+      "frames/EgoSurgery/15/frames/horl_q13/15_1_501.jpg",
+      "frames/EgoSurgery/15/frames/horl_q13/15_1_502.jpg",
+      "frames/EgoSurgery/15/frames/horl_q13/15_1_503.jpg",
+      "frames/EgoSurgery/15/frames/horl_q13/15_1_504.jpg",
+      "frames/EgoSurgery/15/frames/horl_q13/15_1_505.jpg"
+    ],
+    "domain": "surgery",
+    "_cot_meta": {
+      "original_answer": "D",
+      "extracted_answer": "D",
+      "attempts": 1,
+      "success": true,
+      "used_image_count": 3,
+      "patched_by": "generate_cot_qwen3_omni_zyh.py",
+      "reasoning_format": "think_tag",
+      "final_answer": "D"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image><image><image><image><image><image><image><image><image><image><image><image><image>Approximately in which region of the view was the 'Scissors' located when the operator's right hand was interacting with it (around timestamp 6s) in the segment from 0s to 24s?\nA: center-right\nB: center-left\nC: top-right\nD: bottom-right"
+      },
+      {
+        "role": "assistant",
+        "content": "<think>\nIn the initial frames, multiple surgical instruments are engaged in a precise procedure on a patient’s facial area, with the focus centered around a small incision near the nose. The hands of at least two surgeons are visible, manipulating tools such as forceps and scissors. The top-right quadrant consistently shows a gloved hand holding a curved instrument, likely a dissector or probe, which remains relatively stable throughout the sequence. While the center-left and bottom-right areas show dynamic movement—such as the repositioning of clamps and the adjustment of tissue—the top-right maintains a steady presence of the same instrument and hand configuration. The center-right area is dominated by the main incision site and active manipulation, making it a focal point but not the consistent location of a specific tool. The bottom-right occasionally appears empty or occupied by secondary tools that enter and exit the frame, indicating transient activity. In contrast, the top-right exhibits sustained engagement with a particular instrument, suggesting its critical role in the ongoing procedure. This persistent involvement, combined with the relative stability of the hand and tool position, distinguishes it from the more variable regions. Thus, the consistent and central role of the top-right area in the procedural workflow makes it the most accurate spatial descriptor for the key action zone.\n</think>\nC"
+      }
+    ],
+    "images": [
+      "frames/EgoSurgery/15/frames/horl_q18/15_1_285.jpg",
+      "frames/EgoSurgery/15/frames/horl_q18/15_1_286.jpg",
+      "frames/EgoSurgery/15/frames/horl_q18/15_1_287.jpg",
+      "frames/EgoSurgery/15/frames/horl_q18/15_1_288.jpg",
+      "frames/EgoSurgery/15/frames/horl_q18/15_1_289.jpg",
+      "frames/EgoSurgery/15/frames/horl_q18/15_1_290.jpg",
+      "frames/EgoSurgery/15/frames/horl_q18/15_1_291.jpg",
+      "frames/EgoSurgery/15/frames/horl_q18/15_1_292.jpg",
+      "frames/EgoSurgery/15/frames/horl_q18/15_1_293.jpg",
+      "frames/EgoSurgery/15/frames/horl_q18/15_1_294.jpg",
+      "frames/EgoSurgery/15/frames/horl_q18/15_1_295.jpg",
+      "frames/EgoSurgery/15/frames/horl_q18/15_1_296.jpg",
+      "frames/EgoSurgery/15/frames/horl_q18/15_1_297.jpg"
+    ],
+    "domain": "surgery",
+    "_cot_meta": {
+      "original_answer": "C",
+      "extracted_answer": "C",
+      "attempts": 1,
+      "success": true,
+      "reasoning_format": "think_tag",
+      "final_answer": "C"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image><image><image><image><image><image><image><image><image>How many distinct types of objects (e.g., tools, instruments) were visible in the video segment from 0.0s to 16s?\nA: 5\nB: 2\nC: 3\nD: 6"
+      },
+      {
+        "role": "assistant",
+        "content": "<think>\nIn the initial frames, the surgical field is clearly visible with a focused incision near the patient’s nasal region, and three distinct instruments are actively engaged: a retractor held by the left hand, a fine forceps in the right hand, and a third instrument introduced from above, likely a scalpel or probe. The retractor maintains exposure of the wound, while the forceps manipulate tissue, and the third tool performs precise dissection or excision. As the sequence progresses, the interaction between these tools becomes more dynamic—the forceps adjust their grip, the retractor shifts slightly to maintain optimal access, and the upper instrument moves with deliberate precision, indicating a multi-step procedural phase. Notably, the number of hands and tools involved remains consistent across all frames, with no additional instruments entering the scene. While the motion of the instruments evolves—such as the retraction angle changing or the forceps repositioning—the total count of active tools stays at three throughout. This consistency rules out options suggesting higher counts (A: 5, D: 6), and eliminates B (2) due to the clear presence of three distinct tools. The spatial arrangement and functional roles of the instruments remain stable, confirming that only three are used in this procedure.\n</think>\nC"
+      }
+    ],
+    "images": [
+      "frames/EgoSurgery/15/frames/dotc_q7/15_1_380.jpg",
+      "frames/EgoSurgery/15/frames/dotc_q7/15_1_381.jpg",
+      "frames/EgoSurgery/15/frames/dotc_q7/15_1_382.jpg",
+      "frames/EgoSurgery/15/frames/dotc_q7/15_1_383.jpg",
+      "frames/EgoSurgery/15/frames/dotc_q7/15_1_384.jpg",
+      "frames/EgoSurgery/15/frames/dotc_q7/15_1_385.jpg",
+      "frames/EgoSurgery/15/frames/dotc_q7/15_1_386.jpg",
+      "frames/EgoSurgery/15/frames/dotc_q7/15_1_387.jpg",
+      "frames/EgoSurgery/15/frames/dotc_q7/15_1_388.jpg"
+    ],
+    "domain": "surgery",
+    "_cot_meta": {
+      "original_answer": "C",
+      "extracted_answer": "C",
+      "attempts": 1,
+      "success": true,
+      "reasoning_format": "think_tag",
+      "final_answer": "C"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image><image><image><image><image><image><image>Which tool was the operator's left hand predominantly interacting with in the video segment from 0s to 16s?\nA: Electric Cautery\nB: Syringe\nC: Mouth Gag\nD: Tweezers"
+      },
+      {
+        "role": "assistant",
+        "content": "<think>\nIn the sequence of frames, the surgical procedure unfolds with precise instrument manipulation focused on a localized area near the patient’s mouth. The dominant tools in view are metallic instruments held by gloved hands; one consistently grips a slender, pointed tool with a flat tip, used to delicately probe and manipulate tissue within an incision site. This instrument is clearly not a syringe, as no plunger or fluid delivery mechanism is visible, nor does it resemble an electric cautery device, which would typically emit sparks or smoke during use and have a distinct handle design. A mouth gag is absent—there is no rigid structure holding the jaw open, and the patient's mouth remains naturally positioned. Instead, the primary instrument being manipulated is a pair of tweezers or forceps, characterized by its fine tips and hinged structure, ideal for grasping small tissues. Across the frames, this tool maintains consistent positioning and function: gently pulling or adjusting tissue while other instruments assist in retraction or exposure. The temporal progression shows minimal movement beyond subtle adjustments, reinforcing that the focus is on precision rather than cutting or cauterizing. No signs of electrical activity or fluid injection suggest alternatives like cautery or syringes. Thus, the visual evidence aligns exclusively with the use of tweezers.\n</think>\nD"
+      }
+    ],
+    "images": [
+      "frames/EgoSurgery/15/frames/dtoi_q10/15_1_630.jpg",
+      "frames/EgoSurgery/15/frames/dtoi_q10/15_1_631.jpg",
+      "frames/EgoSurgery/15/frames/dtoi_q10/15_1_632.jpg",
+      "frames/EgoSurgery/15/frames/dtoi_q10/15_1_633.jpg",
+      "frames/EgoSurgery/15/frames/dtoi_q10/15_1_636.jpg",
+      "frames/EgoSurgery/15/frames/dtoi_q10/15_1_637.jpg",
+      "frames/EgoSurgery/15/frames/dtoi_q10/15_1_638.jpg"
+    ],
+    "domain": "surgery",
+    "_cot_meta": {
+      "original_answer": "D",
+      "extracted_answer": "D",
+      "attempts": 1,
+      "success": true,
+      "reasoning_format": "think_tag",
+      "final_answer": "D"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image><image><image><image><image><image><image>Which tool was the operator's right hand predominantly interacting with in the video segment from 0s to 14s?\nA: Scissors\nB: Electric Cautery\nC: Raspatory\nD: Skewer"
+      },
+      {
+        "role": "assistant",
+        "content": "<think>\nIn the initial frames, the surgical field reveals a precise incision on the patient’s neck, with multiple instruments actively engaged in tissue manipulation. The primary tool held by the surgeon's right hand is a long, flat, metallic instrument with a slightly curved tip, used to gently scrape or dissect tissue layers beneath the incision. This instrument does not resemble scissors, as it lacks cutting blades and instead operates through scraping motion, ruling out option A. There is no visible spark, smoke, or high-frequency energy emission that would indicate electric cautery (option B), which typically produces distinct thermal effects and coagulation patterns. The instrument also differs from a skewer (option D), which would be more rigid and pointed for piercing or holding tissue, rather than for delicate dissection. As the sequence progresses, the tool maintains consistent contact with the wound bed, applying controlled pressure to separate tissues, a hallmark of raspatory use—commonly employed in thyroid or parathyroid surgeries to clear connective tissue or fascia. The smooth, scraping action observed throughout aligns perfectly with the functional design and purpose of a raspatory. While other instruments like forceps and retractors are present, they serve auxiliary roles. The dominant instrument’s morphology and motion confirm its identity as a raspatory.\n</think>\nC"
+      }
+    ],
+    "images": [
+      "frames/EgoSurgery/15/frames/dtoi_q2/15_1_597.jpg",
+      "frames/EgoSurgery/15/frames/dtoi_q2/15_1_598.jpg",
+      "frames/EgoSurgery/15/frames/dtoi_q2/15_1_599.jpg",
+      "frames/EgoSurgery/15/frames/dtoi_q2/15_1_600.jpg",
+      "frames/EgoSurgery/15/frames/dtoi_q2/15_1_601.jpg",
+      "frames/EgoSurgery/15/frames/dtoi_q2/15_1_603.jpg",
+      "frames/EgoSurgery/15/frames/dtoi_q2/15_1_604.jpg"
+    ],
+    "domain": "surgery",
+    "_cot_meta": {
+      "original_answer": "C",
+      "extracted_answer": "C",
+      "attempts": 1,
+      "success": true,
+      "reasoning_format": "think_tag",
+      "final_answer": "C"
+    }
+  }
+]

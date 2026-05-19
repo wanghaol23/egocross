@@ -1,0 +1,60 @@
+# Per-domain Yes/No listwise LoRA config: industry
+
+domain: industry
+
+# Source model and data.
+model_name_or_path: /share/home/group5/workspace_egocross/output/yesno_experts_merged/mixed_all 
+#/share/home/group5/workspace_egocross/output/merged_qwen3vl_4b/industry
+dataset: egocross_industry
+dataset_dir: /share/home/group5/workspace_egocross/data/support
+
+# Output locations.
+adapter_output_dir: /share/home/group5/workspace_egocross/output/yesno_experts_lora/industry
+merged_output_dir: /share/home/group5/workspace_egocross/output/yesno_experts_merged/industry
+support_pred_json: /share/home/group5/workspace_egocross/output/yesno_experts_support_eval/industry_support_predictions.json
+
+# Yes/No trainer hyperparameters.
+# max_frames: 16
+# epochs: 6
+# lr: 1.0e-5
+# grad_accum: 1
+# lora_rank: 16
+# lora_alpha: 32
+# lora_dropout: 0.1
+# lora_targets: q_proj,v_proj,o_proj
+# yesno_weight: 1.0
+# listwise_weight: 1.0
+# ranking_loss: listwise_ce
+# pairwise_margin: 2.0
+# base_kl_weight: 0.05
+# base_kl_temperature: 1.0
+# early_stop_patience: 3
+# early_stop_min_delta: 0.0
+# early_stop_metric: acc
+# eval_max_frames: 32
+
+max_frames: 16
+epochs: 10
+lr: 2.0e-4
+grad_accum: 8
+lora_rank: 32
+lora_alpha: 128
+lora_dropout: 0.05
+lora_targets: q_proj,v_proj
+use_batched_trainer: false
+option_batch_size: 4
+yesno_weight: 1.0
+listwise_weight: 1.0
+ranking_loss: listwise_ce
+pairwise_margin: 2.0
+base_kl_weight: 0.02
+base_kl_temperature: 1.0
+early_stop_patience: 3
+early_stop_min_delta: 0.0
+early_stop_metric: acc
+eval_max_frames: 16
+
+
+# Runtime switches.
+skip_eval: false
+merge_after_train: true

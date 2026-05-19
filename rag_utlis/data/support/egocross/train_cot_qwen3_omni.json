@@ -1,0 +1,165 @@
+[
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image><image><image><image><image><image><image><image><image><image>What type of animal is featured in this egocentric video segment?\nA. Cheetah\nB. Cat\nC. Alligator\nD. Shark"
+      },
+      {
+        "role": "assistant",
+        "content": "B"
+      }
+    ],
+    "images": [
+      "frames/EgoPet/022/frames/ai_q5/frame_0.jpg",
+      "frames/EgoPet/022/frames/ai_q5/frame_27.jpg",
+      "frames/EgoPet/022/frames/ai_q5/frame_55.jpg",
+      "frames/EgoPet/022/frames/ai_q5/frame_83.jpg",
+      "frames/EgoPet/022/frames/ai_q5/frame_111.jpg",
+      "frames/EgoPet/022/frames/ai_q5/frame_138.jpg",
+      "frames/EgoPet/022/frames/ai_q5/frame_166.jpg",
+      "frames/EgoPet/022/frames/ai_q5/frame_194.jpg",
+      "frames/EgoPet/022/frames/ai_q5/frame_222.jpg",
+      "frames/EgoPet/022/frames/ai_q5/frame_250.jpg"
+    ],
+    "domain": "animal"
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image><image><image><image><image><image><image><image><image><image>What type of animal is featured in this egocentric video segment?\nA. Wolf\nB. Cat\nC. Dog\nD. Shark"
+      },
+      {
+        "role": "assistant",
+        "content": "B"
+      }
+    ],
+    "images": [
+      "frames/EgoPet/093/frames/ai_q3/frame_0.jpg",
+      "frames/EgoPet/093/frames/ai_q3/frame_55.jpg",
+      "frames/EgoPet/093/frames/ai_q3/frame_111.jpg",
+      "frames/EgoPet/093/frames/ai_q3/frame_166.jpg",
+      "frames/EgoPet/093/frames/ai_q3/frame_222.jpg",
+      "frames/EgoPet/093/frames/ai_q3/frame_277.jpg",
+      "frames/EgoPet/093/frames/ai_q3/frame_333.jpg",
+      "frames/EgoPet/093/frames/ai_q3/frame_388.jpg",
+      "frames/EgoPet/093/frames/ai_q3/frame_444.jpg",
+      "frames/EgoPet/093/frames/ai_q3/frame_500.jpg"
+    ],
+    "domain": "animal"
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image><image><image><image><image><image><image>What object is the cat interacting with in this video segment?\nA. Toy\nB. Floor\nC. Plant\nD. Door"
+      },
+      {
+        "role": "assistant",
+        "content": "C"
+      }
+    ],
+    "images": [
+      "frames/EgoPet/022/frames/ii_q2/frame_25.jpg",
+      "frames/EgoPet/022/frames/ii_q2/frame_50.jpg",
+      "frames/EgoPet/022/frames/ii_q2/frame_75.jpg",
+      "frames/EgoPet/022/frames/ii_q2/frame_100.jpg",
+      "frames/EgoPet/022/frames/ii_q2/frame_125.jpg",
+      "frames/EgoPet/022/frames/ii_q2/frame_150.jpg",
+      "frames/EgoPet/022/frames/ii_q2/frame_175.jpg"
+    ],
+    "domain": "animal"
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image><image><image><image><image><image><image><image><image><image>What type of animal is featured in this egocentric video segment?\nA. Cat\nB. Dog\nC. Goose\nD. Python"
+      },
+      {
+        "role": "assistant",
+        "content": "在初始几帧中，画面呈现出低角度的草地与灌木丛，视角贴近地面，暗示拍摄者正以一种匍匐或缓慢移动的方式前进。随着镜头推进，视野逐渐被密集的枝条和绿叶遮挡，显示出高度的环境互动性。在后续帧里，镜头多次出现模糊的黑色物体快速掠过画面边缘，形态符合猫科动物头部或耳朵的轮廓，且运动轨迹具有典型的猫类探头、轻跃的特征。同时，背景中的黄色房屋和木质台阶始终稳定存在，说明场景未发生剧烈变化，排除了大型动物如狗或鹅的突然闯入可能性。此外，画面中无任何鳞片状结构或蛇类特有的蜿蜒动作，彻底排除Python的可能性。整体运动节奏轻盈、灵活，与猫在草丛中潜行的行为高度一致。因此，最终答案是：A"
+      }
+    ],
+    "images": [
+      "frames/EgoPet/036/frames/ai_q6/frame_0.jpg",
+      "frames/EgoPet/036/frames/ai_q6/frame_52.jpg",
+      "frames/EgoPet/036/frames/ai_q6/frame_105.jpg",
+      "frames/EgoPet/036/frames/ai_q6/frame_158.jpg",
+      "frames/EgoPet/036/frames/ai_q6/frame_211.jpg",
+      "frames/EgoPet/036/frames/ai_q6/frame_263.jpg",
+      "frames/EgoPet/036/frames/ai_q6/frame_316.jpg",
+      "frames/EgoPet/036/frames/ai_q6/frame_369.jpg",
+      "frames/EgoPet/036/frames/ai_q6/frame_422.jpg",
+      "frames/EgoPet/036/frames/ai_q6/frame_475.jpg"
+    ],
+    "domain": "animal",
+    "_cot_meta": {
+      "original_answer": "A",
+      "extracted_answer": "A",
+      "attempts": 1,
+      "success": true
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image><image><image><image><image><image><image><image>What object is the cat interacting with in this video segment?\nA. Cat\nB. Bench\nC. Food\nD. Water"
+      },
+      {
+        "role": "assistant",
+        "content": "在初始几帧中，画面显示一个低角度的户外场景，视角似乎来自地面附近，前景可见桌腿和植物，背景是一片草坪和远处的房屋。一只猫在草坪上静止不动，随后在后续帧中开始移动，逐渐靠近镜头，其轮廓和动作在画面中变得清晰。尽管桌腿和植物始终存在，但它们是静态环境元素，未发生显著变化。黄色的物体（可能是家具）也保持不变。然而，猫的出现、移动以及对镜头的接近构成了画面中最动态且持续发展的视觉焦点。其他选项如“Bench”虽有部分结构可见，但并非主体；“Food”和“Water”在任何帧中均未显现。整个序列的核心事件围绕猫的行为展开，其运动轨迹与镜头位置高度相关，符合GoPro类视频中宠物主角的典型特征。因此，最终答案是：A"
+      }
+    ],
+    "images": [
+      "frames/EgoPet/036/frames/ii_q2/frame_0.jpg",
+      "frames/EgoPet/036/frames/ii_q2/frame_25.jpg",
+      "frames/EgoPet/036/frames/ii_q2/frame_50.jpg",
+      "frames/EgoPet/036/frames/ii_q2/frame_75.jpg",
+      "frames/EgoPet/036/frames/ii_q2/frame_100.jpg",
+      "frames/EgoPet/036/frames/ii_q2/frame_125.jpg",
+      "frames/EgoPet/036/frames/ii_q2/frame_150.jpg",
+      "frames/EgoPet/036/frames/ii_q2/frame_175.jpg"
+    ],
+    "domain": "animal",
+    "_cot_meta": {
+      "original_answer": "A",
+      "extracted_answer": "A",
+      "attempts": 2,
+      "success": true
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image><image><image><image><image><image><image><image><image><image>When does the cat first interact with the plant in this video clip?\nA. 7.5-10.5 seconds\nB. 11.8-14.8 seconds\nC. 0.1-2.1 seconds\nD. 2.2-5.2 seconds"
+      },
+      {
+        "role": "assistant",
+        "content": "在初始几帧中，画面呈现为一片开阔的草地，背景可见树木、房屋和阴云密布的天空，镜头保持相对稳定，文字标题“THE GOPRO CATS EPISODE 30”清晰叠加于画面中央。随后，镜头开始快速向前推进，草丛在视野中迅速模糊，呈现出明显的运动模糊效果，表明拍摄主体正以较高速度移动。这一动态变化从第7.5秒左右开始显著增强，至10.5秒时达到峰值，画面几乎完全被晃动的草叶占据，视角低且剧烈抖动，符合第一人称追踪式拍摄特征。而在此之前（如0.1-2.1秒），画面静止且清晰；在2.2-5.2秒期间虽有轻微移动但未达剧烈程度；11.8-14.8秒则已进入更深层次的模糊与失焦状态，不符合题干所描述的起始阶段动态。因此，最终答案是：A"
+      }
+    ],
+    "images": [
+      "frames/EgoPet/022/frames/itl_q4/frame_0.jpg",
+      "frames/EgoPet/022/frames/itl_q4/frame_44.jpg",
+      "frames/EgoPet/022/frames/itl_q4/frame_88.jpg",
+      "frames/EgoPet/022/frames/itl_q4/frame_133.jpg",
+      "frames/EgoPet/022/frames/itl_q4/frame_177.jpg",
+      "frames/EgoPet/022/frames/itl_q4/frame_222.jpg",
+      "frames/EgoPet/022/frames/itl_q4/frame_266.jpg",
+      "frames/EgoPet/022/frames/itl_q4/frame_311.jpg",
+      "frames/EgoPet/022/frames/itl_q4/frame_355.jpg",
+      "frames/EgoPet/022/frames/itl_q4/frame_400.jpg"
+    ],
+    "domain": "animal",
+    "_cot_meta": {
+      "original_answer": "A",
+      "extracted_answer": "A",
+      "attempts": 1,
+      "success": true
+    }
+  }
+]

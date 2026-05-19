@@ -1,0 +1,545 @@
+#!/usr/bin/env python3
+"""Train Option-conditioned Yes/No Listwise LoRA for EgoCross support data.
+
+This is a minimal custom trainer because standard SFT trainers do not expose
+the grouped four-option listwise loss needed here.
+
+For each original multiple-choice sample, the trainer scores all options:
+
+    score_i = logP(Yes | video, question, option_i) - logP(No | video, question, option_i)
+
+and optimizes by default:
+
+    loss = yesno_weight * binary_yesno_loss + listwise_weight * CE(scores, gold_option)
+
+Optionally, the grouped CE can be replaced with a margin pairwise ranking loss
+and regularized toward the frozen base-model score distribution.
+"""
+
+from __future__ import annotations
+
+import argparse
+from contextlib import nullcontext
+import json
+import math
+import os
+import random
+import shutil
+import sys
+from pathlib import Path
+from typing import Any
+
+import torch
+import torch.nn.functional as F
+from peft import LoraConfig, TaskType, get_peft_model
+from PIL import Image
+from transformers import AutoProcessor
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+WORKSPACE_ROOT = SCRIPT_DIR.parent
+INFERENCE_DIR = WORKSPACE_ROOT / "inference"
+sys.path.insert(0, str(INFERENCE_DIR))
+
+from inference_tta_logprob import _load_base_vl_model, normalize_sample, option_body, sample_uniform  # noqa: E402
+from inference_yesno_ranking import (  # noqa: E402
+    build_chat_prompt,
+    build_yesno_question,
+    common_prefix_len,
+    extract_gold_answer,
+    get_option_texts,
+    parse_candidates,
+    processor_call,
+    to_device,
+)
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Train shared Yes/No Listwise LoRA on EgoCross support data.")
+    parser.add_argument("--base-model", default="/share/home/group5/workspace_egocross/models/Qwen/Qwen3-VL-4B-Instruct")
+    parser.add_argument("--train-json", default="/share/home/group5/workspace_egocross/data/support/train.json")
+    parser.add_argument("--output-dir", default="/share/home/group5/workspace_egocross/output/yesno_listwise_lora/epoch_3")
+    parser.add_argument("--workspace-root", default="/share/home/group5/workspace_egocross")
+    parser.add_argument("--max-frames", type=int, default=int(os.environ.get("YESNO_MAX_FRAMES", "8")))
+    parser.add_argument("--epochs", type=int, default=int(os.environ.get("YESNO_EPOCHS", "5")))
+    parser.add_argument("--lr", type=float, default=float(os.environ.get("YESNO_LR", "1e-5")))
+    parser.add_argument("--weight-decay", type=float, default=float(os.environ.get("YESNO_WEIGHT_DECAY", "0.01")))
+    parser.add_argument("--grad-accum", type=int, default=int(os.environ.get("YESNO_GRAD_ACCUM", "2")))
+    parser.add_argument("--lora-rank", type=int, default=int(os.environ.get("YESNO_LORA_RANK", "8")))
+    parser.add_argument("--lora-alpha", type=int, default=int(os.environ.get("YESNO_LORA_ALPHA", "16")))
+    parser.add_argument("--lora-dropout", type=float, default=float(os.environ.get("YESNO_LORA_DROPOUT", "0.1")))
+    parser.add_argument("--lora-targets", default=os.environ.get("YESNO_LORA_TARGETS", "q_proj,v_proj"))
+    parser.add_argument("--yesno-weight", type=float, default=float(os.environ.get("YESNO_LOSS_WEIGHT", "1.0")))
+    parser.add_argument("--listwise-weight", type=float, default=float(os.environ.get("LISTWISE_LOSS_WEIGHT", "1.0")))
+    parser.add_argument(
+        "--ranking-loss",
+        choices=("listwise_ce", "pairwise_margin"),
+        default=os.environ.get("YESNO_RANKING_LOSS", "listwise_ce"),
+        help="Grouped ranking objective. pairwise_margin stops pushing once gold beats negatives by margin.",
+    )
+    parser.add_argument(
+        "--pairwise-margin",
+        type=float,
+        default=float(os.environ.get("YESNO_PAIRWISE_MARGIN", "2.0")),
+        help="Margin for pairwise gold-vs-negative ranking loss.",
+    )
+    parser.add_argument(
+        "--base-kl-weight",
+        type=float,
+        default=float(os.environ.get("YESNO_BASE_KL_WEIGHT", "0.0")),
+        help="Weight for KL regularization toward frozen base-model option-score distribution.",
+    )
+    parser.add_argument(
+        "--base-kl-temperature",
+        type=float,
+        default=float(os.environ.get("YESNO_BASE_KL_TEMPERATURE", "1.0")),
+        help="Temperature for base-model KL regularization.",
+    )
+    parser.add_argument("--yes-candidates", default=os.environ.get("YESNO_TRAIN_YES_CANDIDATES", "Yes, Yes"))
+    parser.add_argument("--no-candidates", default=os.environ.get("YESNO_TRAIN_NO_CANDIDATES", "No, No"))
+    parser.add_argument("--seed", type=int, default=int(os.environ.get("YESNO_SEED", "42")))
+    parser.add_argument("--log-every", type=int, default=int(os.environ.get("YESNO_LOG_EVERY", "1")))
+    parser.add_argument("--save-every-epoch", action="store_true", default=os.environ.get("YESNO_SAVE_EVERY_EPOCH", "0") == "1")
+    parser.add_argument(
+        "--shuffle-options",
+        action="store_true",
+        default=os.environ.get("YESNO_SHUFFLE_OPTIONS", "1") == "1",
+        help="Randomly permute option order inside each grouped listwise loss.",
+    )
+    parser.add_argument(
+        "--no-shuffle-options",
+        action="store_false",
+        dest="shuffle_options",
+        help="Disable option-order shuffling.",
+    )
+    parser.add_argument("--early-stop-patience", type=int, default=int(os.environ.get("YESNO_EARLY_STOP_PATIENCE", "2")))
+    parser.add_argument(
+        "--early-stop-min-delta",
+        type=float,
+        default=float(os.environ.get("YESNO_EARLY_STOP_MIN_DELTA", "0.0")),
+    )
+    parser.add_argument(
+        "--early-stop-metric",
+        choices=("acc", "loss"),
+        default=os.environ.get("YESNO_EARLY_STOP_METRIC", "acc"),
+    )
+    return parser.parse_args()
+
+
+def set_seed(seed: int) -> None:
+    random.seed(seed)
+    torch.manual_seed(seed)
+    if torch.cuda.is_available():
+        torch.cuda.manual_seed_all(seed)
+
+
+def load_training_samples(path: Path, workspace_root: str) -> list[dict[str, Any]]:
+    with path.open("r", encoding="utf-8") as f:
+        raw_samples = json.load(f)
+    samples = []
+    for idx, raw in enumerate(raw_samples, start=1):
+        sample = normalize_sample(raw, idx, str(path), workspace_root)
+        gold = extract_gold_answer(raw)
+        if not gold:
+            continue
+        if not sample["image_paths"]:
+            continue
+        sample["gold_answer"] = gold
+        samples.append(sample)
+    return samples
+
+
+def open_images(frame_paths: list[str]) -> list[Image.Image]:
+    return [Image.open(path).convert("RGB") for path in frame_paths]
+
+
+def completion_logprob_tensor(
+    model: Any,
+    processor: Any,
+    prompt: str,
+    images: list[Image.Image],
+    completion: str,
+) -> torch.Tensor:
+    """Differentiable logP(completion | prompt)."""
+    prompt_inputs = processor_call(processor, prompt, images)
+    full_inputs = processor_call(processor, prompt + completion, images)
+    prompt_ids = prompt_inputs["input_ids"][0].tolist()
+    full_ids = full_inputs["input_ids"][0].tolist()
+    start = common_prefix_len(prompt_ids, full_ids)
+    if start >= len(full_ids):
+        device = next(model.parameters()).device
+        return torch.tensor(-math.inf, device=device)
+    if start == 0:
+        raise ValueError("Prompt and completion tokenizations have no shared prefix.")
+
+    device = next(model.parameters()).device
+    full_inputs = to_device(full_inputs, device)
+    outputs = model(**full_inputs)
+    logits = outputs.logits[0].float()
+    pieces = []
+    for pos in range(start, len(full_ids)):
+        token_id = full_ids[pos]
+        log_probs = torch.log_softmax(logits[pos - 1], dim=-1)
+        pieces.append(log_probs[token_id])
+    return torch.stack(pieces).sum()
+
+
+def candidate_set_logprob(
+    model: Any,
+    processor: Any,
+    prompt: str,
+    images: list[Image.Image],
+    candidates: list[str],
+) -> torch.Tensor:
+    values = [completion_logprob_tensor(model, processor, prompt, images, candidate) for candidate in candidates]
+    return torch.logsumexp(torch.stack(values), dim=0)
+
+
+def candidate_token_ids(processor: Any, candidates: list[str]) -> list[int]:
+    token_ids: list[int] = []
+    for candidate in candidates:
+        encoded = processor.tokenizer.encode(candidate, add_special_tokens=False)
+        if encoded:
+            token_ids.append(encoded[0])
+    if not token_ids:
+        raise ValueError(f"No token ids found for candidates: {candidates}")
+    return sorted(set(token_ids))
+
+
+def yesno_next_token_logprobs(
+    model: Any,
+    processor: Any,
+    prompt: str,
+    images: list[Image.Image],
+    yes_token_ids: list[int],
+    no_token_ids: list[int],
+) -> tuple[torch.Tensor, torch.Tensor]:
+    """Differentiable next-token Yes/No logprobs.
+
+    This uses one forward pass per option and only keeps the final-position
+    logits. The old completion scorer kept full-sequence logits and many
+    candidate graphs, which is very memory hungry for long multimodal prompts.
+    """
+    inputs = processor_call(processor, prompt, images)
+    device = next(model.parameters()).device
+    inputs = to_device(inputs, device)
+    outputs = model(**inputs)
+    logits = outputs.logits[0, -1].float()
+    log_probs = torch.log_softmax(logits, dim=-1)
+    yes_ids = torch.tensor(yes_token_ids, device=log_probs.device)
+    no_ids = torch.tensor(no_token_ids, device=log_probs.device)
+    yes_lp = torch.logsumexp(log_probs.index_select(0, yes_ids), dim=0)
+    no_lp = torch.logsumexp(log_probs.index_select(0, no_ids), dim=0)
+    return yes_lp, no_lp
+
+
+def score_option_order(
+    model: Any,
+    processor: Any,
+    question: str,
+    option_texts: dict[str, str],
+    option_order: list[str],
+    images: list[Image.Image],
+    yes_token_ids: list[int],
+    no_token_ids: list[int],
+) -> tuple[list[torch.Tensor], list[torch.Tensor], list[torch.Tensor]]:
+    yes_lps = []
+    no_lps = []
+    scores = []
+    for letter in option_order:
+        option_text = option_body(f"{letter}: {option_texts[letter]}")
+        prompt = build_chat_prompt(processor, build_yesno_question(question, option_text), images)
+        yes_lp, no_lp = yesno_next_token_logprobs(
+            model,
+            processor,
+            prompt,
+            images,
+            yes_token_ids,
+            no_token_ids,
+        )
+        yes_lps.append(yes_lp)
+        no_lps.append(no_lp)
+        scores.append(yes_lp - no_lp)
+    return yes_lps, no_lps, scores
+
+
+def ranking_loss_from_scores(score_tensor: torch.Tensor, gold_idx: int, args: argparse.Namespace) -> tuple[torch.Tensor, dict[str, Any]]:
+    if args.ranking_loss == "listwise_ce":
+        target = torch.tensor([gold_idx], device=score_tensor.device)
+        loss = F.cross_entropy(score_tensor, target)
+        return loss, {"pairwise_active": 0}
+
+    scores = score_tensor.squeeze(0)
+    gold_score = scores[gold_idx]
+    wrong_indices = [idx for idx in range(scores.numel()) if idx != gold_idx]
+    wrong_scores = scores[torch.tensor(wrong_indices, device=scores.device)]
+    violations = F.relu(args.pairwise_margin - (gold_score - wrong_scores))
+    loss = violations.mean()
+    active = int((violations.detach() > 0).sum().item())
+    return loss, {"pairwise_active": active}
+
+
+def base_score_kl_loss(
+    model: Any,
+    processor: Any,
+    sample: dict[str, Any],
+    option_texts: dict[str, str],
+    option_order: list[str],
+    images: list[Image.Image],
+    score_tensor: torch.Tensor,
+    args: argparse.Namespace,
+    yes_token_ids: list[int],
+    no_token_ids: list[int],
+) -> tuple[torch.Tensor, dict[str, float]]:
+    if args.base_kl_weight <= 0:
+        return torch.zeros((), device=score_tensor.device), {}
+
+    context = model.disable_adapter() if hasattr(model, "disable_adapter") else nullcontext()
+    with torch.no_grad(), context:
+        _, _, base_scores = score_option_order(
+            model,
+            processor,
+            sample["question"],
+            option_texts,
+            option_order,
+            images,
+            yes_token_ids,
+            no_token_ids,
+        )
+    base_score_tensor = torch.stack([score.detach() for score in base_scores]).unsqueeze(0).to(score_tensor.device)
+    temperature = max(float(args.base_kl_temperature), 1e-6)
+    adapter_log_probs = F.log_softmax(score_tensor / temperature, dim=-1)
+    base_probs = F.softmax(base_score_tensor / temperature, dim=-1)
+    kl_loss = F.kl_div(adapter_log_probs, base_probs, reduction="batchmean") * (temperature * temperature)
+    debug = {
+        "base_kl_loss": float(kl_loss.detach().cpu().item()),
+        "base_pred_idx": float(base_score_tensor.detach().argmax(dim=-1).item()),
+    }
+    return kl_loss, debug
+
+
+def compute_group_loss(
+    model: Any,
+    processor: Any,
+    sample: dict[str, Any],
+    args: argparse.Namespace,
+    yes_token_ids: list[int],
+    no_token_ids: list[int],
+) -> tuple[torch.Tensor, dict[str, Any]]:
+    frame_paths = sample_uniform(sample["image_paths"], args.max_frames)
+    images = open_images(frame_paths)
+    try:
+        option_texts = get_option_texts(sample["options"])
+        option_order = list("ABCD")
+        if args.shuffle_options:
+            random.shuffle(option_order)
+        gold_idx = option_order.index(sample["gold_answer"])
+        scores = []
+        yesno_losses = []
+        debug_scores: dict[str, float] = {}
+        yes_lps, no_lps, scores = score_option_order(
+            model,
+            processor,
+            sample["question"],
+            option_texts,
+            option_order,
+            images,
+            yes_token_ids,
+            no_token_ids,
+        )
+
+        for idx, letter in enumerate(option_order):
+            yes_lp = yes_lps[idx]
+            no_lp = no_lps[idx]
+            score = scores[idx]
+            binary_logits = torch.stack([no_lp, yes_lp]).unsqueeze(0)
+            binary_target = torch.tensor([1 if idx == gold_idx else 0], device=binary_logits.device)
+            yesno_losses.append(F.cross_entropy(binary_logits, binary_target))
+            debug_scores[letter] = float(score.detach().cpu().item())
+
+        score_tensor = torch.stack(scores).unsqueeze(0)
+        ranking_loss, ranking_info = ranking_loss_from_scores(score_tensor, gold_idx, args)
+        base_kl_loss, base_kl_info = base_score_kl_loss(
+            model,
+            processor,
+            sample,
+            option_texts,
+            option_order,
+            images,
+            score_tensor,
+            args,
+            yes_token_ids,
+            no_token_ids,
+        )
+        yesno_loss = torch.stack(yesno_losses).mean()
+        loss = args.yesno_weight * yesno_loss + args.listwise_weight * ranking_loss + args.base_kl_weight * base_kl_loss
+        pred = "ABCD"[int(score_tensor.detach().argmax(dim=-1).item())]
+        pred = option_order[int(score_tensor.detach().argmax(dim=-1).item())]
+
+        return loss, {
+            "pred": pred,
+            "gold": sample["gold_answer"],
+            "yesno_loss": float(yesno_loss.detach().cpu().item()),
+            "listwise_loss": float(ranking_loss.detach().cpu().item()),
+            "ranking_loss": float(ranking_loss.detach().cpu().item()),
+            "base_kl_loss": float(base_kl_loss.detach().cpu().item()),
+            "ranking_mode": args.ranking_loss,
+            "scores": debug_scores,
+            "option_order": "".join(option_order),
+            "frame_count": len(frame_paths),
+            **ranking_info,
+            **base_kl_info,
+        }
+    finally:
+        for image in images:
+            image.close()
+
+
+def save_adapter(model: Any, processor: Any, output_dir: Path) -> None:
+    output_dir.mkdir(parents=True, exist_ok=True)
+    model.save_pretrained(output_dir)
+    processor.save_pretrained(output_dir)
+
+
+def copy_adapter(src: Path, dst: Path) -> None:
+    if dst.exists():
+        shutil.rmtree(dst)
+    shutil.copytree(src, dst)
+
+
+def main() -> None:
+    args = parse_args()
+    set_seed(args.seed)
+    train_json = Path(args.train_json)
+    output_dir = Path(args.output_dir)
+    yes_candidates = parse_candidates(args.yes_candidates)
+    no_candidates = parse_candidates(args.no_candidates)
+
+    print(f"[INFO] base_model: {args.base_model}")
+    print(f"[INFO] train_json: {train_json}")
+    print(f"[INFO] output_dir: {output_dir}")
+    print(f"[INFO] max_frames: {args.max_frames}")
+    print(f"[INFO] epochs/lr/grad_accum: {args.epochs}/{args.lr}/{args.grad_accum}")
+    print(f"[INFO] LoRA r/alpha/dropout: {args.lora_rank}/{args.lora_alpha}/{args.lora_dropout}")
+    print(f"[INFO] LoRA targets: {args.lora_targets}")
+    print(
+        "[INFO] ranking/base regularization: "
+        f"mode={args.ranking_loss} margin={args.pairwise_margin} "
+        f"base_kl_weight={args.base_kl_weight} base_kl_temperature={args.base_kl_temperature}"
+    )
+    print(f"[INFO] shuffle_options: {args.shuffle_options}")
+    print(
+        "[INFO] early stopping: "
+        f"metric={args.early_stop_metric} patience={args.early_stop_patience} "
+        f"min_delta={args.early_stop_min_delta}"
+    )
+    print(f"[INFO] yes_candidates: {yes_candidates}")
+    print(f"[INFO] no_candidates: {no_candidates}")
+
+    samples = load_training_samples(train_json, args.workspace_root)
+    if not samples:
+        raise RuntimeError(f"No valid training samples found in {train_json}")
+    print(f"[INFO] Loaded {len(samples)} grouped samples")
+
+    torch.backends.cuda.matmul.allow_tf32 = True
+    model = _load_base_vl_model(args.base_model)
+    processor = AutoProcessor.from_pretrained(args.base_model, trust_remote_code=True)
+
+    if hasattr(model, "gradient_checkpointing_enable"):
+        model.gradient_checkpointing_enable()
+    if hasattr(model, "enable_input_require_grads"):
+        model.enable_input_require_grads()
+
+    lora_config = LoraConfig(
+        task_type=TaskType.CAUSAL_LM,
+        r=args.lora_rank,
+        lora_alpha=args.lora_alpha,
+        lora_dropout=args.lora_dropout,
+        target_modules=[item.strip() for item in args.lora_targets.split(",") if item.strip()],
+    )
+    model = get_peft_model(model, lora_config)
+    if hasattr(model, "print_trainable_parameters"):
+        model.print_trainable_parameters()
+    yes_token_ids = candidate_token_ids(processor, yes_candidates)
+    no_token_ids = candidate_token_ids(processor, no_candidates)
+    print(f"[INFO] yes_token_ids: {yes_token_ids}")
+    print(f"[INFO] no_token_ids: {no_token_ids}")
+
+    optimizer = torch.optim.AdamW(
+        (param for param in model.parameters() if param.requires_grad),
+        lr=args.lr,
+        weight_decay=args.weight_decay,
+    )
+
+    global_step = 0
+    optimizer.zero_grad(set_to_none=True)
+    model.train()
+    best_metric = -math.inf if args.early_stop_metric == "acc" else math.inf
+    best_epoch = 0
+    epochs_without_improve = 0
+    best_dir = output_dir.with_name(output_dir.name + "_best_tmp")
+
+    for epoch in range(1, args.epochs + 1):
+        random.shuffle(samples)
+        epoch_loss = 0.0
+        epoch_correct = 0
+        for sample_idx, sample in enumerate(samples, start=1):
+            loss, info = compute_group_loss(model, processor, sample, args, yes_token_ids, no_token_ids)
+            (loss / args.grad_accum).backward()
+            epoch_loss += float(loss.detach().cpu().item())
+            epoch_correct += int(info["pred"] == info["gold"])
+
+            if sample_idx % args.grad_accum == 0 or sample_idx == len(samples):
+                torch.nn.utils.clip_grad_norm_((p for p in model.parameters() if p.requires_grad), max_norm=1.0)
+                optimizer.step()
+                optimizer.zero_grad(set_to_none=True)
+                global_step += 1
+
+            if sample_idx % args.log_every == 0:
+                print(
+                    f"[TRAIN] epoch={epoch} sample={sample_idx}/{len(samples)} "
+                    f"loss={float(loss.detach().cpu().item()):.4f} "
+                    f"yesno={info['yesno_loss']:.4f} rank={info['ranking_loss']:.4f} "
+                    f"kl={info['base_kl_loss']:.4f} "
+                    f"pred={info['pred']} gold={info['gold']} scores={info['scores']}"
+                )
+
+        avg_loss = epoch_loss / len(samples)
+        acc = epoch_correct / len(samples)
+        print(f"[EPOCH] epoch={epoch} avg_loss={avg_loss:.4f} train_acc={epoch_correct}/{len(samples)}={acc:.4f}")
+        if args.save_every_epoch:
+            save_adapter(model, processor, output_dir / f"epoch_{epoch}")
+
+        current_metric = acc if args.early_stop_metric == "acc" else avg_loss
+        if args.early_stop_metric == "acc":
+            improved = current_metric > best_metric + args.early_stop_min_delta
+        else:
+            improved = current_metric < best_metric - args.early_stop_min_delta
+
+        if improved:
+            best_metric = current_metric
+            best_epoch = epoch
+            epochs_without_improve = 0
+            save_adapter(model, processor, best_dir)
+            print(f"[EARLY] New best epoch={best_epoch} {args.early_stop_metric}={best_metric:.4f}")
+        else:
+            epochs_without_improve += 1
+            print(
+                f"[EARLY] No improvement for {epochs_without_improve}/"
+                f"{args.early_stop_patience} epochs; best_epoch={best_epoch} "
+                f"best_{args.early_stop_metric}={best_metric:.4f}"
+            )
+            if args.early_stop_patience > 0 and epochs_without_improve >= args.early_stop_patience:
+                print(f"[EARLY] Stopping at epoch={epoch}")
+                break
+
+    if best_dir.is_dir():
+        copy_adapter(best_dir, output_dir)
+        shutil.rmtree(best_dir)
+        print(f"[DONE] Restored best epoch={best_epoch} {args.early_stop_metric}={best_metric:.4f}")
+    else:
+        save_adapter(model, processor, output_dir)
+    print(f"[DONE] Saved Yes/No Listwise LoRA adapter to: {output_dir}")
+
+
+if __name__ == "__main__":
+    main()

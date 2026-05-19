@@ -1,0 +1,35 @@
+# Type-aware Letter-Logit SFT, full tuning version.
+# Requires multi-GPU memory similar to the official Full SFT recipe.
+
+model_name_or_path: /testessfs10/users/angyuan.ma/lhk/workspace_egocross/models/industry
+trust_remote_code: true
+
+stage: sft
+do_train: true
+finetuning_type: full
+
+dataset: egocross_industry_letter_enhanced
+dataset_dir: /testessfs10/users/angyuan.ma/lhk/workspace_egocross/data/support
+template: qwen3_vl
+cutoff_len: 32768
+preprocessing_num_workers: 8
+
+image_max_pixels: 360000
+video_max_pixels: 360000
+image_min_pixels: 50176
+
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+learning_rate: 1.0e-5
+num_train_epochs: 10
+lr_scheduler_type: cosine
+warmup_ratio: 0.1
+bf16: true
+gradient_checkpointing: true
+ddp_timeout: 180000000
+deepspeed: examples/deepspeed/ds_z2_config.json
+
+output_dir: /testessfs10/users/angyuan.ma/lhk/workspace_egocross/output/letter_sft/full_industry_enhanced
+logging_steps: 5
+save_steps: 999999
+save_total_limit: 1

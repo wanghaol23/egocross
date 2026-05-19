@@ -1,0 +1,100 @@
+{
+  "ENIGMA/111": {
+    "stable_objects": [
+      {
+        "name": "oscilloscope",
+        "typical_region": "right side of table",
+        "support_mentions": 10
+      },
+      {
+        "name": "power supply",
+        "typical_region": "left side of table",
+        "support_mentions": 10
+      },
+      {
+        "name": "board",
+        "typical_region": "center-right of table",
+        "support_mentions": 10
+      },
+      {
+        "name": "pliers",
+        "typical_region": "right foreground",
+        "support_mentions": 8
+      },
+      {
+        "name": "socket",
+        "typical_region": "wall",
+        "support_mentions": 4
+      },
+      {
+        "name": "components",
+        "typical_region": "table surface",
+        "support_mentions": 4
+      },
+      {
+        "name": "electric screwdriver",
+        "typical_region": "right",
+        "support_mentions": 4
+      },
+      {
+        "name": "blue bucket",
+        "typical_region": "",
+        "support_mentions": 2
+      }
+    ]
+  },
+  "ENIGMA/157": {
+    "stable_objects": [
+      {
+        "name": "board",
+        "typical_region": "center-bottom",
+        "support_mentions": 10
+      },
+      {
+        "name": "oscilloscope",
+        "typical_region": "top-left",
+        "support_mentions": 8
+      },
+      {
+        "name": "pliers",
+        "typical_region": "center",
+        "support_mentions": 8
+      },
+      {
+        "name": "power supply",
+        "typical_region": "top-right",
+        "support_mentions": 6
+      },
+      {
+        "name": "screwdriver",
+        "typical_region": "right",
+        "support_mentions": 6
+      },
+      {
+        "name": "socket",
+        "typical_region": "top-left",
+        "support_mentions": 4
+      },
+      {
+        "name": "button",
+        "typical_region": "WORKBENCH LEFT",
+        "support_mentions": 2
+      },
+      {
+        "name": "components",
+        "typical_region": "",
+        "support_mentions": 2
+      },
+      {
+        "name": "soldering station",
+        "typical_region": "right side of the table",
+        "support_mentions": 2
+      },
+      {
+        "name": "hand",
+        "typical_region": "",
+        "support_mentions": 2
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+name: Egocross
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  # Keep conda responsible only for the interpreter and basic native tools.
+  # Install the ML stack with pip so torch/transformers versions stay aligned
+  # with the local LLaMA-Factory checkout and the EgoCross baseline README.
+  - python=3.11
+  - pip
+  - setuptools
+  - wheel
+  - git
+  - ninja

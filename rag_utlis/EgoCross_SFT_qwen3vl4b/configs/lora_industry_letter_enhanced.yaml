@@ -1,0 +1,40 @@
+# Type-aware Letter-Logit SFT, LoRA version.
+# Run from EgoCross_SFT_qwen3vl4b:
+#   llamafactory-cli train configs/lora_industry_letter_enhanced.yaml
+
+model_name_or_path: /testessfs10/users/angyuan.ma/lhk/workspace_egocross/models/industry
+trust_remote_code: true
+
+stage: sft
+do_train: true
+finetuning_type: lora
+
+lora_rank: 32
+lora_alpha: 128
+lora_dropout: 0.05
+lora_target: q_proj,k_proj,v_proj,o_proj
+
+dataset: egocross_industry_letter_enhanced
+dataset_dir: /testessfs10/users/angyuan.ma/lhk/workspace_egocross/data/support
+template: qwen3_vl
+cutoff_len: 32768
+preprocessing_num_workers: 16
+
+image_max_pixels: 360000
+video_max_pixels: 360000
+image_min_pixels: 50176
+
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+learning_rate: 2.0e-4
+num_train_epochs: 15
+lr_scheduler_type: cosine
+warmup_ratio: 0.1
+bf16: true
+gradient_checkpointing: true
+ddp_timeout: 180000000
+
+output_dir: /testessfs10/users/angyuan.ma/lhk/workspace_egocross/output/letter_sft/lora_industry_enhanced
+logging_steps: 10
+save_steps: 999999
+save_total_limit: 1

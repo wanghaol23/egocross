@@ -1,0 +1,48 @@
+# Mixed-domain Yes/No listwise LoRA config: animal + industry + xsports + surgery
+
+domain: mixed_all
+
+# Source model and data.
+# This follows EgoCross_SFT_qwen3vl4b/configs/lora_all.yaml: the mixed model
+# starts from the original Qwen3-VL base rather than one domain-specific merged
+# model.
+model_name_or_path: /share/home/group5/workspace_egocross/models/Qwen/Qwen3-VL-4B-Instruct
+dataset: egocross
+dataset_dir: /share/home/group5/workspace_egocross/data/support
+
+# Output locations.
+adapter_output_dir: /share/home/group5/workspace_egocross/output/yesno_experts_lora/mixed_all
+merged_output_dir: /share/home/group5/workspace_egocross/output/yesno_experts_merged/mixed_all
+support_pred_json: /share/home/group5/workspace_egocross/output/yesno_experts_support_eval/mixed_all_support_predictions.json
+
+# Yes/No trainer hyperparameters.
+# Core LoRA settings mirror the current best all-domain/simple-LoRA config:
+# rank=32, alpha=128, dropout=0.05, q_proj/v_proj, lr=2e-4, epochs=10.
+max_frames: 16
+epochs: 10
+lr: 2.0e-4
+grad_accum: 8
+lora_rank: 32
+lora_alpha: 128
+lora_dropout: 0.05
+lora_targets: q_proj,v_proj
+
+# Keep the stable serial trainer by default. You can switch this to true later,
+# but the batched trainer may OOM with 16 frames on VL models.
+use_batched_trainer: false
+option_batch_size: 1
+
+yesno_weight: 1.0
+listwise_weight: 1.0
+ranking_loss: listwise_ce
+pairwise_margin: 2.0
+base_kl_weight: 0.02
+base_kl_temperature: 1.0
+early_stop_patience: 3
+early_stop_min_delta: 0.0
+early_stop_metric: acc
+eval_max_frames: 16
+
+# Runtime switches.
+skip_eval: false
+merge_after_train: true

@@ -1,0 +1,33 @@
+{
+  "objects": [
+    "button",
+    "components",
+    "oscilloscope",
+    "board",
+    "power supply",
+    "screwdriver",
+    "battery",
+    "electric screwdriver",
+    "socket",
+    "pliers"
+  ],
+  "object_counts_in_support_questions": {
+    "button": 12,
+    "components": 12,
+    "socket": 2,
+    "board": 7,
+    "oscilloscope": 11,
+    "pliers": 1,
+    "screwdriver": 5,
+    "electric screwdriver": 3,
+    "battery": 3,
+    "power supply": 5
+  },
+  "merge_rules": [
+    "Repeated instances do not increase the distinct type count.",
+    "All board components may be merged as one components category unless the question separates them.",
+    "All buttons may be merged as one button category.",
+    "All wires and cables may be merged as one wire/cable category.",
+    "Clearly visible background instruments should be counted when the question asks visible object types."
+  ]
+}

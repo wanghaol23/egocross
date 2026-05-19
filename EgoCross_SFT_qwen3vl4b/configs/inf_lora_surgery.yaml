@@ -1,0 +1,5 @@
+model_name_or_path: /share/home/group5/workspace_egocross/output/merged_qwen3vl_4b/surgery
+adapter_name_or_path: ./output/lora_surgery
+template: qwen3_vl
+infer_backend: huggingface  # choices: [huggingface, vllm, sglang, ktransformers]
+trust_remote_code: true

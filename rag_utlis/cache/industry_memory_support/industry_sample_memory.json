@@ -1,0 +1,1442 @@
+{
+  "1": {
+    "id": 1,
+    "question_id": "1",
+    "domain": "industry",
+    "scene_id": "ENIGMA/111",
+    "question": "How many distinct types of objects (e.g. tools, components, buttons as a single category) were visible in the video segment from 0.00s to 10.00s?",
+    "question_type": "counting",
+    "gold_answer": "D",
+    "gold_option_text": "8",
+    "gold_count": 8,
+    "estimated_count": 6.0,
+    "calibrated_count": 8,
+    "visual_evidence": {
+      "visible_objects": [],
+      "object_regions": [
+        {
+          "name": "oscilloscope",
+          "region": "center background",
+          "confidence": "high"
+        },
+        {
+          "name": "board",
+          "region": "foreground",
+          "confidence": "high"
+        },
+        {
+          "name": "power supply",
+          "region": "left background",
+          "confidence": "high"
+        },
+        {
+          "name": "pliers",
+          "region": "right foreground",
+          "confidence": "high"
+        },
+        {
+          "name": "socket",
+          "region": "wall",
+          "confidence": "high"
+        },
+        {
+          "name": "battery",
+          "region": "right foreground",
+          "confidence": "medium"
+        }
+      ],
+      "counting_inventory": {
+        "clear_categories": [
+          "oscilloscope",
+          "board",
+          "power supply",
+          "pliers",
+          "socket",
+          "battery"
+        ],
+        "possible_categories": [],
+        "merge_cues": []
+      },
+      "hand_object_contacts": [
+        {
+          "frame_range": "0.00s-8.00s",
+          "hand": "left",
+          "state": "holding",
+          "object": "test probe",
+          "confidence": "high"
+        },
+        {
+          "frame_range": "0.00s-8.00s",
+          "hand": "right",
+          "state": "holding",
+          "object": "test probe",
+          "confidence": "high"
+        }
+      ],
+      "temporal_contact_events": [
+        {
+          "event": "connecting test probe to board",
+          "hand": "both",
+          "object": "test probe",
+          "time_hint": "0.00s-8.00s",
+          "confidence": "high"
+        }
+      ],
+      "late_frame_state": {
+        "hands": "uncertain",
+        "objects_near_hands": [
+          "test probe",
+          "board"
+        ],
+        "likely_next_transition": "uncertain"
+      },
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [],\n  \"object_regions\": [\n    {\n      \"name\": \"oscilloscope\",\n      \"region\": \"center background\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"board\",\n      \"region\": \"foreground\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"power supply\",\n      \"region\": \"left background\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"pliers\",\n      \"region\": \"right foreground\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"socket\",\n      \"region\": \"wall\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"battery\",\n      \"region\": \"right foreground\",\n      \"confidence\": \"medium\"\n    }\n  ],\n  \"counting_inventory\": {\n    \"clear_categories\": [\n      \"oscilloscope\",\n      \"board\",\n      \"power supply\",\n      \"pliers\",\n      \"socket\",\n      \"battery\"\n    ],\n    \"possible_categories\": [],\n    \"merge_cues\": []\n  },\n  \"hand_object_contacts\": [\n    {\n      \"frame_range\": \"0.00s-8.00s\",\n      \"hand\": \"left\",\n      \"state\": \"holding\",\n      \"object\": \"test probe\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"frame_range\": \"0.00s-8.00s\",\n      \"hand\": \"right\",\n      \"state\": \"holding\",\n      \"object\": \"test probe\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"temporal_contact_events\": [\n    {\n      \"event\": \"connecting test probe to board\",\n      \"hand\": \"both\",\n      \"object\": \"test probe\",\n      \"time_hint\": \"0.00s-8.00s\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"late_frame_state\": {\n    \"hands\": \"uncertain\",\n    \"objects_near_hands\": [\n      \"test probe\",\n      \"board\"\n    ],\n    \"likely_next_transition\": \"uncertain\"\n  },\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "2": {
+    "id": 2,
+    "question_id": "2",
+    "domain": "industry",
+    "scene_id": "ENIGMA/111",
+    "question": "Approximately in which region of the view was the socket located when the operator's right hand was in contact with it around timestamp 4.83s (within segment 0.00s-10.00s)?",
+    "question_type": "spatial_region",
+    "gold_answer": "C",
+    "gold_option_text": "bottom-right",
+    "gold_count": null,
+    "estimated_count": 7.0,
+    "calibrated_count": 7.0,
+    "visual_evidence": {
+      "visible_objects": [
+        "socket",
+        "oscilloscope",
+        "power supply",
+        "board",
+        "blue bucket"
+      ],
+      "object_regions": [
+        {
+          "name": "socket",
+          "region": "wall",
+          "confidence": "high"
+        }
+      ],
+      "counting_inventory": {
+        "clear_categories": [
+          "socket",
+          "oscilloscope",
+          "power supply",
+          "board"
+        ],
+        "possible_categories": [
+          "button",
+          "components",
+          "screwdriver",
+          "battery",
+          "electric screwdriver",
+          "pliers"
+        ],
+        "merge_cues": []
+      },
+      "hand_object_contacts": [
+        {
+          "frame_range": "4.83s",
+          "hand": "right hand",
+          "state": "in contact",
+          "object": "socket",
+          "confidence": "high"
+        }
+      ],
+      "temporal_contact_events": [
+        {
+          "event": "right hand touches socket",
+          "hand": "right hand",
+          "object": "socket",
+          "time_hint": "4.83s",
+          "confidence": "high"
+        }
+      ],
+      "late_frame_state": {
+        "hands": "uncertain",
+        "objects_near_hands": [],
+        "likely_next_transition": "uncertain"
+      },
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"socket\",\n    \"oscilloscope\",\n    \"power supply\",\n    \"board\",\n    \"blue bucket\"\n  ],\n  \"object_regions\": [\n    {\n      \"name\": \"socket\",\n      \"region\": \"wall\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"counting_inventory\": {\n    \"clear_categories\": [\n      \"socket\",\n      \"oscilloscope\",\n      \"power supply\",\n      \"board\"\n    ],\n    \"possible_categories\": [\n      \"button\",\n      \"components\",\n      \"screwdriver\",\n      \"battery\",\n      \"electric screwdriver\",\n      \"pliers\"\n    ],\n    \"merge_cues\": []\n  },\n  \"hand_object_contacts\": [\n    {\n      \"frame_range\": \"4.83s\",\n      \"hand\": \"right hand\",\n      \"state\": \"in contact\",\n      \"object\": \"socket\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"temporal_contact_events\": [\n    {\n      \"event\": \"right hand touches socket\",\n      \"hand\": \"right hand\",\n      \"object\": \"socket\",\n      \"time_hint\": \"4.83s\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"late_frame_state\": {\n    \"hands\": \"uncertain\",\n    \"objects_near_hands\": [],\n    \"likely_next_transition\": \"uncertain\"\n  },\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "3": {
+    "id": 3,
+    "question_id": "3",
+    "domain": "industry",
+    "scene_id": "ENIGMA/111",
+    "question": "Based on the activity observed up to 30.00s, what is the predicted next type of interaction for the operator?",
+    "question_type": "next_interaction_prediction",
+    "gold_answer": "D",
+    "gold_option_text": "decontact the oscilloscope",
+    "gold_count": null,
+    "estimated_count": null,
+    "calibrated_count": null,
+    "visual_evidence": {
+      "visible_objects": [],
+      "object_regions": [],
+      "counting_inventory": {
+        "clear_categories": [],
+        "possible_categories": [],
+        "merge_cues": []
+      },
+      "hand_object_contacts": [],
+      "temporal_contact_events": [],
+      "late_frame_state": {
+        "hands": "",
+        "objects_near_hands": [],
+        "likely_next_transition": ""
+      },
+      "uncertainty": "{\n  \"visible_objects\": [\n    \"oscilloscope\",\n    \"power supply\",\n    \"socket\",\n    \"board\",\n    \"pliers\"\n  ],\n  \"object_regions\": [\n    {\n      \"name\": \"oscilloscope\",\n      \"region\": \"center\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"power supply\",\n      \"region\": \"right\",\n      \"conf"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"oscilloscope\",\n    \"power supply\",\n    \"socket\",\n    \"board\",\n    \"pliers\"\n  ],\n  \"object_regions\": [\n    {\n      \"name\": \"oscilloscope\",\n      \"region\": \"center\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"power supply\",\n      \"region\": \"right\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"socket\",\n      \"region\": \"left\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"board\",\n      \"region\": \"bottom right\",\n      \"confidence\": \"medium\"\n    },\n    {\n      \"name\": \"pliers\",\n      \"region\": \"bottom right\",\n      \"confidence\": \"medium\"\n    }\n  ],\n  \"counting_inventory\": {\n    \"clear_categories\": [],\n    \"possible_categories\": [\n      \"oscilloscope\",\n      \"power supply\",\n      \"socket\",\n      \"board\",\n      \"pliers\"\n    ],\n    \"merge_cues\": []\n  },\n  \"hand_object_contacts\": [\n    {\n      \"frame_range\": \"0-30.00s\",\n      \"hand\": \"right\",\n      \"state\": \"pressing\",\n      \"object\": \"oscilloscope\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"frame_range\": \"0-30.00s\",\n      \"hand\": \"left\",\n      \"state\": \"holding\",\n      \"object\": \"oscilloscope\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"temporal_contact_events\": [\n    {\n      \"event\": \"adjusting oscilloscope settings\",\n      \"hand\": \"right\",\n      \"object\": \"oscilloscope\",\n      \"time_hint\": \"0-30.00s\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"event\": \"holding oscilloscope\",\n      \"hand\": \"left\",\n      \"object\": \"oscilloscope\",\n      \"time_hint\": \"0-30.00s\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"late_frame_state\": {\n    \"hands\": \"holding oscilloscope\",\n    \"objects_near_hands\": [\n      \"oscilloscope\",\n      \"board\",\n      \"pliers\"\n    ],\n    \"likely_next_transition\": \"continue adjusting oscilloscope settings\"\n  },\n  \"uncertainty\": \"uncertain"
+  },
+  "4": {
+    "id": 4,
+    "question_id": "4",
+    "domain": "industry",
+    "scene_id": "ENIGMA/157",
+    "question": "Based on the activity observed up to 30.00s, what is the predicted next type of interaction for the operator's left hand?",
+    "question_type": "next_interaction_prediction",
+    "gold_answer": "A",
+    "gold_option_text": "contact the board",
+    "gold_count": null,
+    "estimated_count": 3.0,
+    "calibrated_count": 3.0,
+    "visual_evidence": {
+      "visible_objects": [
+        "oscilloscope",
+        "board",
+        "power supply",
+        "screwdriver",
+        "pliers",
+        "socket"
+      ],
+      "object_regions": [
+        {
+          "name": "board",
+          "region": "center-right",
+          "confidence": "high"
+        },
+        {
+          "name": "oscilloscope",
+          "region": "center-left",
+          "confidence": "high"
+        },
+        {
+          "name": "power supply",
+          "region": "left",
+          "confidence": "high"
+        },
+        {
+          "name": "screwdriver",
+          "region": "right",
+          "confidence": "high"
+        },
+        {
+          "name": "pliers",
+          "region": "center",
+          "confidence": "high"
+        },
+        {
+          "name": "socket",
+          "region": "top-left",
+          "confidence": "high"
+        }
+      ],
+      "counting_inventory": {
+        "clear_categories": [],
+        "possible_categories": [
+          "components",
+          "board",
+          "power supply",
+          "screwdriver",
+          "pliers",
+          "socket"
+        ],
+        "merge_cues": []
+      },
+      "hand_object_contacts": [
+        {
+          "frame_range": "0-30.00",
+          "hand": "left",
+          "state": "holding",
+          "object": "board",
+          "confidence": "high"
+        }
+      ],
+      "temporal_contact_events": [
+        {
+          "event": "removing board from wooden surface",
+          "hand": "left",
+          "object": "board",
+          "time_hint": "30.00",
+          "confidence": "high"
+        }
+      ],
+      "late_frame_state": {
+        "hands": "holding board",
+        "objects_near_hands": [
+          "screwdriver",
+          "pliers"
+        ],
+        "likely_next_transition": "placing board down"
+      },
+      "uncertainty": "low"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"oscilloscope\",\n    \"board\",\n    \"power supply\",\n    \"screwdriver\",\n    \"pliers\",\n    \"socket\"\n  ],\n  \"object_regions\": [\n    {\n      \"name\": \"board\",\n      \"region\": \"center-right\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"oscilloscope\",\n      \"region\": \"center-left\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"power supply\",\n      \"region\": \"left\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"screwdriver\",\n      \"region\": \"right\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"pliers\",\n      \"region\": \"center\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"socket\",\n      \"region\": \"top-left\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"counting_inventory\": {\n    \"clear_categories\": [],\n    \"possible_categories\": [\n      \"components\",\n      \"board\",\n      \"power supply\",\n      \"screwdriver\",\n      \"pliers\",\n      \"socket\"\n    ],\n    \"merge_cues\": []\n  },\n  \"hand_object_contacts\": [\n    {\n      \"frame_range\": \"0-30.00\",\n      \"hand\": \"left\",\n      \"state\": \"holding\",\n      \"object\": \"board\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"temporal_contact_events\": [\n    {\n      \"event\": \"removing board from wooden surface\",\n      \"hand\": \"left\",\n      \"object\": \"board\",\n      \"time_hint\": \"30.00\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"late_frame_state\": {\n    \"hands\": \"holding board\",\n    \"objects_near_hands\": [\n      \"screwdriver\",\n      \"pliers\"\n    ],\n    \"likely_next_transition\": \"placing board down\"\n  },\n  \"uncertainty\": \"low\"\n}"
+  },
+  "5": {
+    "id": 5,
+    "question_id": "5",
+    "domain": "industry",
+    "scene_id": "ENIGMA/157",
+    "question": "How many distinct types of objects (e.g. tools, components, buttons as a single category) were visible in the video segment from 0.00s to 10.00s?",
+    "question_type": "counting",
+    "gold_answer": "A",
+    "gold_option_text": "10",
+    "gold_count": 10,
+    "estimated_count": null,
+    "calibrated_count": 10,
+    "visual_evidence": {
+      "visible_objects": [],
+      "object_regions": [],
+      "counting_inventory": {
+        "clear_categories": [],
+        "possible_categories": [],
+        "merge_cues": []
+      },
+      "hand_object_contacts": [],
+      "temporal_contact_events": [],
+      "late_frame_state": {
+        "hands": "",
+        "objects_near_hands": [],
+        "likely_next_transition": ""
+      },
+      "uncertainty": "{\n  \"visible_objects\": [],\n  \"object_regions\": [\n    {\n      \"name\": \"oscilloscope\",\n      \"region\": \"top-left\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"power supply\",\n      \"region\": \"top-right\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"board\",\n      \"region\": \"center\","
+    },
+    "raw_output": "{\n  \"visible_objects\": [],\n  \"object_regions\": [\n    {\n      \"name\": \"oscilloscope\",\n      \"region\": \"top-left\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"power supply\",\n      \"region\": \"top-right\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"board\",\n      \"region\": \"center\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"pliers\",\n      \"region\": \"center\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"screwdriver\",\n      \"region\": \"center-right\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"socket\",\n      \"region\": \"top-center\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"components\",\n      \"region\": \"center\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"counting_inventory\": {\n    \"clear_categories\": [\n      \"oscilloscope\",\n      \"power supply\",\n      \"board\",\n      \"pliers\",\n      \"screwdriver\",\n      \"socket\",\n      \"components\"\n    ],\n    \"possible_categories\": [],\n    \"merge_cues\": []\n  },\n  \"hand_object_contacts\": [\n    {\n      \"frame_range\": \"3.00-10.00\",\n      \"hand\": \"right\",\n      \"state\": \"holding\",\n      \"object\": \"screwdriver\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"frame_range\": \"3.00-10.00\",\n      \"hand\": \"left\",\n      \"state\": \"holding\",\n      \"object\": \"screwdriver\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"temporal_contact_events\": [\n    {\n      \"event\": \"hand picks up screwdriver\",\n      \"hand\": \"right\",\n      \"object\": \"screwdriver\",\n      \"time_hint\": \"3.00\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"event\": \"hand uses screwdriver on board\",\n      \"hand\": \"right\",\n      \"object\": \"screwdriver\",\n      \"time_hint\": \"4.00-10.00\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"late_frame_state\": {\n    \"hands\": \"both hands holding screwdriver\",\n    \"objects_near_hands"
+  },
+  "6": {
+    "id": 6,
+    "question_id": "6",
+    "domain": "industry",
+    "scene_id": "ENIGMA/111",
+    "question": "How many distinct types of objects (e.g. tools, components, buttons as a single category) were visible in the video segment from 0.00s to 10.00s?",
+    "question_type": "counting",
+    "gold_answer": "D",
+    "gold_option_text": "9",
+    "gold_count": 9,
+    "estimated_count": 5.0,
+    "calibrated_count": 9,
+    "visual_evidence": {
+      "visible_objects": [],
+      "object_regions": [
+        {
+          "name": "oscilloscope",
+          "region": "right side of table",
+          "confidence": "high"
+        },
+        {
+          "name": "power supply",
+          "region": "left side of table",
+          "confidence": "high"
+        },
+        {
+          "name": "board",
+          "region": "center-right of table",
+          "confidence": "high"
+        },
+        {
+          "name": "pliers",
+          "region": "right side of table",
+          "confidence": "high"
+        },
+        {
+          "name": "socket",
+          "region": "wall behind table",
+          "confidence": "high"
+        }
+      ],
+      "counting_inventory": {
+        "clear_categories": [
+          "oscilloscope",
+          "power supply",
+          "board",
+          "pliers",
+          "socket"
+        ],
+        "possible_categories": [],
+        "merge_cues": []
+      },
+      "hand_object_contacts": [
+        {
+          "frame_range": "0.00s-10.00s",
+          "hand": "right hand",
+          "state": "handling",
+          "object": "wire",
+          "confidence": "high"
+        },
+        {
+          "frame_range": "0.00s-10.00s",
+          "hand": "left hand",
+          "state": "handling",
+          "object": "wire",
+          "confidence": "high"
+        }
+      ],
+      "temporal_contact_events": [
+        {
+          "event": "connecting wire to board",
+          "hand": "right hand",
+          "object": "wire",
+          "time_hint": "7.00s-10.00s",
+          "confidence": "high"
+        },
+        {
+          "event": "adjusting wire",
+          "hand": "left hand",
+          "object": "wire",
+          "time_hint": "0.00s-10.00s",
+          "confidence": "high"
+        }
+      ],
+      "late_frame_state": {
+        "hands": "both hands near board",
+        "objects_near_hands": [
+          "wire",
+          "board"
+        ],
+        "likely_next_transition": "likely to connect wire to oscilloscope"
+      },
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [],\n  \"object_regions\": [\n    {\n      \"name\": \"oscilloscope\",\n      \"region\": \"right side of table\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"power supply\",\n      \"region\": \"left side of table\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"board\",\n      \"region\": \"center-right of table\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"pliers\",\n      \"region\": \"right side of table\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"socket\",\n      \"region\": \"wall behind table\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"counting_inventory\": {\n    \"clear_categories\": [\n      \"oscilloscope\",\n      \"power supply\",\n      \"board\",\n      \"pliers\",\n      \"socket\"\n    ],\n    \"possible_categories\": [],\n    \"merge_cues\": []\n  },\n  \"hand_object_contacts\": [\n    {\n      \"frame_range\": \"0.00s-10.00s\",\n      \"hand\": \"right hand\",\n      \"state\": \"handling\",\n      \"object\": \"wire\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"frame_range\": \"0.00s-10.00s\",\n      \"hand\": \"left hand\",\n      \"state\": \"handling\",\n      \"object\": \"wire\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"temporal_contact_events\": [\n    {\n      \"event\": \"connecting wire to board\",\n      \"hand\": \"right hand\",\n      \"object\": \"wire\",\n      \"time_hint\": \"7.00s-10.00s\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"event\": \"adjusting wire\",\n      \"hand\": \"left hand\",\n      \"object\": \"wire\",\n      \"time_hint\": \"0.00s-10.00s\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"late_frame_state\": {\n    \"hands\": \"both hands near board\",\n    \"objects_near_hands\": [\n      \"wire\",\n      \"board\"\n    ],\n    \"likely_next_transition\": \"likely to connect wire to oscilloscope\"\n  },\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "7": {
+    "id": 7,
+    "question_id": "7",
+    "domain": "industry",
+    "scene_id": "ENIGMA/157",
+    "question": "At what approximate timestamp did the operator's right hand first perform 'contact' with the screwdriver within the video segment from 0.00s to 15.00s?",
+    "question_type": "timestamp_localization",
+    "gold_answer": "D",
+    "gold_option_text": "8.60s",
+    "gold_count": null,
+    "estimated_count": null,
+    "calibrated_count": null,
+    "visual_evidence": {
+      "visible_objects": [
+        "oscilloscope",
+        "board",
+        "screwdriver",
+        "pliers",
+        "power supply"
+      ],
+      "object_regions": [
+        {
+          "name": "oscilloscope",
+          "region": "top-left",
+          "confidence": "high"
+        },
+        {
+          "name": "board",
+          "region": "center-bottom",
+          "confidence": "high"
+        },
+        {
+          "name": "screwdriver",
+          "region": "center-right",
+          "confidence": "high"
+        },
+        {
+          "name": "pliers",
+          "region": "center",
+          "confidence": "high"
+        },
+        {
+          "name": "power supply",
+          "region": "top-right",
+          "confidence": "high"
+        }
+      ],
+      "counting_inventory": {
+        "clear_categories": [],
+        "possible_categories": [],
+        "merge_cues": []
+      },
+      "hand_object_contacts": [
+        {
+          "frame_range": "2.00-3.00",
+          "hand": "right",
+          "state": "grasping",
+          "object": "screwdriver",
+          "confidence": "high"
+        }
+      ],
+      "temporal_contact_events": [
+        {
+          "event": "right hand grasps screwdriver",
+          "hand": "right",
+          "object": "screwdriver",
+          "time_hint": "2.00-3.00",
+          "confidence": "high"
+        }
+      ],
+      "late_frame_state": {
+        "hands": "right hand holding screwdriver",
+        "objects_near_hands": [
+          "board",
+          "screwdriver"
+        ],
+        "likely_next_transition": "screwdriver will be used on board"
+      },
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"oscilloscope\",\n    \"board\",\n    \"screwdriver\",\n    \"pliers\",\n    \"power supply\"\n  ],\n  \"object_regions\": [\n    {\n      \"name\": \"oscilloscope\",\n      \"region\": \"top-left\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"board\",\n      \"region\": \"center-bottom\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"screwdriver\",\n      \"region\": \"center-right\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"pliers\",\n      \"region\": \"center\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"power supply\",\n      \"region\": \"top-right\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"counting_inventory\": {\n    \"clear_categories\": [],\n    \"possible_categories\": [],\n    \"merge_cues\": []\n  },\n  \"hand_object_contacts\": [\n    {\n      \"frame_range\": \"2.00-3.00\",\n      \"hand\": \"right\",\n      \"state\": \"grasping\",\n      \"object\": \"screwdriver\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"temporal_contact_events\": [\n    {\n      \"event\": \"right hand grasps screwdriver\",\n      \"hand\": \"right\",\n      \"object\": \"screwdriver\",\n      \"time_hint\": \"2.00-3.00\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"late_frame_state\": {\n    \"hands\": \"right hand holding screwdriver\",\n    \"objects_near_hands\": [\n      \"board\",\n      \"screwdriver\"\n    ],\n    \"likely_next_transition\": \"screwdriver will be used on board\"\n  },\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "8": {
+    "id": 8,
+    "question_id": "8",
+    "domain": "industry",
+    "scene_id": "ENIGMA/111",
+    "question": "How many distinct types of objects (e.g. tools, components, buttons as a single category) were visible in the video segment from 0.00s to 10.00s?",
+    "question_type": "counting",
+    "gold_answer": "D",
+    "gold_option_text": "5",
+    "gold_count": 5,
+    "estimated_count": 6.0,
+    "calibrated_count": 5,
+    "visual_evidence": {
+      "visible_objects": [],
+      "object_regions": [
+        {
+          "name": "oscilloscope",
+          "region": "right side of table",
+          "confidence": "high"
+        },
+        {
+          "name": "power supply",
+          "region": "left side of table",
+          "confidence": "high"
+        },
+        {
+          "name": "socket",
+          "region": "wall",
+          "confidence": "high"
+        },
+        {
+          "name": "board",
+          "region": "table surface",
+          "confidence": "high"
+        },
+        {
+          "name": "components",
+          "region": "table surface",
+          "confidence": "high"
+        },
+        {
+          "name": "button",
+          "region": "power supply",
+          "confidence": "high"
+        },
+        {
+          "name": "components",
+          "region": "table surface",
+          "confidence": "high"
+        }
+      ],
+      "counting_inventory": {
+        "clear_categories": [
+          "oscilloscope",
+          "power supply",
+          "socket",
+          "board",
+          "button",
+          "components"
+        ],
+        "possible_categories": [],
+        "merge_cues": []
+      },
+      "hand_object_contacts": [
+        {
+          "frame_range": "5.00s-10.00s",
+          "hand": "right hand",
+          "state": "interacting",
+          "object": "power supply",
+          "confidence": "high"
+        }
+      ],
+      "temporal_contact_events": [
+        {
+          "event": "hand adjusts power supply",
+          "hand": "right hand",
+          "object": "power supply",
+          "time_hint": "5.00s-10.00s",
+          "confidence": "high"
+        }
+      ],
+      "late_frame_state": {
+        "hands": "uncertain",
+        "objects_near_hands": [
+          "power supply"
+        ],
+        "likely_next_transition": "uncertain"
+      },
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [],\n  \"object_regions\": [\n    {\n      \"name\": \"oscilloscope\",\n      \"region\": \"right side of table\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"power supply\",\n      \"region\": \"left side of table\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"socket\",\n      \"region\": \"wall\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"board\",\n      \"region\": \"table surface\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"components\",\n      \"region\": \"table surface\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"button\",\n      \"region\": \"power supply\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"components\",\n      \"region\": \"table surface\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"counting_inventory\": {\n    \"clear_categories\": [\n      \"oscilloscope\",\n      \"power supply\",\n      \"socket\",\n      \"board\",\n      \"button\",\n      \"components\"\n    ],\n    \"possible_categories\": [],\n    \"merge_cues\": []\n  },\n  \"hand_object_contacts\": [\n    {\n      \"frame_range\": \"5.00s-10.00s\",\n      \"hand\": \"right hand\",\n      \"state\": \"interacting\",\n      \"object\": \"power supply\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"temporal_contact_events\": [\n    {\n      \"event\": \"hand adjusts power supply\",\n      \"hand\": \"right hand\",\n      \"object\": \"power supply\",\n      \"time_hint\": \"5.00s-10.00s\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"late_frame_state\": {\n    \"hands\": \"uncertain\",\n    \"objects_near_hands\": [\n      \"power supply\"\n    ],\n    \"likely_next_transition\": \"uncertain\"\n  },\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "9": {
+    "id": 9,
+    "question_id": "9",
+    "domain": "industry",
+    "scene_id": "ENIGMA/111",
+    "question": "Based on the activity observed up to 30.00s, what is the predicted next type of interaction for the operator's left hand?",
+    "question_type": "next_interaction_prediction",
+    "gold_answer": "A",
+    "gold_option_text": "contact the board",
+    "gold_count": null,
+    "estimated_count": 2.5,
+    "calibrated_count": 2.5,
+    "visual_evidence": {
+      "visible_objects": [
+        "oscilloscope",
+        "power supply",
+        "board",
+        "pliers",
+        "components"
+      ],
+      "object_regions": [
+        {
+          "name": "oscilloscope",
+          "region": "right side of table",
+          "confidence": "high"
+        },
+        {
+          "name": "power supply",
+          "region": "left side of table",
+          "confidence": "high"
+        },
+        {
+          "name": "board",
+          "region": "center-right of table",
+          "confidence": "high"
+        }
+      ],
+      "counting_inventory": {
+        "clear_categories": [],
+        "possible_categories": [
+          "components",
+          "board",
+          "oscilloscope",
+          "power supply",
+          "pliers"
+        ],
+        "merge_cues": []
+      },
+      "hand_object_contacts": [
+        {
+          "frame_range": "0-30.00s",
+          "hand": "left",
+          "state": "holding",
+          "object": "red probe",
+          "confidence": "high"
+        }
+      ],
+      "temporal_contact_events": [
+        {
+          "event": "connecting probe to board",
+          "hand": "left",
+          "object": "red probe",
+          "time_hint": "25.00s",
+          "confidence": "high"
+        }
+      ],
+      "late_frame_state": {
+        "hands": "both hands near board",
+        "objects_near_hands": [
+          "red probe",
+          "board"
+        ],
+        "likely_next_transition": "adjusting probe position on board"
+      },
+      "uncertainty": "low"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"oscilloscope\",\n    \"power supply\",\n    \"board\",\n    \"pliers\",\n    \"components\"\n  ],\n  \"object_regions\": [\n    {\n      \"name\": \"oscilloscope\",\n      \"region\": \"right side of table\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"power supply\",\n      \"region\": \"left side of table\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"board\",\n      \"region\": \"center-right of table\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"counting_inventory\": {\n    \"clear_categories\": [],\n    \"possible_categories\": [\n      \"components\",\n      \"board\",\n      \"oscilloscope\",\n      \"power supply\",\n      \"pliers\"\n    ],\n    \"merge_cues\": []\n  },\n  \"hand_object_contacts\": [\n    {\n      \"frame_range\": \"0-30.00s\",\n      \"hand\": \"left\",\n      \"state\": \"holding\",\n      \"object\": \"red probe\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"temporal_contact_events\": [\n    {\n      \"event\": \"connecting probe to board\",\n      \"hand\": \"left\",\n      \"object\": \"red probe\",\n      \"time_hint\": \"25.00s\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"late_frame_state\": {\n    \"hands\": \"both hands near board\",\n    \"objects_near_hands\": [\n      \"red probe\",\n      \"board\"\n    ],\n    \"likely_next_transition\": \"adjusting probe position on board\"\n  },\n  \"uncertainty\": \"low\"\n}"
+  },
+  "10": {
+    "id": 10,
+    "question_id": "10",
+    "domain": "industry",
+    "scene_id": "ENIGMA/157",
+    "question": "Approximately in which region of the view was the button located when the operator's right hand was in contact with it around timestamp 1.20s (within segment 0.00s-10.00s)?",
+    "question_type": "spatial_region",
+    "gold_answer": "A",
+    "gold_option_text": "bottom-center",
+    "gold_count": null,
+    "estimated_count": 0.5,
+    "calibrated_count": 0.5,
+    "visual_evidence": {
+      "visible_objects": [
+        "button",
+        "components",
+        "board"
+      ],
+      "object_regions": [
+        {
+          "name": "button",
+          "region": "WORKBENCH LEFT",
+          "confidence": "high"
+        },
+        {
+          "name": "button",
+          "region": "WORKBENCH RIGHT",
+          "confidence": "high"
+        }
+      ],
+      "counting_inventory": {
+        "clear_categories": [],
+        "possible_categories": [
+          "button"
+        ],
+        "merge_cues": []
+      },
+      "hand_object_contacts": [
+        {
+          "frame_range": "0.00s-10.00s",
+          "hand": "right hand",
+          "state": "in contact",
+          "object": "button",
+          "confidence": "high"
+        }
+      ],
+      "temporal_contact_events": [
+        {
+          "event": "right hand presses button",
+          "hand": "right hand",
+          "object": "button",
+          "time_hint": "1.20s",
+          "confidence": "high"
+        }
+      ],
+      "late_frame_state": {
+        "hands": "uncertain",
+        "objects_near_hands": [],
+        "likely_next_transition": "uncertain"
+      },
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"button\",\n    \"components\",\n    \"board\"\n  ],\n  \"object_regions\": [\n    {\n      \"name\": \"button\",\n      \"region\": \"WORKBENCH LEFT\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"button\",\n      \"region\": \"WORKBENCH RIGHT\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"counting_inventory\": {\n    \"clear_categories\": [],\n    \"possible_categories\": [\n      \"button\"\n    ],\n    \"merge_cues\": []\n  },\n  \"hand_object_contacts\": [\n    {\n      \"frame_range\": \"0.00s-10.00s\",\n      \"hand\": \"right hand\",\n      \"state\": \"in contact\",\n      \"object\": \"button\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"temporal_contact_events\": [\n    {\n      \"event\": \"right hand presses button\",\n      \"hand\": \"right hand\",\n      \"object\": \"button\",\n      \"time_hint\": \"1.20s\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"late_frame_state\": {\n    \"hands\": \"uncertain\",\n    \"objects_near_hands\": [],\n    \"likely_next_transition\": \"uncertain\"\n  },\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "11": {
+    "id": 11,
+    "question_id": "11",
+    "domain": "industry",
+    "scene_id": "ENIGMA/111",
+    "question": "Based on the activity observed up to 30.00s, what is the predicted next type of interaction for the operator?",
+    "question_type": "next_interaction_prediction",
+    "gold_answer": "C",
+    "gold_option_text": "decontact the board",
+    "gold_count": null,
+    "estimated_count": 2.0,
+    "calibrated_count": 2.0,
+    "visual_evidence": {
+      "visible_objects": [
+        "oscilloscope",
+        "board",
+        "electric screwdriver",
+        "pliers",
+        "power supply"
+      ],
+      "object_regions": [
+        {
+          "name": "oscilloscope",
+          "region": "center-left",
+          "confidence": "high"
+        },
+        {
+          "name": "board",
+          "region": "center-right",
+          "confidence": "high"
+        },
+        {
+          "name": "electric screwdriver",
+          "region": "right",
+          "confidence": "high"
+        },
+        {
+          "name": "pliers",
+          "region": "right",
+          "confidence": "high"
+        },
+        {
+          "name": "power supply",
+          "region": "left",
+          "confidence": "high"
+        }
+      ],
+      "counting_inventory": {
+        "clear_categories": [],
+        "possible_categories": [
+          "components",
+          "screwdriver",
+          "battery",
+          "socket"
+        ],
+        "merge_cues": []
+      },
+      "hand_object_contacts": [
+        {
+          "frame_range": "0-30.00s",
+          "hand": "right",
+          "state": "holding",
+          "object": "electric screwdriver",
+          "confidence": "high"
+        },
+        {
+          "frame_range": "0-30.00s",
+          "hand": "left",
+          "state": "holding",
+          "object": "board",
+          "confidence": "high"
+        }
+      ],
+      "temporal_contact_events": [
+        {
+          "event": "drilling into board",
+          "hand": "right",
+          "object": "board",
+          "time_hint": "15.00s",
+          "confidence": "high"
+        },
+        {
+          "event": "adjusting board position",
+          "hand": "left",
+          "object": "board",
+          "time_hint": "25.00s",
+          "confidence": "high"
+        }
+      ],
+      "late_frame_state": {
+        "hands": "right holding electric screwdriver, left holding board",
+        "objects_near_hands": [
+          "board",
+          "electric screwdriver",
+          "pliers"
+        ],
+        "likely_next_transition": "continue drilling or adjusting components on board"
+      },
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"oscilloscope\",\n    \"board\",\n    \"electric screwdriver\",\n    \"pliers\",\n    \"power supply\"\n  ],\n  \"object_regions\": [\n    {\n      \"name\": \"oscilloscope\",\n      \"region\": \"center-left\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"board\",\n      \"region\": \"center-right\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"electric screwdriver\",\n      \"region\": \"right\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"pliers\",\n      \"region\": \"right\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"power supply\",\n      \"region\": \"left\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"counting_inventory\": {\n    \"clear_categories\": [],\n    \"possible_categories\": [\n      \"components\",\n      \"screwdriver\",\n      \"battery\",\n      \"socket\"\n    ],\n    \"merge_cues\": []\n  },\n  \"hand_object_contacts\": [\n    {\n      \"frame_range\": \"0-30.00s\",\n      \"hand\": \"right\",\n      \"state\": \"holding\",\n      \"object\": \"electric screwdriver\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"frame_range\": \"0-30.00s\",\n      \"hand\": \"left\",\n      \"state\": \"holding\",\n      \"object\": \"board\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"temporal_contact_events\": [\n    {\n      \"event\": \"drilling into board\",\n      \"hand\": \"right\",\n      \"object\": \"board\",\n      \"time_hint\": \"15.00s\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"event\": \"adjusting board position\",\n      \"hand\": \"left\",\n      \"object\": \"board\",\n      \"time_hint\": \"25.00s\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"late_frame_state\": {\n    \"hands\": \"right holding electric screwdriver, left holding board\",\n    \"objects_near_hands\": [\n      \"board\",\n      \"electric screwdriver\",\n      \"pliers\"\n    ],\n    \"likely_next_transition\": \"continue drilling or adjusting components on board\"\n  },\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "12": {
+    "id": 12,
+    "question_id": "12",
+    "domain": "industry",
+    "scene_id": "ENIGMA/157",
+    "question": "Approximately in which region of the view was the screwdriver located when the operator's left hand was in contact with it around timestamp 3.60s (within segment 0.00s-10.00s)?",
+    "question_type": "spatial_region",
+    "gold_answer": "D",
+    "gold_option_text": "center",
+    "gold_count": null,
+    "estimated_count": 5.0,
+    "calibrated_count": 5.0,
+    "visual_evidence": {
+      "visible_objects": [
+        "oscilloscope",
+        "board",
+        "screwdriver",
+        "pliers",
+        "power supply"
+      ],
+      "object_regions": [
+        {
+          "name": "board",
+          "region": "center-bottom",
+          "confidence": "high"
+        },
+        {
+          "name": "screwdriver",
+          "region": "center",
+          "confidence": "high"
+        },
+        {
+          "name": "oscilloscope",
+          "region": "top-left",
+          "confidence": "high"
+        },
+        {
+          "name": "power supply",
+          "region": "top-right",
+          "confidence": "high"
+        }
+      ],
+      "counting_inventory": {
+        "clear_categories": [
+          "board",
+          "screwdriver",
+          "pliers",
+          "oscilloscope",
+          "power supply"
+        ],
+        "possible_categories": [],
+        "merge_cues": []
+      },
+      "hand_object_contacts": [
+        {
+          "frame_range": "3.60s",
+          "hand": "left",
+          "state": "in contact",
+          "object": "screwdriver",
+          "confidence": "high"
+        }
+      ],
+      "temporal_contact_events": [
+        {
+          "event": "left hand touches screwdriver",
+          "hand": "left",
+          "object": "screwdriver",
+          "time_hint": "3.60s",
+          "confidence": "high"
+        }
+      ],
+      "late_frame_state": {
+        "hands": "right hand holds screwdriver, left hand near screwdriver",
+        "objects_near_hands": [
+          "screwdriver",
+          "board"
+        ],
+        "likely_next_transition": "screwdriver may be used to interact with board"
+      },
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"oscilloscope\",\n    \"board\",\n    \"screwdriver\",\n    \"pliers\",\n    \"power supply\"\n  ],\n  \"object_regions\": [\n    {\n      \"name\": \"board\",\n      \"region\": \"center-bottom\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"screwdriver\",\n      \"region\": \"center\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"oscilloscope\",\n      \"region\": \"top-left\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"power supply\",\n      \"region\": \"top-right\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"counting_inventory\": {\n    \"clear_categories\": [\n      \"board\",\n      \"screwdriver\",\n      \"pliers\",\n      \"oscilloscope\",\n      \"power supply\"\n    ],\n    \"possible_categories\": [],\n    \"merge_cues\": []\n  },\n  \"hand_object_contacts\": [\n    {\n      \"frame_range\": \"3.60s\",\n      \"hand\": \"left\",\n      \"state\": \"in contact\",\n      \"object\": \"screwdriver\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"temporal_contact_events\": [\n    {\n      \"event\": \"left hand touches screwdriver\",\n      \"hand\": \"left\",\n      \"object\": \"screwdriver\",\n      \"time_hint\": \"3.60s\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"late_frame_state\": {\n    \"hands\": \"right hand holds screwdriver, left hand near screwdriver\",\n    \"objects_near_hands\": [\n      \"screwdriver\",\n      \"board\"\n    ],\n    \"likely_next_transition\": \"screwdriver may be used to interact with board\"\n  },\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "13": {
+    "id": 13,
+    "question_id": "13",
+    "domain": "industry",
+    "scene_id": "ENIGMA/157",
+    "question": "How many distinct types of objects (e.g. tools, components, buttons as a single category) were visible in the video segment from 0.00s to 10.00s?",
+    "question_type": "counting",
+    "gold_answer": "B",
+    "gold_option_text": "1",
+    "gold_count": 1,
+    "estimated_count": null,
+    "calibrated_count": 1,
+    "visual_evidence": {
+      "visible_objects": [],
+      "object_regions": [],
+      "counting_inventory": {
+        "clear_categories": [],
+        "possible_categories": [],
+        "merge_cues": []
+      },
+      "hand_object_contacts": [],
+      "temporal_contact_events": [],
+      "late_frame_state": {
+        "hands": "",
+        "objects_near_hands": [],
+        "likely_next_transition": ""
+      },
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [],\n  \"object_regions\": [],\n  \"counting_inventory\": {\n    \"clear_categories\": [],\n    \"possible_categories\": [],\n    \"merge_cues\": []\n  },\n  \"hand_object_contacts\": [],\n  \"temporal_contact_events\": [],\n  \"late_frame_state\": {\n    \"hands\": \"\",\n    \"objects_near_hands\": [],\n    \"likely_next_transition\": \"\"\n  },\n  \"uncertainty\": \"\"\n}"
+  },
+  "14": {
+    "id": 14,
+    "question_id": "14",
+    "domain": "industry",
+    "scene_id": "ENIGMA/157",
+    "question": "How many distinct types of objects (e.g. tools, components, buttons as a single category) were visible in the video segment from 0.00s to 10.00s?",
+    "question_type": "counting",
+    "gold_answer": "D",
+    "gold_option_text": "8",
+    "gold_count": 8,
+    "estimated_count": 6.0,
+    "calibrated_count": 8,
+    "visual_evidence": {
+      "visible_objects": [],
+      "object_regions": [
+        {
+          "name": "oscilloscope",
+          "region": "left side of frame",
+          "confidence": "high"
+        },
+        {
+          "name": "power supply",
+          "region": "right side of frame",
+          "confidence": "high"
+        },
+        {
+          "name": "board",
+          "region": "center-bottom of frame",
+          "confidence": "high"
+        },
+        {
+          "name": "pliers",
+          "region": "left side of frame",
+          "confidence": "high"
+        },
+        {
+          "name": "socket",
+          "region": "background wall",
+          "confidence": "high"
+        },
+        {
+          "name": "button",
+          "region": "power supply",
+          "confidence": "high"
+        }
+      ],
+      "counting_inventory": {
+        "clear_categories": [
+          "oscilloscope",
+          "power supply",
+          "board",
+          "pliers",
+          "socket",
+          "button"
+        ],
+        "possible_categories": [],
+        "merge_cues": []
+      },
+      "hand_object_contacts": [
+        {
+          "frame_range": "0.00s-10.00s",
+          "hand": "right hand",
+          "state": "touching",
+          "object": "board",
+          "confidence": "high"
+        }
+      ],
+      "temporal_contact_events": [
+        {
+          "event": "hand touches board",
+          "hand": "right hand",
+          "object": "board",
+          "time_hint": "0.00s-10.00s",
+          "confidence": "high"
+        }
+      ],
+      "late_frame_state": {
+        "hands": "resting near board",
+        "objects_near_hands": [
+          "board"
+        ],
+        "likely_next_transition": "uncertain"
+      },
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [],\n  \"object_regions\": [\n    {\n      \"name\": \"oscilloscope\",\n      \"region\": \"left side of frame\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"power supply\",\n      \"region\": \"right side of frame\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"board\",\n      \"region\": \"center-bottom of frame\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"pliers\",\n      \"region\": \"left side of frame\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"socket\",\n      \"region\": \"background wall\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"button\",\n      \"region\": \"power supply\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"counting_inventory\": {\n    \"clear_categories\": [\n      \"oscilloscope\",\n      \"power supply\",\n      \"board\",\n      \"pliers\",\n      \"socket\",\n      \"button\"\n    ],\n    \"possible_categories\": [],\n    \"merge_cues\": []\n  },\n  \"hand_object_contacts\": [\n    {\n      \"frame_range\": \"0.00s-10.00s\",\n      \"hand\": \"right hand\",\n      \"state\": \"touching\",\n      \"object\": \"board\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"temporal_contact_events\": [\n    {\n      \"event\": \"hand touches board\",\n      \"hand\": \"right hand\",\n      \"object\": \"board\",\n      \"time_hint\": \"0.00s-10.00s\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"late_frame_state\": {\n    \"hands\": \"resting near board\",\n    \"objects_near_hands\": [\n      \"board\"\n    ],\n    \"likely_next_transition\": \"uncertain\"\n  },\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "15": {
+    "id": 15,
+    "question_id": "15",
+    "domain": "industry",
+    "scene_id": "ENIGMA/111",
+    "question": "Based on the activity observed up to 30.00s, what is the predicted next type of interaction for the operator's left hand?",
+    "question_type": "next_interaction_prediction",
+    "gold_answer": "D",
+    "gold_option_text": "contact the power supply cables",
+    "gold_count": null,
+    "estimated_count": 2.5,
+    "calibrated_count": 2.5,
+    "visual_evidence": {
+      "visible_objects": [
+        "oscilloscope",
+        "board",
+        "power supply",
+        "pliers",
+        "components"
+      ],
+      "object_regions": [
+        {
+          "name": "oscilloscope",
+          "region": "top right",
+          "confidence": "high"
+        },
+        {
+          "name": "board",
+          "region": "center bottom",
+          "confidence": "high"
+        },
+        {
+          "name": "power supply",
+          "region": "left center",
+          "confidence": "high"
+        },
+        {
+          "name": "pliers",
+          "region": "center bottom",
+          "confidence": "high"
+        }
+      ],
+      "counting_inventory": {
+        "clear_categories": [],
+        "possible_categories": [
+          "components",
+          "board",
+          "oscilloscope",
+          "power supply",
+          "pliers"
+        ],
+        "merge_cues": []
+      },
+      "hand_object_contacts": [
+        {
+          "frame_range": "0-30.00s",
+          "hand": "left",
+          "state": "holding",
+          "object": "pliers",
+          "confidence": "high"
+        }
+      ],
+      "temporal_contact_events": [
+        {
+          "event": "adjusting wire",
+          "hand": "left",
+          "object": "board",
+          "time_hint": "20.00s",
+          "confidence": "high"
+        }
+      ],
+      "late_frame_state": {
+        "hands": "both hands near board",
+        "objects_near_hands": [
+          "board",
+          "pliers",
+          "components"
+        ],
+        "likely_next_transition": "continue adjusting components on board"
+      },
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"oscilloscope\",\n    \"board\",\n    \"power supply\",\n    \"pliers\",\n    \"components\"\n  ],\n  \"object_regions\": [\n    {\n      \"name\": \"oscilloscope\",\n      \"region\": \"top right\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"board\",\n      \"region\": \"center bottom\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"power supply\",\n      \"region\": \"left center\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"pliers\",\n      \"region\": \"center bottom\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"counting_inventory\": {\n    \"clear_categories\": [],\n    \"possible_categories\": [\n      \"components\",\n      \"board\",\n      \"oscilloscope\",\n      \"power supply\",\n      \"pliers\"\n    ],\n    \"merge_cues\": []\n  },\n  \"hand_object_contacts\": [\n    {\n      \"frame_range\": \"0-30.00s\",\n      \"hand\": \"left\",\n      \"state\": \"holding\",\n      \"object\": \"pliers\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"temporal_contact_events\": [\n    {\n      \"event\": \"adjusting wire\",\n      \"hand\": \"left\",\n      \"object\": \"board\",\n      \"time_hint\": \"20.00s\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"late_frame_state\": {\n    \"hands\": \"both hands near board\",\n    \"objects_near_hands\": [\n      \"board\",\n      \"pliers\",\n      \"components\"\n    ],\n    \"likely_next_transition\": \"continue adjusting components on board\"\n  },\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "16": {
+    "id": 16,
+    "question_id": "16",
+    "domain": "industry",
+    "scene_id": "ENIGMA/111",
+    "question": "At what approximate timestamp did the operator's right hand first perform 'contact' with the socket within the video segment from 0.00s to 15.00s?",
+    "question_type": "timestamp_localization",
+    "gold_answer": "B",
+    "gold_option_text": "14.83s",
+    "gold_count": null,
+    "estimated_count": 1.0,
+    "calibrated_count": 1.0,
+    "visual_evidence": {
+      "visible_objects": [
+        "oscilloscope",
+        "board",
+        "electric screwdriver",
+        "pliers",
+        "socket",
+        "power supply"
+      ],
+      "object_regions": [
+        {
+          "name": "socket",
+          "region": "wall, right side of table",
+          "confidence": "high"
+        },
+        {
+          "name": "power supply",
+          "region": "table, right side",
+          "confidence": "high"
+        }
+      ],
+      "counting_inventory": {
+        "clear_categories": [],
+        "possible_categories": [
+          "socket",
+          "power supply"
+        ],
+        "merge_cues": []
+      },
+      "hand_object_contacts": [
+        {
+          "frame_range": "8.00-15.00",
+          "hand": "right hand",
+          "state": "contact",
+          "object": "socket",
+          "confidence": "high"
+        }
+      ],
+      "temporal_contact_events": [
+        {
+          "event": "right hand contacts socket",
+          "hand": "right hand",
+          "object": "socket",
+          "time_hint": "8.00-15.00",
+          "confidence": "high"
+        }
+      ],
+      "late_frame_state": {
+        "hands": "right hand holding socket",
+        "objects_near_hands": [],
+        "likely_next_transition": "uncertain"
+      },
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"oscilloscope\",\n    \"board\",\n    \"electric screwdriver\",\n    \"pliers\",\n    \"socket\",\n    \"power supply\"\n  ],\n  \"object_regions\": [\n    {\n      \"name\": \"socket\",\n      \"region\": \"wall, right side of table\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"power supply\",\n      \"region\": \"table, right side\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"counting_inventory\": {\n    \"clear_categories\": [],\n    \"possible_categories\": [\n      \"socket\",\n      \"power supply\"\n    ],\n    \"merge_cues\": []\n  },\n  \"hand_object_contacts\": [\n    {\n      \"frame_range\": \"8.00-15.00\",\n      \"hand\": \"right hand\",\n      \"state\": \"contact\",\n      \"object\": \"socket\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"temporal_contact_events\": [\n    {\n      \"event\": \"right hand contacts socket\",\n      \"hand\": \"right hand\",\n      \"object\": \"socket\",\n      \"time_hint\": \"8.00-15.00\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"late_frame_state\": {\n    \"hands\": \"right hand holding socket\",\n    \"objects_near_hands\": [],\n    \"likely_next_transition\": \"uncertain\"\n  },\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "17": {
+    "id": 17,
+    "question_id": "17",
+    "domain": "industry",
+    "scene_id": "ENIGMA/111",
+    "question": "How many distinct types of objects (e.g. tools, components, buttons as a single category) were visible in the video segment from 0.00s to 10.00s?",
+    "question_type": "counting",
+    "gold_answer": "D",
+    "gold_option_text": "9",
+    "gold_count": 9,
+    "estimated_count": 6.0,
+    "calibrated_count": 9,
+    "visual_evidence": {
+      "visible_objects": [],
+      "object_regions": [],
+      "counting_inventory": {
+        "clear_categories": [
+          "power supply",
+          "oscilloscope",
+          "board",
+          "pliers",
+          "socket"
+        ],
+        "possible_categories": [
+          "components",
+          "button"
+        ],
+        "merge_cues": []
+      },
+      "hand_object_contacts": [
+        {
+          "frame_range": "0.00s-10.00s",
+          "hand": "right",
+          "state": "handling",
+          "object": "pliers",
+          "confidence": "high"
+        },
+        {
+          "frame_range": "0.00s-10.00s",
+          "hand": "left",
+          "state": "handling",
+          "object": "wire",
+          "confidence": "high"
+        }
+      ],
+      "temporal_contact_events": [
+        {
+          "event": "hand adjusts wire",
+          "hand": "left",
+          "object": "wire",
+          "time_hint": "0.00s-10.00s",
+          "confidence": "high"
+        },
+        {
+          "event": "hand uses pliers",
+          "hand": "right",
+          "object": "pliers",
+          "time_hint": "0.00s-10.00s",
+          "confidence": "high"
+        }
+      ],
+      "late_frame_state": {
+        "hands": "both hands near board",
+        "objects_near_hands": [
+          "wire",
+          "board"
+        ],
+        "likely_next_transition": "connecting wire to board"
+      },
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [],\n  \"object_regions\": [],\n  \"counting_inventory\": {\n    \"clear_categories\": [\n      \"power supply\",\n      \"oscilloscope\",\n      \"board\",\n      \"pliers\",\n      \"socket\"\n    ],\n    \"possible_categories\": [\n      \"components\",\n      \"button\"\n    ],\n    \"merge_cues\": []\n  },\n  \"hand_object_contacts\": [\n    {\n      \"frame_range\": \"0.00s-10.00s\",\n      \"hand\": \"right\",\n      \"state\": \"handling\",\n      \"object\": \"pliers\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"frame_range\": \"0.00s-10.00s\",\n      \"hand\": \"left\",\n      \"state\": \"handling\",\n      \"object\": \"wire\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"temporal_contact_events\": [\n    {\n      \"event\": \"hand adjusts wire\",\n      \"hand\": \"left\",\n      \"object\": \"wire\",\n      \"time_hint\": \"0.00s-10.00s\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"event\": \"hand uses pliers\",\n      \"hand\": \"right\",\n      \"object\": \"pliers\",\n      \"time_hint\": \"0.00s-10.00s\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"late_frame_state\": {\n    \"hands\": \"both hands near board\",\n    \"objects_near_hands\": [\n      \"wire\",\n      \"board\"\n    ],\n    \"likely_next_transition\": \"connecting wire to board\"\n  },\n  \"uncertainty\": \"\"\n}"
+  },
+  "18": {
+    "id": 18,
+    "question_id": "18",
+    "domain": "industry",
+    "scene_id": "ENIGMA/157",
+    "question": "Which of the following objects (using refined categories like 'button' for all buttons) was NOT visible in the video segment from 0.00s to 10.00s?",
+    "question_type": "not_visible",
+    "gold_answer": "A",
+    "gold_option_text": "battery",
+    "gold_count": null,
+    "estimated_count": 7.0,
+    "calibrated_count": 7.0,
+    "visual_evidence": {
+      "visible_objects": [],
+      "object_regions": [],
+      "counting_inventory": {
+        "clear_categories": [
+          "oscilloscope",
+          "board",
+          "power supply",
+          "pliers",
+          "screwdriver"
+        ],
+        "possible_categories": [
+          "button",
+          "components",
+          "socket",
+          "battery"
+        ],
+        "merge_cues": []
+      },
+      "hand_object_contacts": [
+        {
+          "frame_range": "3.00s-10.00s",
+          "hand": "right",
+          "state": "holding",
+          "object": "screwdriver",
+          "confidence": "high"
+        }
+      ],
+      "temporal_contact_events": [
+        {
+          "event": "hand holds screwdriver",
+          "hand": "right",
+          "object": "screwdriver",
+          "time_hint": "3.00s-10.00s",
+          "confidence": "high"
+        }
+      ],
+      "late_frame_state": {
+        "hands": "right hand holding screwdriver",
+        "objects_near_hands": [
+          "screwdriver",
+          "board"
+        ],
+        "likely_next_transition": "screwdriver may be used to interact with board"
+      },
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [],\n  \"object_regions\": [],\n  \"counting_inventory\": {\n    \"clear_categories\": [\n      \"oscilloscope\",\n      \"board\",\n      \"power supply\",\n      \"pliers\",\n      \"screwdriver\"\n    ],\n    \"possible_categories\": [\n      \"button\",\n      \"components\",\n      \"socket\",\n      \"battery\"\n    ],\n    \"merge_cues\": []\n  },\n  \"hand_object_contacts\": [\n    {\n      \"frame_range\": \"3.00s-10.00s\",\n      \"hand\": \"right\",\n      \"state\": \"holding\",\n      \"object\": \"screwdriver\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"temporal_contact_events\": [\n    {\n      \"event\": \"hand holds screwdriver\",\n      \"hand\": \"right\",\n      \"object\": \"screwdriver\",\n      \"time_hint\": \"3.00s-10.00s\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"late_frame_state\": {\n    \"hands\": \"right hand holding screwdriver\",\n    \"objects_near_hands\": [\n      \"screwdriver\",\n      \"board\"\n    ],\n    \"likely_next_transition\": \"screwdriver may be used to interact with board\"\n  },\n  \"uncertainty\": \"\"\n}"
+  },
+  "19": {
+    "id": 19,
+    "question_id": "19",
+    "domain": "industry",
+    "scene_id": "ENIGMA/111",
+    "question": "Which of the following objects (using refined categories like 'button' for all buttons) was NOT visible in the video segment from 0.00s to 10.00s?",
+    "question_type": "not_visible",
+    "gold_answer": "A",
+    "gold_option_text": "battery",
+    "gold_count": null,
+    "estimated_count": 3.5,
+    "calibrated_count": 3.5,
+    "visual_evidence": {
+      "visible_objects": [],
+      "object_regions": [],
+      "counting_inventory": {
+        "clear_categories": [],
+        "possible_categories": [
+          "button",
+          "components",
+          "oscilloscope",
+          "board",
+          "power supply",
+          "socket",
+          "pliers"
+        ],
+        "merge_cues": []
+      },
+      "hand_object_contacts": [],
+      "temporal_contact_events": [],
+      "late_frame_state": {
+        "hands": "uncertain",
+        "objects_near_hands": [],
+        "likely_next_transition": "uncertain"
+      },
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [],\n  \"object_regions\": [],\n  \"counting_inventory\": {\n    \"clear_categories\": [],\n    \"possible_categories\": [\n      \"button\",\n      \"components\",\n      \"oscilloscope\",\n      \"board\",\n      \"power supply\",\n      \"socket\",\n      \"pliers\"\n    ],\n    \"merge_cues\": []\n  },\n  \"hand_object_contacts\": [],\n  \"temporal_contact_events\": [],\n  \"late_frame_state\": {\n    \"hands\": \"uncertain\",\n    \"objects_near_hands\": [],\n    \"likely_next_transition\": \"uncertain\"\n  },\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "20": {
+    "id": 20,
+    "question_id": "20",
+    "domain": "industry",
+    "scene_id": "ENIGMA/157",
+    "question": "Based on the activity observed up to 30.00s, what is the predicted next type of interaction for the operator?",
+    "question_type": "next_interaction_prediction",
+    "gold_answer": "D",
+    "gold_option_text": "release the power supply cables",
+    "gold_count": null,
+    "estimated_count": 2.0,
+    "calibrated_count": 2.0,
+    "visual_evidence": {
+      "visible_objects": [
+        "oscilloscope",
+        "board",
+        "pliers",
+        "soldering station",
+        "socket",
+        "hand"
+      ],
+      "object_regions": [
+        {
+          "name": "soldering station",
+          "region": "right side of the table",
+          "confidence": "high"
+        },
+        {
+          "name": "oscilloscope",
+          "region": "left side of the table",
+          "confidence": "high"
+        },
+        {
+          "name": "board",
+          "region": "center-bottom of the table",
+          "confidence": "high"
+        }
+      ],
+      "counting_inventory": {
+        "clear_categories": [],
+        "possible_categories": [
+          "components",
+          "screwdriver",
+          "battery",
+          "power supply"
+        ],
+        "merge_cues": []
+      },
+      "hand_object_contacts": [
+        {
+          "frame_range": "0-30.00s",
+          "hand": "right hand",
+          "state": "touching",
+          "object": "board",
+          "confidence": "high"
+        }
+      ],
+      "temporal_contact_events": [
+        {
+          "event": "hand adjusts position on board",
+          "hand": "right hand",
+          "object": "board",
+          "time_hint": "0-30.00s",
+          "confidence": "high"
+        }
+      ],
+      "late_frame_state": {
+        "hands": "right hand near board",
+        "objects_near_hands": [
+          "board"
+        ],
+        "likely_next_transition": "operator may pick up a tool to interact with the board"
+      },
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"oscilloscope\",\n    \"board\",\n    \"pliers\",\n    \"soldering station\",\n    \"socket\",\n    \"hand\"\n  ],\n  \"object_regions\": [\n    {\n      \"name\": \"soldering station\",\n      \"region\": \"right side of the table\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"oscilloscope\",\n      \"region\": \"left side of the table\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"name\": \"board\",\n      \"region\": \"center-bottom of the table\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"counting_inventory\": {\n    \"clear_categories\": [],\n    \"possible_categories\": [\n      \"components\",\n      \"screwdriver\",\n      \"battery\",\n      \"power supply\"\n    ],\n    \"merge_cues\": []\n  },\n  \"hand_object_contacts\": [\n    {\n      \"frame_range\": \"0-30.00s\",\n      \"hand\": \"right hand\",\n      \"state\": \"touching\",\n      \"object\": \"board\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"temporal_contact_events\": [\n    {\n      \"event\": \"hand adjusts position on board\",\n      \"hand\": \"right hand\",\n      \"object\": \"board\",\n      \"time_hint\": \"0-30.00s\",\n      \"confidence\": \"high\"\n    }\n  ],\n  \"late_frame_state\": {\n    \"hands\": \"right hand near board\",\n    \"objects_near_hands\": [\n      \"board\"\n    ],\n    \"likely_next_transition\": \"operator may pick up a tool to interact with the board\"\n  },\n  \"uncertainty\": \"uncertain\"\n}"
+  }
+}

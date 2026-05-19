@@ -1,0 +1,25 @@
+# Mixed-all Yes/No RAG inference config.
+
+domain: mixed_all_rag
+model_dir: /share/home/group5/workspace_egocross/output/yesno_experts_merged_rag/mixed_all
+input_json: /share/home/group5/workspace_egocross/EgoCross_test/egocross_testbed/test.json
+output_json: /share/home/group5/workspace_egocross/output/yesno_experts_test_eval_rag/mixed_all_predictions.json
+
+prompt_mode: enhanced
+question_type_cache: /share/home/group5/workspace_egocross/rag_utlis/cache/question_types_support.json
+visual_notes_cache: /share/home/group5/workspace_egocross/rag_utlis/cache/visual_notes_test_all.json
+industry_memory_cache: /share/home/group5/workspace_egocross/rag_utlis/cache/industry_memory_test/industry_memory.json
+
+max_frames: 16
+detail_max_frames: 16
+global_frames: 16
+detail_frames: 16
+temporal_frames: 24
+prediction_frames: 24
+
+text_prior: false
+score_mode: next-token
+save_details: true
+max_samples: 0
+yes_candidates: Yes, Yes
+no_candidates: No, No

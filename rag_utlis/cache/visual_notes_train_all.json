@@ -1,0 +1,2699 @@
+{
+  "1": {
+    "id": 1,
+    "question_id": "1",
+    "domain": "animal",
+    "question_type": "animal_identity",
+    "question": "What type of animal is featured in this egocentric video segment?",
+    "visual_notes": {
+      "visible_objects": [
+        "rocky terrain",
+        "pipe",
+        "whiskers",
+        "animal face"
+      ],
+      "main_actions": [
+        "moving through rocky terrain",
+        "approaching pipe",
+        "sniffing ground"
+      ],
+      "spatial_relations": [
+        "animal face close to ground",
+        "pipe embedded in rocky terrain",
+        "animal moving toward pipe"
+      ],
+      "temporal_events": [
+        "animal navigating rocky area",
+        "animal approaching pipe",
+        "animal sniffing near pipe"
+      ],
+      "counting_cues": [],
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"rocky terrain\",\n    \"pipe\",\n    \"whiskers\",\n    \"animal face\"\n  ],\n  \"main_actions\": [\n    \"moving through rocky terrain\",\n    \"approaching pipe\",\n    \"sniffing ground\"\n  ],\n  \"spatial_relations\": [\n    \"animal face close to ground\",\n    \"pipe embedded in rocky terrain\",\n    \"animal moving toward pipe\"\n  ],\n  \"temporal_events\": [\n    \"animal navigating rocky area\",\n    \"animal approaching pipe\",\n    \"animal sniffing near pipe\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "2": {
+    "id": 2,
+    "question_id": "2",
+    "domain": "animal",
+    "question_type": "animal_identity",
+    "question": "What type of animal is featured in this egocentric video segment?",
+    "visual_notes": {
+      "visible_objects": [
+        "animal",
+        "food",
+        "dry grass",
+        "ground"
+      ],
+      "main_actions": [
+        "licking",
+        "eating"
+      ],
+      "spatial_relations": [
+        "animal positioned above food",
+        "food on ground",
+        "dry grass surrounding food"
+      ],
+      "temporal_events": [
+        "animal extends tongue to food",
+        "animal retracts tongue",
+        "animal continues licking food"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"animal\",\n    \"food\",\n    \"dry grass\",\n    \"ground\"\n  ],\n  \"main_actions\": [\n    \"licking\",\n    \"eating\"\n  ],\n  \"spatial_relations\": [\n    \"animal positioned above food\",\n    \"food on ground\",\n    \"dry grass surrounding food\"\n  ],\n  \"temporal_events\": [\n    \"animal extends tongue to food\",\n    \"animal retracts tongue\",\n    \"animal continues licking food\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "3": {
+    "id": 3,
+    "question_id": "3",
+    "domain": "animal",
+    "question_type": "interaction_object",
+    "question": "What object is the cat interacting with in this video segment?",
+    "visual_notes": {
+      "visible_objects": [
+        "tree branches",
+        "moss",
+        "dry grass",
+        "tree trunk"
+      ],
+      "main_actions": [],
+      "spatial_relations": [
+        "tree branches are intertwined",
+        "moss is growing on tree trunk",
+        "tree trunk is surrounded by branches"
+      ],
+      "temporal_events": [],
+      "counting_cues": [],
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"tree branches\",\n    \"moss\",\n    \"dry grass\",\n    \"tree trunk\"\n  ],\n  \"main_actions\": [],\n  \"spatial_relations\": [\n    \"tree branches are intertwined\",\n    \"moss is growing on tree trunk\",\n    \"tree trunk is surrounded by branches\"\n  ],\n  \"temporal_events\": [],\n  \"counting_cues\": [],\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "4": {
+    "id": 4,
+    "question_id": "4",
+    "domain": "animal",
+    "question_type": "animal_identity",
+    "question": "What type of animal is featured in this egocentric video segment?",
+    "visual_notes": {
+      "visible_objects": [
+        "grass",
+        "tree",
+        "wooden structure",
+        "bushes",
+        "dry twigs",
+        "house",
+        "sky"
+      ],
+      "main_actions": [
+        "moving through vegetation",
+        "approaching a tree",
+        "navigating a grassy slope"
+      ],
+      "spatial_relations": [
+        "animal moving through bushes",
+        "animal near tree",
+        "animal on grassy ground",
+        "wooden structure in background",
+        "house visible in distance"
+      ],
+      "temporal_events": [
+        "camera moves forward through vegetation",
+        "camera pans to show wooden structure",
+        "camera moves toward tree"
+      ],
+      "counting_cues": [],
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"grass\",\n    \"tree\",\n    \"wooden structure\",\n    \"bushes\",\n    \"dry twigs\",\n    \"house\",\n    \"sky\"\n  ],\n  \"main_actions\": [\n    \"moving through vegetation\",\n    \"approaching a tree\",\n    \"navigating a grassy slope\"\n  ],\n  \"spatial_relations\": [\n    \"animal moving through bushes\",\n    \"animal near tree\",\n    \"animal on grassy ground\",\n    \"wooden structure in background\",\n    \"house visible in distance\"\n  ],\n  \"temporal_events\": [\n    \"camera moves forward through vegetation\",\n    \"camera pans to show wooden structure\",\n    \"camera moves toward tree\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "5": {
+    "id": 5,
+    "question_id": "5",
+    "domain": "animal",
+    "question_type": "interaction_object",
+    "question": "What object is the cat interacting with in this video segment?",
+    "visual_notes": {
+      "visible_objects": [
+        "cat",
+        "concrete pavement",
+        "trees",
+        "houses",
+        "yellow wall",
+        "plants"
+      ],
+      "main_actions": [
+        "cat walking"
+      ],
+      "spatial_relations": [
+        "cat is on grass",
+        "cat is near trees",
+        "cat is away from camera",
+        "camera is on pavement",
+        "plants are near camera"
+      ],
+      "temporal_events": [
+        "cat moves across grass"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"cat\",\n    \"concrete pavement\",\n    \"trees\",\n    \"houses\",\n    \"yellow wall\",\n    \"plants\"\n  ],\n  \"main_actions\": [\n    \"cat walking\"\n  ],\n  \"spatial_relations\": [\n    \"cat is on grass\",\n    \"cat is near trees\",\n    \"cat is away from camera\",\n    \"camera is on pavement\",\n    \"plants are near camera\"\n  ],\n  \"temporal_events\": [\n    \"cat moves across grass\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "6": {
+    "id": 6,
+    "question_id": "6",
+    "domain": "animal",
+    "question_type": "temporal_first_interaction",
+    "question": "When does the cat first interact with the plant in this video clip?",
+    "visual_notes": {
+      "visible_objects": [
+        "grass",
+        "house",
+        "trees",
+        "sky"
+      ],
+      "main_actions": [
+        "camera moving through grass"
+      ],
+      "spatial_relations": [
+        "house in background",
+        "trees on hillside",
+        "grass in foreground"
+      ],
+      "temporal_events": [
+        "camera moves forward through grass"
+      ],
+      "counting_cues": [],
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"grass\",\n    \"house\",\n    \"trees\",\n    \"sky\"\n  ],\n  \"main_actions\": [\n    \"camera moving through grass\"\n  ],\n  \"spatial_relations\": [\n    \"house in background\",\n    \"trees on hillside\",\n    \"grass in foreground\"\n  ],\n  \"temporal_events\": [\n    \"camera moves forward through grass\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "7": {
+    "id": 7,
+    "question_id": "7",
+    "domain": "animal",
+    "question_type": "temporal_first_interaction",
+    "question": "When does the cat first interact with the other animal in this video clip?",
+    "visual_notes": {
+      "visible_objects": [],
+      "main_actions": [],
+      "spatial_relations": [],
+      "temporal_events": [],
+      "counting_cues": [],
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [],\n  \"main_actions\": [],\n  \"spatial_relations\": [],\n  \"temporal_events\": [],\n  \"counting_cues\": [],\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "8": {
+    "id": 8,
+    "question_id": "8",
+    "domain": "animal",
+    "question_type": "interaction_object",
+    "question": "What object is the cat interacting with in this video segment?",
+    "visual_notes": {
+      "visible_objects": [
+        "cat",
+        "orange object",
+        "snow",
+        "dry grass",
+        "leaves",
+        "fence",
+        "trees",
+        "sky"
+      ],
+      "main_actions": [
+        "cat approaches orange object",
+        "cat sniffs orange object",
+        "cat moves closer to orange object"
+      ],
+      "spatial_relations": [
+        "cat is above the orange object",
+        "orange object is on the ground",
+        "cat is positioned near the orange object"
+      ],
+      "temporal_events": [
+        "cat moves toward the orange object",
+        "cat lowers head to inspect the orange object"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"cat\",\n    \"orange object\",\n    \"snow\",\n    \"dry grass\",\n    \"leaves\",\n    \"fence\",\n    \"trees\",\n    \"sky\"\n  ],\n  \"main_actions\": [\n    \"cat approaches orange object\",\n    \"cat sniffs orange object\",\n    \"cat moves closer to orange object\"\n  ],\n  \"spatial_relations\": [\n    \"cat is above the orange object\",\n    \"orange object is on the ground\",\n    \"cat is positioned near the orange object\"\n  ],\n  \"temporal_events\": [\n    \"cat moves toward the orange object\",\n    \"cat lowers head to inspect the orange object\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "9": {
+    "id": 9,
+    "question_id": "9",
+    "domain": "animal",
+    "question_type": "interaction_object",
+    "question": "What object is the cat interacting with in this video segment?",
+    "visual_notes": {
+      "visible_objects": [
+        "cat",
+        "grass",
+        "dry vegetation"
+      ],
+      "main_actions": [
+        "moving",
+        "navigating through vegetation"
+      ],
+      "spatial_relations": [
+        "cat is in close proximity to grass",
+        "cat is partially obscured by vegetation"
+      ],
+      "temporal_events": [
+        "cat moves through grassy area",
+        "cat's head and body are visible as it moves"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"cat\",\n    \"grass\",\n    \"dry vegetation\"\n  ],\n  \"main_actions\": [\n    \"moving\",\n    \"navigating through vegetation\"\n  ],\n  \"spatial_relations\": [\n    \"cat is in close proximity to grass\",\n    \"cat is partially obscured by vegetation\"\n  ],\n  \"temporal_events\": [\n    \"cat moves through grassy area\",\n    \"cat's head and body are visible as it moves\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "10": {
+    "id": 10,
+    "question_id": "10",
+    "domain": "animal",
+    "question_type": "temporal_first_interaction",
+    "question": "When does the cat first interact with the cat in this video clip?",
+    "visual_notes": {
+      "visible_objects": [
+        "cat",
+        "table leg",
+        "yellow wall",
+        "red shed",
+        "green grass",
+        "trees",
+        "house",
+        "car"
+      ],
+      "main_actions": [
+        "cat walking"
+      ],
+      "spatial_relations": [
+        "cat is on grass",
+        "table leg is in foreground",
+        "yellow wall is on left",
+        "red shed is in background"
+      ],
+      "temporal_events": [
+        "cat is visible in distance"
+      ],
+      "counting_cues": [],
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"cat\",\n    \"table leg\",\n    \"yellow wall\",\n    \"red shed\",\n    \"green grass\",\n    \"trees\",\n    \"house\",\n    \"car\"\n  ],\n  \"main_actions\": [\n    \"cat walking\"\n  ],\n  \"spatial_relations\": [\n    \"cat is on grass\",\n    \"table leg is in foreground\",\n    \"yellow wall is on left\",\n    \"red shed is in background\"\n  ],\n  \"temporal_events\": [\n    \"cat is visible in distance\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "11": {
+    "id": 11,
+    "question_id": "11",
+    "domain": "animal",
+    "question_type": "interaction_object",
+    "question": "What object is the cat interacting with in this video segment?",
+    "visual_notes": {
+      "visible_objects": [
+        "cat",
+        "dry grass",
+        "twigs",
+        "leaves",
+        "fence"
+      ],
+      "main_actions": [
+        "lying down",
+        "looking up",
+        "moving head",
+        "shifting position"
+      ],
+      "spatial_relations": [
+        "cat is on the ground",
+        "cat is surrounded by vegetation",
+        "cat is facing upward toward the camera",
+        "cat is partially obscured by another cat's body"
+      ],
+      "temporal_events": [
+        "cat remains mostly stationary",
+        "cat occasionally moves its head",
+        "cat shifts its body position slightly"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"cat\",\n    \"dry grass\",\n    \"twigs\",\n    \"leaves\",\n    \"fence\"\n  ],\n  \"main_actions\": [\n    \"lying down\",\n    \"looking up\",\n    \"moving head\",\n    \"shifting position\"\n  ],\n  \"spatial_relations\": [\n    \"cat is on the ground\",\n    \"cat is surrounded by vegetation\",\n    \"cat is facing upward toward the camera\",\n    \"cat is partially obscured by another cat's body\"\n  ],\n  \"temporal_events\": [\n    \"cat remains mostly stationary\",\n    \"cat occasionally moves its head\",\n    \"cat shifts its body position slightly\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "12": {
+    "id": 12,
+    "question_id": "12",
+    "domain": "animal",
+    "question_type": "interaction_object",
+    "question": "What object is the cat interacting with in this video segment?",
+    "visual_notes": {
+      "visible_objects": [
+        "cat",
+        "leaves",
+        "grass",
+        "tree",
+        "road",
+        "plant"
+      ],
+      "main_actions": [
+        "cat appears",
+        "cat moves",
+        "cat observes"
+      ],
+      "spatial_relations": [
+        "cat is near the road",
+        "cat is behind vegetation",
+        "cat is partially obscured by leaves and grass"
+      ],
+      "temporal_events": [
+        "cat emerges from behind vegetation",
+        "cat remains stationary while observing"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"cat\",\n    \"leaves\",\n    \"grass\",\n    \"tree\",\n    \"road\",\n    \"plant\"\n  ],\n  \"main_actions\": [\n    \"cat appears\",\n    \"cat moves\",\n    \"cat observes\"\n  ],\n  \"spatial_relations\": [\n    \"cat is near the road\",\n    \"cat is behind vegetation\",\n    \"cat is partially obscured by leaves and grass\"\n  ],\n  \"temporal_events\": [\n    \"cat emerges from behind vegetation\",\n    \"cat remains stationary while observing\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "13": {
+    "id": 13,
+    "question_id": "13",
+    "domain": "animal",
+    "question_type": "interaction_object",
+    "question": "What object is the cat interacting with in this video segment?",
+    "visual_notes": {
+      "visible_objects": [
+        "cat",
+        "water",
+        "mud",
+        "house",
+        "trees",
+        "car"
+      ],
+      "main_actions": [
+        "drinking",
+        "licking",
+        "moving head"
+      ],
+      "spatial_relations": [
+        "cat's head above water",
+        "water on ground",
+        "house in background",
+        "trees near water"
+      ],
+      "temporal_events": [
+        "cat lowers head to water",
+        "cat licks water",
+        "cat lifts head after drinking"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"cat\",\n    \"water\",\n    \"mud\",\n    \"house\",\n    \"trees\",\n    \"car\"\n  ],\n  \"main_actions\": [\n    \"drinking\",\n    \"licking\",\n    \"moving head\"\n  ],\n  \"spatial_relations\": [\n    \"cat's head above water\",\n    \"water on ground\",\n    \"house in background\",\n    \"trees near water\"\n  ],\n  \"temporal_events\": [\n    \"cat lowers head to water\",\n    \"cat licks water\",\n    \"cat lifts head after drinking\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "14": {
+    "id": 14,
+    "question_id": "14",
+    "domain": "animal",
+    "question_type": "interaction_object",
+    "question": "What object is the cat interacting with in this video segment?",
+    "visual_notes": {
+      "visible_objects": [
+        "cat",
+        "orange object",
+        "dry grass",
+        "leaves"
+      ],
+      "main_actions": [
+        "cat moving",
+        "cat biting",
+        "cat tearing"
+      ],
+      "spatial_relations": [
+        "cat above orange object",
+        "orange object on ground",
+        "cat near dry grass"
+      ],
+      "temporal_events": [
+        "cat approaches orange object",
+        "cat bites orange object",
+        "cat tears orange object"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"cat\",\n    \"orange object\",\n    \"dry grass\",\n    \"leaves\"\n  ],\n  \"main_actions\": [\n    \"cat moving\",\n    \"cat biting\",\n    \"cat tearing\"\n  ],\n  \"spatial_relations\": [\n    \"cat above orange object\",\n    \"orange object on ground\",\n    \"cat near dry grass\"\n  ],\n  \"temporal_events\": [\n    \"cat approaches orange object\",\n    \"cat bites orange object\",\n    \"cat tears orange object\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "15": {
+    "id": 15,
+    "question_id": "15",
+    "domain": "animal",
+    "question_type": "interaction_object",
+    "question": "What object is the cat interacting with in this video segment?",
+    "visual_notes": {
+      "visible_objects": [
+        "cat",
+        "water bowl",
+        "food bowl",
+        "floor",
+        "wall"
+      ],
+      "main_actions": [
+        "drinking from water bowl",
+        "approaching food bowl"
+      ],
+      "spatial_relations": [
+        "cat is above water bowl",
+        "food bowl is next to water bowl",
+        "cat is indoors near wall"
+      ],
+      "temporal_events": [
+        "cat drinks from water bowl",
+        "cat moves to food bowl"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"cat\",\n    \"water bowl\",\n    \"food bowl\",\n    \"floor\",\n    \"wall\"\n  ],\n  \"main_actions\": [\n    \"drinking from water bowl\",\n    \"approaching food bowl\"\n  ],\n  \"spatial_relations\": [\n    \"cat is above water bowl\",\n    \"food bowl is next to water bowl\",\n    \"cat is indoors near wall\"\n  ],\n  \"temporal_events\": [\n    \"cat drinks from water bowl\",\n    \"cat moves to food bowl\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "16": {
+    "id": 16,
+    "question_id": "16",
+    "domain": "animal",
+    "question_type": "temporal_first_interaction",
+    "question": "When does the cat first interact with the cat in this video clip?",
+    "visual_notes": {
+      "visible_objects": [
+        "cat",
+        "chair",
+        "red barn",
+        "green grass",
+        "trees",
+        "yellow wall",
+        "concrete pavement"
+      ],
+      "main_actions": [
+        "cat walking",
+        "camera moving"
+      ],
+      "spatial_relations": [
+        "cat is on the grass",
+        "chair is in front of the camera",
+        "barn is in the background",
+        "wall is on the left side"
+      ],
+      "temporal_events": [
+        "cat walks away from the camera",
+        "camera moves to the left"
+      ],
+      "counting_cues": [],
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"cat\",\n    \"chair\",\n    \"red barn\",\n    \"green grass\",\n    \"trees\",\n    \"yellow wall\",\n    \"concrete pavement\"\n  ],\n  \"main_actions\": [\n    \"cat walking\",\n    \"camera moving\"\n  ],\n  \"spatial_relations\": [\n    \"cat is on the grass\",\n    \"chair is in front of the camera\",\n    \"barn is in the background\",\n    \"wall is on the left side\"\n  ],\n  \"temporal_events\": [\n    \"cat walks away from the camera\",\n    \"camera moves to the left\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "17": {
+    "id": 17,
+    "question_id": "17",
+    "domain": "animal",
+    "question_type": "interaction_object",
+    "question": "What object is the cat interacting with in this video segment?",
+    "visual_notes": {
+      "visible_objects": [
+        "cat",
+        "chair",
+        "concrete patio",
+        "red building",
+        "green grass",
+        "trees",
+        "house",
+        "yellow wall"
+      ],
+      "main_actions": [
+        "cat walking"
+      ],
+      "spatial_relations": [
+        "cat is on a gravel path",
+        "chair is in foreground",
+        "cat is behind the chair",
+        "cat is to the right of the chair"
+      ],
+      "temporal_events": [
+        "cat walks from right to left across the frame"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"cat\",\n    \"chair\",\n    \"concrete patio\",\n    \"red building\",\n    \"green grass\",\n    \"trees\",\n    \"house\",\n    \"yellow wall\"\n  ],\n  \"main_actions\": [\n    \"cat walking\"\n  ],\n  \"spatial_relations\": [\n    \"cat is on a gravel path\",\n    \"chair is in foreground\",\n    \"cat is behind the chair\",\n    \"cat is to the right of the chair\"\n  ],\n  \"temporal_events\": [\n    \"cat walks from right to left across the frame\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "18": {
+    "id": 18,
+    "question_id": "18",
+    "domain": "animal",
+    "question_type": "temporal_first_interaction",
+    "question": "When does the cat first interact with the cat in this video clip?",
+    "visual_notes": {
+      "visible_objects": [
+        "cat",
+        "cat",
+        "manure",
+        "wall"
+      ],
+      "main_actions": [
+        "lying on manure",
+        "looking up",
+        "moving",
+        "blurred motion"
+      ],
+      "spatial_relations": [
+        "cat on manure",
+        "cat above other cat",
+        "cat facing camera"
+      ],
+      "temporal_events": [
+        "cat lying on manure",
+        "cat looking up at another cat",
+        "cat moving quickly"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"cat\",\n    \"cat\",\n    \"manure\",\n    \"wall\"\n  ],\n  \"main_actions\": [\n    \"lying on manure\",\n    \"looking up\",\n    \"moving\",\n    \"blurred motion\"\n  ],\n  \"spatial_relations\": [\n    \"cat on manure\",\n    \"cat above other cat\",\n    \"cat facing camera\"\n  ],\n  \"temporal_events\": [\n    \"cat lying on manure\",\n    \"cat looking up at another cat\",\n    \"cat moving quickly\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "19": {
+    "id": 19,
+    "question_id": "19",
+    "domain": "animal",
+    "question_type": "temporal_first_interaction",
+    "question": "When does the cat first interact with the cat in this video clip?",
+    "visual_notes": {
+      "visible_objects": [
+        "cat",
+        "chair",
+        "red building",
+        "green grass",
+        "trees",
+        "paved ground",
+        "yellow wall"
+      ],
+      "main_actions": [
+        "cat walking",
+        "cat moving away from camera"
+      ],
+      "spatial_relations": [
+        "cat is on the paved ground",
+        "chair is in front of the cat",
+        "cat is behind the chair",
+        "cat is near the yellow wall"
+      ],
+      "temporal_events": [
+        "cat appears in the distance",
+        "cat walks away from the camera"
+      ],
+      "counting_cues": [],
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"cat\",\n    \"chair\",\n    \"red building\",\n    \"green grass\",\n    \"trees\",\n    \"paved ground\",\n    \"yellow wall\"\n  ],\n  \"main_actions\": [\n    \"cat walking\",\n    \"cat moving away from camera\"\n  ],\n  \"spatial_relations\": [\n    \"cat is on the paved ground\",\n    \"chair is in front of the cat\",\n    \"cat is behind the chair\",\n    \"cat is near the yellow wall\"\n  ],\n  \"temporal_events\": [\n    \"cat appears in the distance\",\n    \"cat walks away from the camera\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "20": {
+    "id": 20,
+    "question_id": "20",
+    "domain": "animal",
+    "question_type": "animal_identity",
+    "question": "What type of animal is featured in this egocentric video segment?",
+    "visual_notes": {
+      "visible_objects": [
+        "cat",
+        "grass",
+        "building"
+      ],
+      "main_actions": [
+        "lying down",
+        "gazing"
+      ],
+      "spatial_relations": [
+        "cat is in grass",
+        "grass partially obscures cat",
+        "building is in background"
+      ],
+      "temporal_events": [
+        "cat remains stationary",
+        "cat slightly shifts position"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"cat\",\n    \"grass\",\n    \"building\"\n  ],\n  \"main_actions\": [\n    \"lying down\",\n    \"gazing\"\n  ],\n  \"spatial_relations\": [\n    \"cat is in grass\",\n    \"grass partially obscures cat\",\n    \"building is in background\"\n  ],\n  \"temporal_events\": [\n    \"cat remains stationary\",\n    \"cat slightly shifts position\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "21": {
+    "id": 21,
+    "question_id": "21",
+    "domain": "industry",
+    "question_type": "counting",
+    "question": "How many distinct types of objects (e.g. tools, components, buttons as a single category) were visible in the video segment from 0.00s to 10.00s?",
+    "visual_notes": {
+      "visible_objects": [
+        "oscilloscope",
+        "power strip",
+        "pliers",
+        "circuit board",
+        "test leads",
+        "battery",
+        "wooden board",
+        "wall outlets"
+      ],
+      "main_actions": [
+        "connecting test leads to circuit board",
+        "adjusting test leads",
+        "moving circuit board"
+      ],
+      "spatial_relations": [
+        "oscilloscope positioned on table",
+        "power strip on left side of table",
+        "pliers on right side of table",
+        "circuit board on wooden board",
+        "test leads connected to oscilloscope",
+        "soldering station on right side of table"
+      ],
+      "temporal_events": [
+        "test leads connected to circuit board",
+        "circuit board moved",
+        "oscilloscope remains stationary"
+      ],
+      "counting_cues": [
+        "multiple test leads",
+        "multiple tools",
+        "multiple LEDs on circuit board"
+      ],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"oscilloscope\",\n    \"power strip\",\n    \"pliers\",\n    \"circuit board\",\n    \"test leads\",\n    \"battery\",\n    \"wooden board\",\n    \"wall outlets\",\n    \"USB cable\",\n    \"green LED\",\n    \"red LED\",\n    \"soldering station\"\n  ],\n  \"main_actions\": [\n    \"connecting test leads to circuit board\",\n    \"adjusting test leads\",\n    \"moving circuit board\"\n  ],\n  \"spatial_relations\": [\n    \"oscilloscope positioned on table\",\n    \"power strip on left side of table\",\n    \"pliers on right side of table\",\n    \"circuit board on wooden board\",\n    \"test leads connected to oscilloscope\",\n    \"soldering station on right side of table\"\n  ],\n  \"temporal_events\": [\n    \"test leads connected to circuit board\",\n    \"circuit board moved\",\n    \"oscilloscope remains stationary\"\n  ],\n  \"counting_cues\": [\n    \"multiple test leads\",\n    \"multiple tools\",\n    \"multiple LEDs on circuit board\"\n  ],\n  \"uncertainty\": \"\"\n}"
+  },
+  "22": {
+    "id": 22,
+    "question_id": "22",
+    "domain": "industry",
+    "question_type": "spatial_region",
+    "question": "Approximately in which region of the view was the socket located when the operator's right hand was in contact with it around timestamp 4.83s (within segment 0.00s-10.00s)?",
+    "visual_notes": {
+      "visible_objects": [
+        "socket",
+        "blue bucket",
+        "white wall",
+        "wooden baseboard",
+        "light-colored floor"
+      ],
+      "main_actions": [
+        "hand moving towards socket"
+      ],
+      "spatial_relations": [
+        "socket mounted on wall",
+        "blue bucket in corner",
+        "hand near socket"
+      ],
+      "temporal_events": [
+        "hand approaches socket"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"socket\",\n    \"blue bucket\",\n    \"white wall\",\n    \"wooden baseboard\",\n    \"light-colored floor\"\n  ],\n  \"main_actions\": [\n    \"hand moving towards socket\"\n  ],\n  \"spatial_relations\": [\n    \"socket mounted on wall\",\n    \"blue bucket in corner\",\n    \"hand near socket\"\n  ],\n  \"temporal_events\": [\n    \"hand approaches socket\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "23": {
+    "id": 23,
+    "question_id": "23",
+    "domain": "industry",
+    "question_type": "next_interaction_prediction",
+    "question": "Based on the activity observed up to 30.00s, what is the predicted next type of interaction for the operator?",
+    "visual_notes": {
+      "visible_objects": [
+        "oscilloscope",
+        "power strip",
+        "whiteboard",
+        "light blue device",
+        "remote control",
+        "wall outlet",
+        "hand"
+      ],
+      "main_actions": [
+        "hand interacting with oscilloscope",
+        "hand adjusting oscilloscope controls",
+        "hand holding oscilloscope"
+      ],
+      "spatial_relations": [
+        "oscilloscope on table",
+        "power strip to left of oscilloscope",
+        "whiteboard above oscilloscope",
+        "light blue device to right of oscilloscope"
+      ],
+      "temporal_events": [
+        "oscilloscope displaying waveform",
+        "hand adjusting oscilloscope settings",
+        "hand holding oscilloscope"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"oscilloscope\",\n    \"power strip\",\n    \"whiteboard\",\n    \"light blue device\",\n    \"remote control\",\n    \"wall outlet\",\n    \"hand\"\n  ],\n  \"main_actions\": [\n    \"hand interacting with oscilloscope\",\n    \"hand adjusting oscilloscope controls\",\n    \"hand holding oscilloscope\"\n  ],\n  \"spatial_relations\": [\n    \"oscilloscope on table\",\n    \"power strip to left of oscilloscope\",\n    \"whiteboard above oscilloscope\",\n    \"light blue device to right of oscilloscope\"\n  ],\n  \"temporal_events\": [\n    \"oscilloscope displaying waveform\",\n    \"hand adjusting oscilloscope settings\",\n    \"hand holding oscilloscope\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "24": {
+    "id": 24,
+    "question_id": "24",
+    "domain": "industry",
+    "question_type": "next_interaction_prediction",
+    "question": "Based on the activity observed up to 30.00s, what is the predicted next type of interaction for the operator's left hand?",
+    "visual_notes": {
+      "visible_objects": [
+        "screwdriver",
+        "circuit board",
+        "wooden board",
+        "screws",
+        "pliers",
+        "oscilloscope",
+        "power supply",
+        "test leads"
+      ],
+      "main_actions": [
+        "adjusting test leads",
+        "removing screws",
+        "handling circuit board"
+      ],
+      "spatial_relations": [
+        "circuit board on wooden board",
+        "screwdriver in operator's right hand",
+        "test leads near circuit board",
+        "oscilloscope to the left of circuit board"
+      ],
+      "temporal_events": [
+        "operator adjusts test leads",
+        "operator removes screws from circuit board",
+        "operator handles circuit board"
+      ],
+      "counting_cues": [],
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"screwdriver\",\n    \"circuit board\",\n    \"wooden board\",\n    \"screws\",\n    \"pliers\",\n    \"oscilloscope\",\n    \"power supply\",\n    \"test leads\"\n  ],\n  \"main_actions\": [\n    \"adjusting test leads\",\n    \"removing screws\",\n    \"handling circuit board\"\n  ],\n  \"spatial_relations\": [\n    \"circuit board on wooden board\",\n    \"screwdriver in operator's right hand\",\n    \"test leads near circuit board\",\n    \"oscilloscope to the left of circuit board\"\n  ],\n  \"temporal_events\": [\n    \"operator adjusts test leads\",\n    \"operator removes screws from circuit board\",\n    \"operator handles circuit board\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "25": {
+    "id": 25,
+    "question_id": "25",
+    "domain": "industry",
+    "question_type": "counting",
+    "question": "How many distinct types of objects (e.g. tools, components, buttons as a single category) were visible in the video segment from 0.00s to 10.00s?",
+    "visual_notes": {
+      "visible_objects": [],
+      "main_actions": [],
+      "spatial_relations": [],
+      "temporal_events": [],
+      "counting_cues": [],
+      "uncertainty": "{\n  \"visible_objects\": [\n    \"oscilloscope\",\n    \"pliers\",\n    \"screwdriver\",\n    \"wooden board\",\n    \"screw\",\n    \"alligator clips\",\n    \"soldering station\",\n    \"power strip\",\n    \"wall switch\",\n    \"USB device\",\n    \"cable\"\n  ],\n  \"main_actions\": [\n    \"hand holding screwdriver\",\n    \"hand manipu"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"oscilloscope\",\n    \"pliers\",\n    \"screwdriver\",\n    \"wooden board\",\n    \"screw\",\n    \"alligator clips\",\n    \"soldering station\",\n    \"power strip\",\n    \"wall switch\",\n    \"USB device\",\n    \"cable\"\n  ],\n  \"main_actions\": [\n    \"hand holding screwdriver\",\n    \"hand manipulating screw\",\n    \"hand moving screwdriver\",\n    \"hand adjusting screwdriver position\"\n  ],\n  \"spatial_relations\": [\n    \"oscilloscope on left side of table\",\n    \"soldering station on right side of table\",\n    \"wooden board in center of table\",\n    \"pliers near oscilloscope\",\n    \"alligator clips on left edge of table\",\n    \"screwdriver and screw on wooden board\"\n  ],\n  \"temporal_events\": [\n    \"screwdriver is picked up and positioned over screw\",\n    \"screwdriver is rotated and adjusted\",\n    \"screwdriver is moved away from screw\"\n  ],\n  \"counting_cues\": [\n    \"screwdriver is used to interact with screw\",\n    \"screw is on wooden board\",\n    \"multiple tools visible on table"
+  },
+  "26": {
+    "id": 26,
+    "question_id": "26",
+    "domain": "industry",
+    "question_type": "counting",
+    "question": "How many distinct types of objects (e.g. tools, components, buttons as a single category) were visible in the video segment from 0.00s to 10.00s?",
+    "visual_notes": {
+      "visible_objects": [
+        "power supply",
+        "oscilloscope",
+        "plugs",
+        "laptop",
+        "red folder",
+        "test probes",
+        "wires",
+        "pliers"
+      ],
+      "main_actions": [
+        "handling test probes",
+        "connecting wires to circuit board",
+        "adjusting equipment",
+        "moving hands and tools"
+      ],
+      "spatial_relations": [
+        "power supply on left",
+        "oscilloscope on right",
+        "laptop and red folder on table",
+        "tools near circuit board",
+        "trash bin in background"
+      ],
+      "temporal_events": [
+        "power supply set to 0.50V",
+        "hands manipulating probes and wires",
+        "connecting probes to circuit board"
+      ],
+      "counting_cues": [
+        "multiple wires and probes",
+        "two types of pliers",
+        "multiple buttons on oscilloscope"
+      ],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"power supply\",\n    \"oscilloscope\",\n    \"plugs\",\n    \"laptop\",\n    \"red folder\",\n    \"test probes\",\n    \"wires\",\n    \"pliers\",\n    \"circuit board\",\n    \"wooden board\",\n    \"trash bin\"\n  ],\n  \"main_actions\": [\n    \"handling test probes\",\n    \"connecting wires to circuit board\",\n    \"adjusting equipment\",\n    \"moving hands and tools\"\n  ],\n  \"spatial_relations\": [\n    \"power supply on left\",\n    \"oscilloscope on right\",\n    \"laptop and red folder on table\",\n    \"tools near circuit board\",\n    \"trash bin in background\"\n  ],\n  \"temporal_events\": [\n    \"power supply set to 0.50V\",\n    \"hands manipulating probes and wires\",\n    \"connecting probes to circuit board\"\n  ],\n  \"counting_cues\": [\n    \"multiple wires and probes\",\n    \"two types of pliers\",\n    \"multiple buttons on oscilloscope\"\n  ],\n  \"uncertainty\": \"\"\n}"
+  },
+  "27": {
+    "id": 27,
+    "question_id": "27",
+    "domain": "industry",
+    "question_type": "timestamp_localization",
+    "question": "At what approximate timestamp did the operator's right hand first perform 'contact' with the screwdriver within the video segment from 0.00s to 15.00s?",
+    "visual_notes": {
+      "visible_objects": [
+        "screwdriver",
+        "hand",
+        "wooden board",
+        "oscilloscope",
+        "pliers",
+        "screw"
+      ],
+      "main_actions": [
+        "hand holding screwdriver",
+        "hand positioning screwdriver",
+        "hand rotating screwdriver",
+        "hand moving screwdriver"
+      ],
+      "spatial_relations": [
+        "hand above wooden board",
+        "screwdriver near screw",
+        "screwdriver in front of oscilloscope",
+        "pliers to the left of wooden board"
+      ],
+      "temporal_events": [
+        "hand enters frame with screwdriver",
+        "hand adjusts screwdriver position",
+        "hand moves screwdriver toward screw"
+      ],
+      "counting_cues": [],
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"screwdriver\",\n    \"hand\",\n    \"wooden board\",\n    \"oscilloscope\",\n    \"pliers\",\n    \"screw\"\n  ],\n  \"main_actions\": [\n    \"hand holding screwdriver\",\n    \"hand positioning screwdriver\",\n    \"hand rotating screwdriver\",\n    \"hand moving screwdriver\"\n  ],\n  \"spatial_relations\": [\n    \"hand above wooden board\",\n    \"screwdriver near screw\",\n    \"screwdriver in front of oscilloscope\",\n    \"pliers to the left of wooden board\"\n  ],\n  \"temporal_events\": [\n    \"hand enters frame with screwdriver\",\n    \"hand adjusts screwdriver position\",\n    \"hand moves screwdriver toward screw\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "28": {
+    "id": 28,
+    "question_id": "28",
+    "domain": "industry",
+    "question_type": "counting",
+    "question": "How many distinct types of objects (e.g. tools, components, buttons as a single category) were visible in the video segment from 0.00s to 10.00s?",
+    "visual_notes": {
+      "visible_objects": [
+        "blue bucket",
+        "wall outlet",
+        "power strip",
+        "oscilloscope",
+        "white rectangular device",
+        "hand"
+      ],
+      "main_actions": [
+        "hand picks up power strip",
+        "hand places power strip on table",
+        "hand interacts with white rectangular device"
+      ],
+      "spatial_relations": [
+        "blue bucket is in corner",
+        "power strips are on table",
+        "oscilloscope is on table",
+        "white rectangular device is on table",
+        "wall outlet is on wall"
+      ],
+      "temporal_events": [
+        "power strips are initially on table",
+        "hand picks up one power strip",
+        "hand places power strip back on table",
+        "hand interacts with white rectangular device"
+      ],
+      "counting_cues": [
+        "two power strips visible",
+        "one oscilloscope visible",
+        "one white rectangular device visible"
+      ],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"blue bucket\",\n    \"wall outlet\",\n    \"power strip\",\n    \"oscilloscope\",\n    \"white rectangular device\",\n    \"hand\"\n  ],\n  \"main_actions\": [\n    \"hand picks up power strip\",\n    \"hand places power strip on table\",\n    \"hand interacts with white rectangular device\"\n  ],\n  \"spatial_relations\": [\n    \"blue bucket is in corner\",\n    \"power strips are on table\",\n    \"oscilloscope is on table\",\n    \"white rectangular device is on table\",\n    \"wall outlet is on wall\"\n  ],\n  \"temporal_events\": [\n    \"power strips are initially on table\",\n    \"hand picks up one power strip\",\n    \"hand places power strip back on table\",\n    \"hand interacts with white rectangular device\"\n  ],\n  \"counting_cues\": [\n    \"two power strips visible\",\n    \"one oscilloscope visible\",\n    \"one white rectangular device visible\"\n  ],\n  \"uncertainty\": \"\"\n}"
+  },
+  "29": {
+    "id": 29,
+    "question_id": "29",
+    "domain": "industry",
+    "question_type": "next_interaction_prediction",
+    "question": "Based on the activity observed up to 30.00s, what is the predicted next type of interaction for the operator's left hand?",
+    "visual_notes": {
+      "visible_objects": [
+        "power supply",
+        "oscilloscope",
+        "red folder",
+        "laptop",
+        "test probes",
+        "pliers",
+        "circuit board",
+        "wooden board"
+      ],
+      "main_actions": [
+        "adjusting test probes",
+        "connecting wires to circuit board",
+        "manipulating test probes with hands"
+      ],
+      "spatial_relations": [
+        "test probes near circuit board",
+        "oscilloscope positioned to the right of power supply",
+        "circuit board on wooden board"
+      ],
+      "temporal_events": [
+        "operator connects test probe to circuit board",
+        "operator adjusts test probe position"
+      ],
+      "counting_cues": [],
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"power supply\",\n    \"oscilloscope\",\n    \"red folder\",\n    \"laptop\",\n    \"test probes\",\n    \"pliers\",\n    \"circuit board\",\n    \"wooden board\"\n  ],\n  \"main_actions\": [\n    \"adjusting test probes\",\n    \"connecting wires to circuit board\",\n    \"manipulating test probes with hands\"\n  ],\n  \"spatial_relations\": [\n    \"test probes near circuit board\",\n    \"oscilloscope positioned to the right of power supply\",\n    \"circuit board on wooden board\"\n  ],\n  \"temporal_events\": [\n    \"operator connects test probe to circuit board\",\n    \"operator adjusts test probe position\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "30": {
+    "id": 30,
+    "question_id": "30",
+    "domain": "industry",
+    "question_type": "spatial_region",
+    "question": "Approximately in which region of the view was the button located when the operator's right hand was in contact with it around timestamp 1.20s (within segment 0.00s-10.00s)?",
+    "visual_notes": {
+      "visible_objects": [
+        "electrical control panel",
+        "warning sign",
+        "buttons",
+        "finger"
+      ],
+      "main_actions": [
+        "finger pressing a button"
+      ],
+      "spatial_relations": [
+        "finger is positioned over a button",
+        "button is located on the control panel"
+      ],
+      "temporal_events": [
+        "finger makes contact with button at timestamp 1.20s"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"electrical control panel\",\n    \"warning sign\",\n    \"buttons\",\n    \"finger\"\n  ],\n  \"main_actions\": [\n    \"finger pressing a button\"\n  ],\n  \"spatial_relations\": [\n    \"finger is positioned over a button\",\n    \"button is located on the control panel\"\n  ],\n  \"temporal_events\": [\n    \"finger makes contact with button at timestamp 1.20s\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "31": {
+    "id": 31,
+    "question_id": "31",
+    "domain": "industry",
+    "question_type": "next_interaction_prediction",
+    "question": "Based on the activity observed up to 30.00s, what is the predicted next type of interaction for the operator?",
+    "visual_notes": {
+      "visible_objects": [
+        "digital oscilloscope",
+        "power strip",
+        "drill",
+        "circuit board",
+        "pliers",
+        "screw",
+        "wires"
+      ],
+      "main_actions": [
+        "adjusting oscilloscope",
+        "drilling into circuit board",
+        "holding wires",
+        "moving tools"
+      ],
+      "spatial_relations": [
+        "drill positioned near circuit board",
+        "circuit board on wooden surface",
+        "oscilloscope on white table",
+        "pliers on table near circuit board"
+      ],
+      "temporal_events": [
+        "oscilloscope adjustment completed",
+        "drilling action initiated",
+        "wires being handled"
+      ],
+      "counting_cues": [],
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"digital oscilloscope\",\n    \"power strip\",\n    \"drill\",\n    \"circuit board\",\n    \"pliers\",\n    \"screw\",\n    \"wires\"\n  ],\n  \"main_actions\": [\n    \"adjusting oscilloscope\",\n    \"drilling into circuit board\",\n    \"holding wires\",\n    \"moving tools\"\n  ],\n  \"spatial_relations\": [\n    \"drill positioned near circuit board\",\n    \"circuit board on wooden surface\",\n    \"oscilloscope on white table\",\n    \"pliers on table near circuit board\"\n  ],\n  \"temporal_events\": [\n    \"oscilloscope adjustment completed\",\n    \"drilling action initiated\",\n    \"wires being handled\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "32": {
+    "id": 32,
+    "question_id": "32",
+    "domain": "industry",
+    "question_type": "spatial_region",
+    "question": "Approximately in which region of the view was the screwdriver located when the operator's left hand was in contact with it around timestamp 3.60s (within segment 0.00s-10.00s)?",
+    "visual_notes": {
+      "visible_objects": [
+        "screwdriver",
+        "hand",
+        "wooden board",
+        "oscilloscope",
+        "pliers",
+        "screw"
+      ],
+      "main_actions": [
+        "holding screwdriver",
+        "positioning screwdriver",
+        "interacting with screw"
+      ],
+      "spatial_relations": [
+        "hand holding screwdriver",
+        "screwdriver near wooden board",
+        "screwdriver positioned over screw"
+      ],
+      "temporal_events": [
+        "operator's left hand in contact with screwdriver"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"screwdriver\",\n    \"hand\",\n    \"wooden board\",\n    \"oscilloscope\",\n    \"pliers\",\n    \"screw\"\n  ],\n  \"main_actions\": [\n    \"holding screwdriver\",\n    \"positioning screwdriver\",\n    \"interacting with screw\"\n  ],\n  \"spatial_relations\": [\n    \"hand holding screwdriver\",\n    \"screwdriver near wooden board\",\n    \"screwdriver positioned over screw\"\n  ],\n  \"temporal_events\": [\n    \"operator's left hand in contact with screwdriver\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "33": {
+    "id": 33,
+    "question_id": "33",
+    "domain": "industry",
+    "question_type": "counting",
+    "question": "How many distinct types of objects (e.g. tools, components, buttons as a single category) were visible in the video segment from 0.00s to 10.00s?",
+    "visual_notes": {
+      "visible_objects": [
+        "electrical panel",
+        "warning sign",
+        "buttons",
+        "finger"
+      ],
+      "main_actions": [
+        "finger pressing a button"
+      ],
+      "spatial_relations": [
+        "warning sign mounted on wall next to electrical panel",
+        "buttons arranged on electrical panel",
+        "finger positioned over button"
+      ],
+      "temporal_events": [
+        "finger presses button, button lights up"
+      ],
+      "counting_cues": [
+        "labels on panel: 'WORKBENCH LEFT' and 'WORKBENCH RIGHT'"
+      ],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"electrical panel\",\n    \"warning sign\",\n    \"buttons\",\n    \"finger\"\n  ],\n  \"main_actions\": [\n    \"finger pressing a button\"\n  ],\n  \"spatial_relations\": [\n    \"warning sign mounted on wall next to electrical panel\",\n    \"buttons arranged on electrical panel\",\n    \"finger positioned over button\"\n  ],\n  \"temporal_events\": [\n    \"finger presses button, button lights up\"\n  ],\n  \"counting_cues\": [\n    \"labels on panel: 'WORKBENCH LEFT' and 'WORKBENCH RIGHT'\"\n  ],\n  \"uncertainty\": \"\"\n}"
+  },
+  "34": {
+    "id": 34,
+    "question_id": "34",
+    "domain": "industry",
+    "question_type": "counting",
+    "question": "How many distinct types of objects (e.g. tools, components, buttons as a single category) were visible in the video segment from 0.00s to 10.00s?",
+    "visual_notes": {
+      "visible_objects": [
+        "oscilloscope",
+        "soldering station",
+        "pliers",
+        "hand",
+        "circuit board",
+        "screen",
+        "power outlet",
+        "switch"
+      ],
+      "main_actions": [
+        "hand manipulating circuit board"
+      ],
+      "spatial_relations": [
+        "oscilloscope on left",
+        "soldering station on right",
+        "pliers near oscilloscope",
+        "hand on circuit board",
+        "wooden board under circuit board"
+      ],
+      "temporal_events": [
+        "hand moves toward circuit board",
+        "hand adjusts position of circuit board"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"oscilloscope\",\n    \"soldering station\",\n    \"pliers\",\n    \"hand\",\n    \"circuit board\",\n    \"screen\",\n    \"power outlet\",\n    \"switch\",\n    \"USB device\",\n    \"soldering iron\",\n    \"wooden board\"\n  ],\n  \"main_actions\": [\n    \"hand manipulating circuit board\"\n  ],\n  \"spatial_relations\": [\n    \"oscilloscope on left\",\n    \"soldering station on right\",\n    \"pliers near oscilloscope\",\n    \"hand on circuit board\",\n    \"wooden board under circuit board\"\n  ],\n  \"temporal_events\": [\n    \"hand moves toward circuit board\",\n    \"hand adjusts position of circuit board\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "35": {
+    "id": 35,
+    "question_id": "35",
+    "domain": "industry",
+    "question_type": "next_interaction_prediction",
+    "question": "Based on the activity observed up to 30.00s, what is the predicted next type of interaction for the operator's left hand?",
+    "visual_notes": {
+      "visible_objects": [
+        "oscilloscope",
+        "power supply",
+        "circuit board",
+        "wires",
+        "pliers",
+        "hand"
+      ],
+      "main_actions": [
+        "adjusting power supply",
+        "handling wires",
+        "using pliers",
+        "connecting wires to circuit board"
+      ],
+      "spatial_relations": [
+        "hand near circuit board",
+        "wires connected to power supply",
+        "oscilloscope positioned to the left of circuit board"
+      ],
+      "temporal_events": [
+        "power supply adjusted",
+        "wires manipulated with pliers",
+        "wires connected to circuit board"
+      ],
+      "counting_cues": [],
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"oscilloscope\",\n    \"power supply\",\n    \"circuit board\",\n    \"wires\",\n    \"pliers\",\n    \"hand\"\n  ],\n  \"main_actions\": [\n    \"adjusting power supply\",\n    \"handling wires\",\n    \"using pliers\",\n    \"connecting wires to circuit board\"\n  ],\n  \"spatial_relations\": [\n    \"hand near circuit board\",\n    \"wires connected to power supply\",\n    \"oscilloscope positioned to the left of circuit board\"\n  ],\n  \"temporal_events\": [\n    \"power supply adjusted\",\n    \"wires manipulated with pliers\",\n    \"wires connected to circuit board\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "36": {
+    "id": 36,
+    "question_id": "36",
+    "domain": "industry",
+    "question_type": "timestamp_localization",
+    "question": "At what approximate timestamp did the operator's right hand first perform 'contact' with the socket within the video segment from 0.00s to 15.00s?",
+    "visual_notes": {
+      "visible_objects": [
+        "socket",
+        "hand",
+        "table",
+        "blue bucket"
+      ],
+      "main_actions": [
+        "hand moving towards socket"
+      ],
+      "spatial_relations": [
+        "socket on table",
+        "hand near socket"
+      ],
+      "temporal_events": [
+        "hand approaches socket"
+      ],
+      "counting_cues": [],
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"socket\",\n    \"hand\",\n    \"table\",\n    \"blue bucket\"\n  ],\n  \"main_actions\": [\n    \"hand moving towards socket\"\n  ],\n  \"spatial_relations\": [\n    \"socket on table\",\n    \"hand near socket\"\n  ],\n  \"temporal_events\": [\n    \"hand approaches socket\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "37": {
+    "id": 37,
+    "question_id": "37",
+    "domain": "industry",
+    "question_type": "counting",
+    "question": "How many distinct types of objects (e.g. tools, components, buttons as a single category) were visible in the video segment from 0.00s to 10.00s?",
+    "visual_notes": {
+      "visible_objects": [],
+      "main_actions": [],
+      "spatial_relations": [],
+      "temporal_events": [],
+      "counting_cues": [],
+      "uncertainty": "{\n  \"visible_objects\": [\n    \"power supply\",\n    \"oscilloscope\",\n    \"plastic power strip\",\n    \"laptop\",\n    \"red folder\",\n    \"wooden board\",\n    \"circuit board\",\n    \"wire\",\n    \"test probes\",\n    \"pliers\",\n    \"soldering iron\",\n    \"blue trash bin\",\n    \"wall outlet\"\n  ],\n  \"main_actions\": [\n   "
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"power supply\",\n    \"oscilloscope\",\n    \"plastic power strip\",\n    \"laptop\",\n    \"red folder\",\n    \"wooden board\",\n    \"circuit board\",\n    \"wire\",\n    \"test probes\",\n    \"pliers\",\n    \"soldering iron\",\n    \"blue trash bin\",\n    \"wall outlet\"\n  ],\n  \"main_actions\": [\n    \"hand moves soldering iron\",\n    \"hand moves test probes\",\n    \"hand connects wire to circuit board\",\n    \"hand adjusts equipment\"\n  ],\n  \"spatial_relations\": [\n    \"power supply is on left side of table\",\n    \"oscilloscope is on right side of table\",\n    \"circuit board is on wooden board\",\n    \"laptop is under red folder\",\n    \"test probes are near circuit board\"\n  ],\n  \"temporal_events\": [\n    \"power supply displays voltage and current\",\n    \"hand manipulates tools and wires\",\n    \"circuit board is connected to power supply and oscilloscope\"\n  ],\n  \"counting_cues\": [\n    \"multiple tools and components are visible on table\",\n    \"hands are seen handling different objects\"\n  ],\n  \"uncertainty\": \"\""
+  },
+  "38": {
+    "id": 38,
+    "question_id": "38",
+    "domain": "industry",
+    "question_type": "not_visible",
+    "question": "Which of the following objects (using refined categories like 'button' for all buttons) was NOT visible in the video segment from 0.00s to 10.00s?",
+    "visual_notes": {
+      "visible_objects": [
+        "oscilloscope",
+        "pliers",
+        "screwdriver",
+        "wooden board",
+        "screw",
+        "alligator clips",
+        "soldering station",
+        "wall outlet"
+      ],
+      "main_actions": [
+        "hand holding screwdriver",
+        "hand manipulating screwdriver",
+        "hand positioning screwdriver",
+        "hand adjusting screwdriver"
+      ],
+      "spatial_relations": [
+        "oscilloscope positioned on left side of table",
+        "soldering station positioned on right side of table",
+        "wooden board placed in center of table",
+        "pliers placed near oscilloscope",
+        "alligator clips placed on left edge of table"
+      ],
+      "temporal_events": [
+        "screwdriver is picked up and manipulated by hand",
+        "screwdriver is positioned over screw on wooden board",
+        "screwdriver is adjusted and moved slightly"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"oscilloscope\",\n    \"pliers\",\n    \"screwdriver\",\n    \"wooden board\",\n    \"screw\",\n    \"alligator clips\",\n    \"soldering station\",\n    \"wall outlet\",\n    \"switch panel\",\n    \"remote control\"\n  ],\n  \"main_actions\": [\n    \"hand holding screwdriver\",\n    \"hand manipulating screwdriver\",\n    \"hand positioning screwdriver\",\n    \"hand adjusting screwdriver\"\n  ],\n  \"spatial_relations\": [\n    \"oscilloscope positioned on left side of table\",\n    \"soldering station positioned on right side of table\",\n    \"wooden board placed in center of table\",\n    \"pliers placed near oscilloscope\",\n    \"alligator clips placed on left edge of table\"\n  ],\n  \"temporal_events\": [\n    \"screwdriver is picked up and manipulated by hand\",\n    \"screwdriver is positioned over screw on wooden board\",\n    \"screwdriver is adjusted and moved slightly\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "39": {
+    "id": 39,
+    "question_id": "39",
+    "domain": "industry",
+    "question_type": "not_visible",
+    "question": "Which of the following objects (using refined categories like 'button' for all buttons) was NOT visible in the video segment from 0.00s to 10.00s?",
+    "visual_notes": {
+      "visible_objects": [
+        "blue bucket",
+        "wall outlet",
+        "power strip",
+        "oscilloscope",
+        "white table",
+        "hand"
+      ],
+      "main_actions": [
+        "hand moves power strip",
+        "hand interacts with oscilloscope",
+        "hand adjusts power strip"
+      ],
+      "spatial_relations": [
+        "blue bucket is in corner",
+        "power strips are on table",
+        "oscilloscope is on table",
+        "hand is near power strips and oscilloscope"
+      ],
+      "temporal_events": [
+        "hand picks up power strip",
+        "hand places power strip on table",
+        "hand adjusts power strip",
+        "hand interacts with oscilloscope"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"blue bucket\",\n    \"wall outlet\",\n    \"power strip\",\n    \"oscilloscope\",\n    \"white table\",\n    \"hand\"\n  ],\n  \"main_actions\": [\n    \"hand moves power strip\",\n    \"hand interacts with oscilloscope\",\n    \"hand adjusts power strip\"\n  ],\n  \"spatial_relations\": [\n    \"blue bucket is in corner\",\n    \"power strips are on table\",\n    \"oscilloscope is on table\",\n    \"hand is near power strips and oscilloscope\"\n  ],\n  \"temporal_events\": [\n    \"hand picks up power strip\",\n    \"hand places power strip on table\",\n    \"hand adjusts power strip\",\n    \"hand interacts with oscilloscope\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "40": {
+    "id": 40,
+    "question_id": "40",
+    "domain": "industry",
+    "question_type": "next_interaction_prediction",
+    "question": "Based on the activity observed up to 30.00s, what is the predicted next type of interaction for the operator?",
+    "visual_notes": {
+      "visible_objects": [
+        "hand",
+        "soldering station",
+        "oscilloscope",
+        "pliers",
+        "circuit board",
+        "wooden board"
+      ],
+      "main_actions": [
+        "hand manipulating circuit board"
+      ],
+      "spatial_relations": [
+        "hand positioned over circuit board",
+        "soldering station to right of hand",
+        "oscilloscope to left of hand"
+      ],
+      "temporal_events": [
+        "hand moving toward circuit board",
+        "hand adjusting position of circuit board"
+      ],
+      "counting_cues": [],
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"hand\",\n    \"soldering station\",\n    \"oscilloscope\",\n    \"pliers\",\n    \"circuit board\",\n    \"wooden board\"\n  ],\n  \"main_actions\": [\n    \"hand manipulating circuit board\"\n  ],\n  \"spatial_relations\": [\n    \"hand positioned over circuit board\",\n    \"soldering station to right of hand\",\n    \"oscilloscope to left of hand\"\n  ],\n  \"temporal_events\": [\n    \"hand moving toward circuit board\",\n    \"hand adjusting position of circuit board\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "41": {
+    "id": 41,
+    "question_id": "41",
+    "domain": "xsports",
+    "question_type": "movement_direction",
+    "question": "Based on the video segment, what is the next direction of movement?",
+    "visual_notes": {
+      "visible_objects": [
+        "water",
+        "jet ski",
+        "person water skiing",
+        "trees along shoreline"
+      ],
+      "main_actions": [
+        "jet ski moving forward",
+        "person water skiing",
+        "water skiing creating wake"
+      ],
+      "spatial_relations": [
+        "jet ski in front of water skier",
+        "water skier ahead and to side",
+        "trees lining distant shoreline"
+      ],
+      "temporal_events": [
+        "jet ski approaching water skier",
+        "water skier turning and creating wake"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"water\",\n    \"jet ski\",\n    \"person water skiing\",\n    \"trees along shoreline\"\n  ],\n  \"main_actions\": [\n    \"jet ski moving forward\",\n    \"person water skiing\",\n    \"water skiing creating wake\"\n  ],\n  \"spatial_relations\": [\n    \"jet ski in front of water skier\",\n    \"water skier ahead and to side\",\n    \"trees lining distant shoreline\"\n  ],\n  \"temporal_events\": [\n    \"jet ski approaching water skier\",\n    \"water skier turning and creating wake\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "42": {
+    "id": 42,
+    "question_id": "42",
+    "domain": "xsports",
+    "question_type": "generic",
+    "question": "What extreme sport is being performed in the video segment?",
+    "visual_notes": {
+      "visible_objects": [
+        "water scooter",
+        "water",
+        "trees",
+        "sky"
+      ],
+      "main_actions": [
+        "moving forward on water",
+        "creating splashes"
+      ],
+      "spatial_relations": [
+        "water scooter in water",
+        "trees along water's edge",
+        "sky above water"
+      ],
+      "temporal_events": [
+        "scooter moving through water",
+        "splashes forming behind scooter"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"water scooter\",\n    \"water\",\n    \"trees\",\n    \"sky\"\n  ],\n  \"main_actions\": [\n    \"moving forward on water\",\n    \"creating splashes\"\n  ],\n  \"spatial_relations\": [\n    \"water scooter in water\",\n    \"trees along water's edge\",\n    \"sky above water\"\n  ],\n  \"temporal_events\": [\n    \"scooter moving through water\",\n    \"splashes forming behind scooter\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "43": {
+    "id": 43,
+    "question_id": "43",
+    "domain": "xsports",
+    "question_type": "sports_action",
+    "question": "What action is being performed in the video segment from 0s to 2s?",
+    "visual_notes": {
+      "visible_objects": [
+        "jet ski",
+        "water",
+        "boat",
+        "person",
+        "trees",
+        "sky"
+      ],
+      "main_actions": [
+        "jet ski moving forward",
+        "boat moving forward",
+        "person water skiing"
+      ],
+      "spatial_relations": [
+        "jet ski in foreground",
+        "boat and person in background",
+        "trees along shoreline"
+      ],
+      "temporal_events": [
+        "jet ski and boat moving across water",
+        "person water skiing behind boat"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"jet ski\",\n    \"water\",\n    \"boat\",\n    \"person\",\n    \"trees\",\n    \"sky\"\n  ],\n  \"main_actions\": [\n    \"jet ski moving forward\",\n    \"boat moving forward\",\n    \"person water skiing\"\n  ],\n  \"spatial_relations\": [\n    \"jet ski in foreground\",\n    \"boat and person in background\",\n    \"trees along shoreline\"\n  ],\n  \"temporal_events\": [\n    \"jet ski and boat moving across water\",\n    \"person water skiing behind boat\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "44": {
+    "id": 44,
+    "question_id": "44",
+    "domain": "xsports",
+    "question_type": "sports_action",
+    "question": "What action is being performed in the video segment from 3s to 6s?",
+    "visual_notes": {
+      "visible_objects": [
+        "snow",
+        "building",
+        "concrete structure",
+        "metal grate",
+        "shadow",
+        "trees"
+      ],
+      "main_actions": [
+        "walking",
+        "moving forward"
+      ],
+      "spatial_relations": [
+        "person walking beside building",
+        "concrete structure in front of person",
+        "shadow on building wall",
+        "snow covering ground"
+      ],
+      "temporal_events": [
+        "person approaches concrete structure",
+        "person moves away from structure",
+        "person continues walking along building"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"snow\",\n    \"building\",\n    \"concrete structure\",\n    \"metal grate\",\n    \"shadow\",\n    \"trees\"\n  ],\n  \"main_actions\": [\n    \"walking\",\n    \"moving forward\"\n  ],\n  \"spatial_relations\": [\n    \"person walking beside building\",\n    \"concrete structure in front of person\",\n    \"shadow on building wall\",\n    \"snow covering ground\"\n  ],\n  \"temporal_events\": [\n    \"person approaches concrete structure\",\n    \"person moves away from structure\",\n    \"person continues walking along building\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "45": {
+    "id": 45,
+    "question_id": "45",
+    "domain": "xsports",
+    "question_type": "movement_direction",
+    "question": "Based on the video segment, what is the next direction of movement?",
+    "visual_notes": {
+      "visible_objects": [
+        "jet ski",
+        "water",
+        "trees",
+        "boat",
+        "person water skiing"
+      ],
+      "main_actions": [
+        "jet ski moving forward",
+        "water skiing",
+        "boat moving"
+      ],
+      "spatial_relations": [
+        "jet ski in front of camera",
+        "person water skiing ahead of jet ski",
+        "boat to the left of water skier"
+      ],
+      "temporal_events": [
+        "water skier moving across the water",
+        "boat moving across the water"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"jet ski\",\n    \"water\",\n    \"trees\",\n    \"boat\",\n    \"person water skiing\"\n  ],\n  \"main_actions\": [\n    \"jet ski moving forward\",\n    \"water skiing\",\n    \"boat moving\"\n  ],\n  \"spatial_relations\": [\n    \"jet ski in front of camera\",\n    \"person water skiing ahead of jet ski\",\n    \"boat to the left of water skier\"\n  ],\n  \"temporal_events\": [\n    \"water skier moving across the water\",\n    \"boat moving across the water\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "46": {
+    "id": 46,
+    "question_id": "46",
+    "domain": "xsports",
+    "question_type": "sports_action",
+    "question": "What action is being performed in the video segment from 3s to 5s?",
+    "visual_notes": {
+      "visible_objects": [
+        "building",
+        "snow",
+        "trees",
+        "bench",
+        "gloves",
+        "staircase"
+      ],
+      "main_actions": [
+        "walking",
+        "looking at building",
+        "standing on snow"
+      ],
+      "spatial_relations": [
+        "building on right",
+        "trees in front of building",
+        "bench near building",
+        "snow covering ground"
+      ],
+      "temporal_events": [
+        "person approaches building",
+        "person looks at building",
+        "person steps on snow"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"building\",\n    \"snow\",\n    \"trees\",\n    \"bench\",\n    \"gloves\",\n    \"staircase\"\n  ],\n  \"main_actions\": [\n    \"walking\",\n    \"looking at building\",\n    \"standing on snow\"\n  ],\n  \"spatial_relations\": [\n    \"building on right\",\n    \"trees in front of building\",\n    \"bench near building\",\n    \"snow covering ground\"\n  ],\n  \"temporal_events\": [\n    \"person approaches building\",\n    \"person looks at building\",\n    \"person steps on snow\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "47": {
+    "id": 47,
+    "question_id": "47",
+    "domain": "xsports",
+    "question_type": "generic",
+    "question": "At what approximate time does the 'jump' action begin in this video segment?",
+    "visual_notes": {
+      "visible_objects": [
+        "jet ski",
+        "water",
+        "trees",
+        "other jet skis",
+        "person on water ski"
+      ],
+      "main_actions": [
+        "riding jet ski",
+        "following other jet skis",
+        "water skiing"
+      ],
+      "spatial_relations": [
+        "jet ski in foreground",
+        "other jet skis ahead",
+        "water skier behind",
+        "trees along shoreline"
+      ],
+      "temporal_events": [
+        "jet ski moving forward",
+        "water skier turning",
+        "jet ski approaching water skier"
+      ],
+      "counting_cues": [],
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"jet ski\",\n    \"water\",\n    \"trees\",\n    \"other jet skis\",\n    \"person on water ski\"\n  ],\n  \"main_actions\": [\n    \"riding jet ski\",\n    \"following other jet skis\",\n    \"water skiing\"\n  ],\n  \"spatial_relations\": [\n    \"jet ski in foreground\",\n    \"other jet skis ahead\",\n    \"water skier behind\",\n    \"trees along shoreline\"\n  ],\n  \"temporal_events\": [\n    \"jet ski moving forward\",\n    \"water skier turning\",\n    \"jet ski approaching water skier\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "48": {
+    "id": 48,
+    "question_id": "48",
+    "domain": "xsports",
+    "question_type": "sports_action",
+    "question": "What action is being performed in the video segment from 1s to 3s?",
+    "visual_notes": {
+      "visible_objects": [
+        "building",
+        "snow",
+        "trees",
+        "railings",
+        "gloves",
+        "staircase",
+        "sunlight"
+      ],
+      "main_actions": [
+        "walking",
+        "descending stairs",
+        "moving forward"
+      ],
+      "spatial_relations": [
+        "building on the right",
+        "snow covering ground",
+        "trees in front of building",
+        "railings along path"
+      ],
+      "temporal_events": [
+        "camera moves from elevated position to ground level",
+        "transition from building to open area",
+        "shadow of person visible on snow"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"building\",\n    \"snow\",\n    \"trees\",\n    \"railings\",\n    \"gloves\",\n    \"staircase\",\n    \"sunlight\"\n  ],\n  \"main_actions\": [\n    \"walking\",\n    \"descending stairs\",\n    \"moving forward\"\n  ],\n  \"spatial_relations\": [\n    \"building on the right\",\n    \"snow covering ground\",\n    \"trees in front of building\",\n    \"railings along path\"\n  ],\n  \"temporal_events\": [\n    \"camera moves from elevated position to ground level\",\n    \"transition from building to open area\",\n    \"shadow of person visible on snow\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "49": {
+    "id": 49,
+    "question_id": "49",
+    "domain": "xsports",
+    "question_type": "generic",
+    "question": "What sequence of actions is performed in the time segment from 0s to 41s?",
+    "visual_notes": {
+      "visible_objects": [
+        "jet ski",
+        "water",
+        "trees",
+        "helmet",
+        "hand"
+      ],
+      "main_actions": [
+        "riding jet ski",
+        "splashing water",
+        "turning jet ski",
+        "losing balance"
+      ],
+      "spatial_relations": [
+        "jet ski moving across water",
+        "trees lining shoreline",
+        "helmet positioned on rider's head",
+        "hand gripping jet ski handle"
+      ],
+      "temporal_events": [
+        "jet ski moving forward",
+        "water splashing behind jet ski",
+        "jet ski turning",
+        "rider losing balance and falling into water"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"jet ski\",\n    \"water\",\n    \"trees\",\n    \"helmet\",\n    \"hand\"\n  ],\n  \"main_actions\": [\n    \"riding jet ski\",\n    \"splashing water\",\n    \"turning jet ski\",\n    \"losing balance\"\n  ],\n  \"spatial_relations\": [\n    \"jet ski moving across water\",\n    \"trees lining shoreline\",\n    \"helmet positioned on rider's head\",\n    \"hand gripping jet ski handle\"\n  ],\n  \"temporal_events\": [\n    \"jet ski moving forward\",\n    \"water splashing behind jet ski\",\n    \"jet ski turning\",\n    \"rider losing balance and falling into water\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "50": {
+    "id": 50,
+    "question_id": "50",
+    "domain": "xsports",
+    "question_type": "generic",
+    "question": "What extreme sport is being performed in the video segment?",
+    "visual_notes": {
+      "visible_objects": [
+        "glove",
+        "sweatshirt",
+        "metallic structure",
+        "snow",
+        "building",
+        "ventilation equipment",
+        "ice"
+      ],
+      "main_actions": [
+        "moving hand along metallic structure",
+        "walking on snowy rooftop",
+        "shifting perspective"
+      ],
+      "spatial_relations": [
+        "glove on metallic structure",
+        "snow covering ground and structures",
+        "building and ventilation equipment on rooftop",
+        "shadow of person on snow"
+      ],
+      "temporal_events": [
+        "hand moves along structure",
+        "camera pans to show rooftop",
+        "camera shifts to show ice and snow"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"glove\",\n    \"sweatshirt\",\n    \"metallic structure\",\n    \"snow\",\n    \"building\",\n    \"ventilation equipment\",\n    \"ice\"\n  ],\n  \"main_actions\": [\n    \"moving hand along metallic structure\",\n    \"walking on snowy rooftop\",\n    \"shifting perspective\"\n  ],\n  \"spatial_relations\": [\n    \"glove on metallic structure\",\n    \"snow covering ground and structures\",\n    \"building and ventilation equipment on rooftop\",\n    \"shadow of person on snow\"\n  ],\n  \"temporal_events\": [\n    \"hand moves along structure\",\n    \"camera pans to show rooftop\",\n    \"camera shifts to show ice and snow\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "51": {
+    "id": 51,
+    "question_id": "51",
+    "domain": "xsports",
+    "question_type": "generic",
+    "question": "What sequence of actions is performed in the time segment from 0s to 20s?",
+    "visual_notes": {
+      "visible_objects": [
+        "jet ski",
+        "water",
+        "trees",
+        "sky",
+        "hand",
+        "helmet"
+      ],
+      "main_actions": [
+        "riding jet ski",
+        "splashing water",
+        "reaching for handle",
+        "submerging jet ski",
+        "re-emerging from water"
+      ],
+      "spatial_relations": [
+        "jet ski in water",
+        "trees along shoreline",
+        "helmet on rider's head",
+        "hand on jet ski handle"
+      ],
+      "temporal_events": [
+        "jet ski moving forward",
+        "jet ski submerging",
+        "jet ski re-emerging",
+        "rider adjusting grip"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"jet ski\",\n    \"water\",\n    \"trees\",\n    \"sky\",\n    \"hand\",\n    \"helmet\"\n  ],\n  \"main_actions\": [\n    \"riding jet ski\",\n    \"splashing water\",\n    \"reaching for handle\",\n    \"submerging jet ski\",\n    \"re-emerging from water\"\n  ],\n  \"spatial_relations\": [\n    \"jet ski in water\",\n    \"trees along shoreline\",\n    \"helmet on rider's head\",\n    \"hand on jet ski handle\"\n  ],\n  \"temporal_events\": [\n    \"jet ski moving forward\",\n    \"jet ski submerging\",\n    \"jet ski re-emerging\",\n    \"rider adjusting grip\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "52": {
+    "id": 52,
+    "question_id": "52",
+    "domain": "xsports",
+    "question_type": "sports_action",
+    "question": "What action is being performed in the video segment from 2s to 6s?",
+    "visual_notes": {
+      "visible_objects": [
+        "water scooter",
+        "water",
+        "trees",
+        "sky"
+      ],
+      "main_actions": [
+        "moving forward on water",
+        "creating wake"
+      ],
+      "spatial_relations": [
+        "water scooter in front of camera",
+        "trees along shoreline",
+        "water scooter moving away from shoreline"
+      ],
+      "temporal_events": [
+        "scooter accelerates and creates wake",
+        "scooter maintains forward motion"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"water scooter\",\n    \"water\",\n    \"trees\",\n    \"sky\"\n  ],\n  \"main_actions\": [\n    \"moving forward on water\",\n    \"creating wake\"\n  ],\n  \"spatial_relations\": [\n    \"water scooter in front of camera\",\n    \"trees along shoreline\",\n    \"water scooter moving away from shoreline\"\n  ],\n  \"temporal_events\": [\n    \"scooter accelerates and creates wake\",\n    \"scooter maintains forward motion\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "53": {
+    "id": 53,
+    "question_id": "53",
+    "domain": "xsports",
+    "question_type": "generic",
+    "question": "At what approximate time does the 'curveleft' action begin in this video segment?",
+    "visual_notes": {
+      "visible_objects": [
+        "jet ski",
+        "boat",
+        "water",
+        "trees",
+        "sky"
+      ],
+      "main_actions": [
+        "jet ski moving forward",
+        "boat moving forward",
+        "water splashing"
+      ],
+      "spatial_relations": [
+        "jet ski in front of boat",
+        "boat on left side of frame",
+        "trees along shoreline"
+      ],
+      "temporal_events": [
+        "jet ski approaches boat",
+        "boat remains stationary",
+        "jet ski continues forward"
+      ],
+      "counting_cues": [],
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"jet ski\",\n    \"boat\",\n    \"water\",\n    \"trees\",\n    \"sky\"\n  ],\n  \"main_actions\": [\n    \"jet ski moving forward\",\n    \"boat moving forward\",\n    \"water splashing\"\n  ],\n  \"spatial_relations\": [\n    \"jet ski in front of boat\",\n    \"boat on left side of frame\",\n    \"trees along shoreline\"\n  ],\n  \"temporal_events\": [\n    \"jet ski approaches boat\",\n    \"boat remains stationary\",\n    \"jet ski continues forward\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "54": {
+    "id": 54,
+    "question_id": "54",
+    "domain": "xsports",
+    "question_type": "generic",
+    "question": "At what approximate time does the 'climb' action begin in this video segment?",
+    "visual_notes": {
+      "visible_objects": [
+        "gloved hand",
+        "metallic structure",
+        "snow",
+        "roof",
+        "ventilation units",
+        "building"
+      ],
+      "main_actions": [
+        "gloved hand touching metallic structure",
+        "gloved hand moving",
+        "gloved hand reaching",
+        "gloved hand moving across snow"
+      ],
+      "spatial_relations": [
+        "gloved hand near metallic structure",
+        "metallic structure above snow",
+        "snow on roof",
+        "ventilation units on roof",
+        "building in background"
+      ],
+      "temporal_events": [
+        "gloved hand interacts with metallic structure",
+        "camera pans to show roof and snow",
+        "gloved hand moves across snow"
+      ],
+      "counting_cues": [],
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"gloved hand\",\n    \"metallic structure\",\n    \"snow\",\n    \"roof\",\n    \"ventilation units\",\n    \"building\"\n  ],\n  \"main_actions\": [\n    \"gloved hand touching metallic structure\",\n    \"gloved hand moving\",\n    \"gloved hand reaching\",\n    \"gloved hand moving across snow\"\n  ],\n  \"spatial_relations\": [\n    \"gloved hand near metallic structure\",\n    \"metallic structure above snow\",\n    \"snow on roof\",\n    \"ventilation units on roof\",\n    \"building in background\"\n  ],\n  \"temporal_events\": [\n    \"gloved hand interacts with metallic structure\",\n    \"camera pans to show roof and snow\",\n    \"gloved hand moves across snow\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "55": {
+    "id": 55,
+    "question_id": "55",
+    "domain": "xsports",
+    "question_type": "generic",
+    "question": "What sequence of actions is performed in the time segment from 3s to 12s?",
+    "visual_notes": {
+      "visible_objects": [
+        "snow",
+        "building",
+        "tree",
+        "grate",
+        "shadow",
+        "hand"
+      ],
+      "main_actions": [
+        "walking",
+        "looking down",
+        "moving forward"
+      ],
+      "spatial_relations": [
+        "person walking on snow",
+        "building on left side",
+        "tree in background",
+        "grate on ground",
+        "shadow on building wall"
+      ],
+      "temporal_events": [
+        "person moves from grate to snow",
+        "person walks along snow-covered path",
+        "person approaches building with large windows"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"snow\",\n    \"building\",\n    \"tree\",\n    \"grate\",\n    \"shadow\",\n    \"hand\"\n  ],\n  \"main_actions\": [\n    \"walking\",\n    \"looking down\",\n    \"moving forward\"\n  ],\n  \"spatial_relations\": [\n    \"person walking on snow\",\n    \"building on left side\",\n    \"tree in background\",\n    \"grate on ground\",\n    \"shadow on building wall\"\n  ],\n  \"temporal_events\": [\n    \"person moves from grate to snow\",\n    \"person walks along snow-covered path\",\n    \"person approaches building with large windows\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "56": {
+    "id": 56,
+    "question_id": "56",
+    "domain": "xsports",
+    "question_type": "generic",
+    "question": "What sequence of actions is performed in the time segment from 0s to 9s?",
+    "visual_notes": {
+      "visible_objects": [
+        "building",
+        "snow",
+        "trees",
+        "gloves",
+        "bench",
+        "street sign",
+        "grate",
+        "shadow"
+      ],
+      "main_actions": [
+        "walking",
+        "standing",
+        "looking down at snow",
+        "touching a grate"
+      ],
+      "spatial_relations": [
+        "person on snow-covered ground",
+        "building next to person",
+        "trees in front of building",
+        "statue on snow-covered ground",
+        "grate on ground near building"
+      ],
+      "temporal_events": [
+        "person moves from rooftop to ground",
+        "person walks along snow-covered path",
+        "person approaches building",
+        "person touches grate"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"building\",\n    \"snow\",\n    \"trees\",\n    \"gloves\",\n    \"bench\",\n    \"street sign\",\n    \"grate\",\n    \"shadow\",\n    \"statue\"\n  ],\n  \"main_actions\": [\n    \"walking\",\n    \"standing\",\n    \"looking down at snow\",\n    \"touching a grate\"\n  ],\n  \"spatial_relations\": [\n    \"person on snow-covered ground\",\n    \"building next to person\",\n    \"trees in front of building\",\n    \"statue on snow-covered ground\",\n    \"grate on ground near building\"\n  ],\n  \"temporal_events\": [\n    \"person moves from rooftop to ground\",\n    \"person walks along snow-covered path\",\n    \"person approaches building\",\n    \"person touches grate\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "57": {
+    "id": 57,
+    "question_id": "57",
+    "domain": "xsports",
+    "question_type": "generic",
+    "question": "At what approximate time does the 'walk' action begin in this video segment?",
+    "visual_notes": {
+      "visible_objects": [
+        "gloved hand",
+        "snow-covered roof",
+        "building structures",
+        "ventilation units",
+        "shadow of person"
+      ],
+      "main_actions": [
+        "shoveling snow",
+        "walking on roof"
+      ],
+      "spatial_relations": [
+        "gloved hand near snow-covered edge",
+        "shadow cast on roof surface",
+        "person moving along roofline"
+      ],
+      "temporal_events": [
+        "gloved hand interacts with snow",
+        "person shifts position along roof"
+      ],
+      "counting_cues": [],
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"gloved hand\",\n    \"snow-covered roof\",\n    \"building structures\",\n    \"ventilation units\",\n    \"shadow of person\"\n  ],\n  \"main_actions\": [\n    \"shoveling snow\",\n    \"walking on roof\"\n  ],\n  \"spatial_relations\": [\n    \"gloved hand near snow-covered edge\",\n    \"shadow cast on roof surface\",\n    \"person moving along roofline\"\n  ],\n  \"temporal_events\": [\n    \"gloved hand interacts with snow\",\n    \"person shifts position along roof\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "58": {
+    "id": 58,
+    "question_id": "58",
+    "domain": "xsports",
+    "question_type": "movement_direction",
+    "question": "Based on the video segment, what is the next direction of movement?",
+    "visual_notes": {
+      "visible_objects": [
+        "water scooter",
+        "water",
+        "tree line"
+      ],
+      "main_actions": [
+        "moving forward",
+        "creating wake"
+      ],
+      "spatial_relations": [
+        "scooter in water",
+        "tree line in background"
+      ],
+      "temporal_events": [
+        "scooter accelerating",
+        "water splashing"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"water scooter\",\n    \"water\",\n    \"tree line\"\n  ],\n  \"main_actions\": [\n    \"moving forward\",\n    \"creating wake\"\n  ],\n  \"spatial_relations\": [\n    \"scooter in water\",\n    \"tree line in background\"\n  ],\n  \"temporal_events\": [\n    \"scooter accelerating\",\n    \"water splashing\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "59": {
+    "id": 59,
+    "question_id": "59",
+    "domain": "xsports",
+    "question_type": "generic",
+    "question": "At what approximate time does the 'flip' action begin in this video segment?",
+    "visual_notes": {
+      "visible_objects": [
+        "gloved hand",
+        "snow",
+        "building",
+        "trees",
+        "staircase",
+        "paved path"
+      ],
+      "main_actions": [
+        "walking on roof",
+        "descending stairs",
+        "walking on snow",
+        "raising hand"
+      ],
+      "spatial_relations": [
+        "gloved hand above snow",
+        "building adjacent to path",
+        "trees lining path",
+        "staircase leading to building"
+      ],
+      "temporal_events": [
+        "person moves from roof to ground",
+        "person walks on snow-covered path",
+        "person raises hand upward"
+      ],
+      "counting_cues": [],
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"gloved hand\",\n    \"snow\",\n    \"building\",\n    \"trees\",\n    \"staircase\",\n    \"paved path\"\n  ],\n  \"main_actions\": [\n    \"walking on roof\",\n    \"descending stairs\",\n    \"walking on snow\",\n    \"raising hand\"\n  ],\n  \"spatial_relations\": [\n    \"gloved hand above snow\",\n    \"building adjacent to path\",\n    \"trees lining path\",\n    \"staircase leading to building\"\n  ],\n  \"temporal_events\": [\n    \"person moves from roof to ground\",\n    \"person walks on snow-covered path\",\n    \"person raises hand upward\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "60": {
+    "id": 60,
+    "question_id": "60",
+    "domain": "xsports",
+    "question_type": "generic",
+    "question": "At what approximate time does the 'jump' action begin in this video segment?",
+    "visual_notes": {
+      "visible_objects": [
+        "jet ski",
+        "water",
+        "trees",
+        "sky"
+      ],
+      "main_actions": [
+        "riding jet ski",
+        "splashing water"
+      ],
+      "spatial_relations": [
+        "jet ski moving forward on water",
+        "trees lining the shoreline"
+      ],
+      "temporal_events": [
+        "jet ski accelerating",
+        "water splashing around jet ski"
+      ],
+      "counting_cues": [],
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"jet ski\",\n    \"water\",\n    \"trees\",\n    \"sky\"\n  ],\n  \"main_actions\": [\n    \"riding jet ski\",\n    \"splashing water\"\n  ],\n  \"spatial_relations\": [\n    \"jet ski moving forward on water\",\n    \"trees lining the shoreline\"\n  ],\n  \"temporal_events\": [\n    \"jet ski accelerating\",\n    \"water splashing around jet ski\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "61": {
+    "id": 61,
+    "question_id": "61",
+    "domain": "surgery",
+    "question_type": "not_visible",
+    "question": "Which surgical instrument is NOT visible in the video segment from 0.00s to 60.00s?",
+    "visual_notes": {
+      "visible_objects": [
+        "surgical instrument with serrated edge",
+        "surgical instrument with blunt tip",
+        "tissue with blood vessels",
+        "tissue with yellowish substance",
+        "dark red tissue",
+        "light pink tissue",
+        "fluid"
+      ],
+      "main_actions": [
+        "surgical instrument manipulating tissue",
+        "surgical instrument applying pressure",
+        "tissue being retracted",
+        "tissue being cut or separated"
+      ],
+      "spatial_relations": [
+        "surgical instrument positioned above tissue",
+        "surgical instrument adjacent to tissue",
+        "tissue located beneath surgical instrument",
+        "tissue overlapping with other tissue"
+      ],
+      "temporal_events": [
+        "surgical instrument moving into frame",
+        "surgical instrument adjusting position",
+        "tissue being manipulated",
+        "fluid appearing on tissue surface"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"surgical instrument with serrated edge\",\n    \"surgical instrument with blunt tip\",\n    \"tissue with blood vessels\",\n    \"tissue with yellowish substance\",\n    \"dark red tissue\",\n    \"light pink tissue\",\n    \"fluid\"\n  ],\n  \"main_actions\": [\n    \"surgical instrument manipulating tissue\",\n    \"surgical instrument applying pressure\",\n    \"tissue being retracted\",\n    \"tissue being cut or separated\"\n  ],\n  \"spatial_relations\": [\n    \"surgical instrument positioned above tissue\",\n    \"surgical instrument adjacent to tissue\",\n    \"tissue located beneath surgical instrument\",\n    \"tissue overlapping with other tissue\"\n  ],\n  \"temporal_events\": [\n    \"surgical instrument moving into frame\",\n    \"surgical instrument adjusting position\",\n    \"tissue being manipulated\",\n    \"fluid appearing on tissue surface\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "62": {
+    "id": 62,
+    "question_id": "62",
+    "domain": "surgery",
+    "question_type": "next_interaction_prediction",
+    "question": "Following the conclusion of the 'gallbladder dissection' phase shown in the clip, what is the predicted key action that will begin the next phase?",
+    "visual_notes": {
+      "visible_objects": [
+        "surgical instruments",
+        "tissue",
+        "fluid"
+      ],
+      "main_actions": [
+        "manipulating tissue",
+        "repositioning instruments"
+      ],
+      "spatial_relations": [
+        "instruments near tissue",
+        "tissue adjacent to instruments"
+      ],
+      "temporal_events": [
+        "instrument movement",
+        "tissue repositioning"
+      ],
+      "counting_cues": [],
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"surgical instruments\",\n    \"tissue\",\n    \"fluid\"\n  ],\n  \"main_actions\": [\n    \"manipulating tissue\",\n    \"repositioning instruments\"\n  ],\n  \"spatial_relations\": [\n    \"instruments near tissue\",\n    \"tissue adjacent to instruments\"\n  ],\n  \"temporal_events\": [\n    \"instrument movement\",\n    \"tissue repositioning\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "63": {
+    "id": 63,
+    "question_id": "63",
+    "domain": "surgery",
+    "question_type": "generic",
+    "question": "Based on the surgical activity shown in this clip, which surgical phase immediately follows the 'clipping and cutting' phase?",
+    "visual_notes": {
+      "visible_objects": [
+        "surgical instruments",
+        "tissue",
+        "organs",
+        "blood vessels"
+      ],
+      "main_actions": [
+        "clipping",
+        "cutting",
+        "manipulating tissue",
+        "repositioning organs"
+      ],
+      "spatial_relations": [
+        "instruments interacting with tissue",
+        "organs adjacent to each other",
+        "tissue being held or separated"
+      ],
+      "temporal_events": [
+        "sequential use of instruments on tissue",
+        "movement of instruments and organs",
+        "change in view of surgical field"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"surgical instruments\",\n    \"tissue\",\n    \"organs\",\n    \"blood vessels\"\n  ],\n  \"main_actions\": [\n    \"clipping\",\n    \"cutting\",\n    \"manipulating tissue\",\n    \"repositioning organs\"\n  ],\n  \"spatial_relations\": [\n    \"instruments interacting with tissue\",\n    \"organs adjacent to each other\",\n    \"tissue being held or separated\"\n  ],\n  \"temporal_events\": [\n    \"sequential use of instruments on tissue\",\n    \"movement of instruments and organs\",\n    \"change in view of surgical field\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "64": {
+    "id": 64,
+    "question_id": "64",
+    "domain": "surgery",
+    "question_type": "spatial_region",
+    "question": "Approximately in which region of the view was the 'grasper' (operated by assistant surgeon right hand) located around timestamp 0.00s?",
+    "visual_notes": {
+      "visible_objects": [
+        "grasper",
+        "tissue",
+        "instrument",
+        "blood vessels"
+      ],
+      "main_actions": [
+        "grasper holding tissue"
+      ],
+      "spatial_relations": [
+        "grasper positioned on left side of view",
+        "grasper near tissue with visible blood vessels"
+      ],
+      "temporal_events": [
+        "grasper present in frame at start of sequence"
+      ],
+      "counting_cues": [],
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"grasper\",\n    \"tissue\",\n    \"instrument\",\n    \"blood vessels\"\n  ],\n  \"main_actions\": [\n    \"grasper holding tissue\"\n  ],\n  \"spatial_relations\": [\n    \"grasper positioned on left side of view\",\n    \"grasper near tissue with visible blood vessels\"\n  ],\n  \"temporal_events\": [\n    \"grasper present in frame at start of sequence\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "65": {
+    "id": 65,
+    "question_id": "65",
+    "domain": "surgery",
+    "question_type": "spatial_region",
+    "question": "Approximately in which region of the view was the 'hook' (operated by main surgeon right hand) located around timestamp 9.89s?",
+    "visual_notes": {
+      "visible_objects": [
+        "instrument with hook",
+        "tissue",
+        "surgical tool"
+      ],
+      "main_actions": [
+        "hook is positioned near tissue"
+      ],
+      "spatial_relations": [
+        "hook is adjacent to tissue"
+      ],
+      "temporal_events": [
+        "hook is moved slightly"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"instrument with hook\",\n    \"tissue\",\n    \"surgical tool\"\n  ],\n  \"main_actions\": [\n    \"hook is positioned near tissue\"\n  ],\n  \"spatial_relations\": [\n    \"hook is adjacent to tissue\"\n  ],\n  \"temporal_events\": [\n    \"hook is moved slightly\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "66": {
+    "id": 66,
+    "question_id": "66",
+    "domain": "surgery",
+    "question_type": "next_interaction_prediction",
+    "question": "Following the conclusion of the 'preparation' phase shown in the clip, what is the predicted key action that will begin the next phase?",
+    "visual_notes": {
+      "visible_objects": [
+        "surgical instrument",
+        "tissue",
+        "blood",
+        "fluid"
+      ],
+      "main_actions": [
+        "manipulating tissue",
+        "applying pressure",
+        "repositioning instrument"
+      ],
+      "spatial_relations": [
+        "instrument near tissue",
+        "tissue adjacent to instrument",
+        "fluid surrounding tissue"
+      ],
+      "temporal_events": [
+        "instrument moving across tissue",
+        "tissue being held steady",
+        "instrument repositioning"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"surgical instrument\",\n    \"tissue\",\n    \"blood\",\n    \"fluid\"\n  ],\n  \"main_actions\": [\n    \"manipulating tissue\",\n    \"applying pressure\",\n    \"repositioning instrument\"\n  ],\n  \"spatial_relations\": [\n    \"instrument near tissue\",\n    \"tissue adjacent to instrument\",\n    \"fluid surrounding tissue\"\n  ],\n  \"temporal_events\": [\n    \"instrument moving across tissue\",\n    \"tissue being held steady\",\n    \"instrument repositioning\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "67": {
+    "id": 67,
+    "question_id": "67",
+    "domain": "surgery",
+    "question_type": "generic",
+    "question": "Based on the surgical activity shown in this clip, which surgical phase immediately follows the 'preparation' phase?",
+    "visual_notes": {
+      "visible_objects": [
+        "surgical instrument",
+        "tissue",
+        "blood",
+        "fluid"
+      ],
+      "main_actions": [
+        "manipulating tissue",
+        "applying pressure",
+        "removing material"
+      ],
+      "spatial_relations": [
+        "instrument near tissue",
+        "tissue adjacent to instrument",
+        "fluid surrounding tissue"
+      ],
+      "temporal_events": [
+        "instrument moving toward tissue",
+        "instrument applying pressure on tissue",
+        "material being removed from tissue"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"surgical instrument\",\n    \"tissue\",\n    \"blood\",\n    \"fluid\"\n  ],\n  \"main_actions\": [\n    \"manipulating tissue\",\n    \"applying pressure\",\n    \"removing material\"\n  ],\n  \"spatial_relations\": [\n    \"instrument near tissue\",\n    \"tissue adjacent to instrument\",\n    \"fluid surrounding tissue\"\n  ],\n  \"temporal_events\": [\n    \"instrument moving toward tissue\",\n    \"instrument applying pressure on tissue\",\n    \"material being removed from tissue\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "68": {
+    "id": 68,
+    "question_id": "68",
+    "domain": "surgery",
+    "question_type": "next_interaction_prediction",
+    "question": "Following the conclusion of the 'clipping and cutting' phase shown in the clip, what is the predicted key action that will begin the next phase?",
+    "visual_notes": {
+      "visible_objects": [
+        "surgical instruments",
+        "tissue",
+        "organs"
+      ],
+      "main_actions": [
+        "manipulating tissue",
+        "cutting tissue",
+        "clipping tissue"
+      ],
+      "spatial_relations": [
+        "instruments positioned near tissue",
+        "tissue surrounded by organs"
+      ],
+      "temporal_events": [
+        "sequence of cutting and clipping actions",
+        "transition to new surgical maneuver"
+      ],
+      "counting_cues": [],
+      "uncertainty": "uncertain"
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"surgical instruments\",\n    \"tissue\",\n    \"organs\"\n  ],\n  \"main_actions\": [\n    \"manipulating tissue\",\n    \"cutting tissue\",\n    \"clipping tissue\"\n  ],\n  \"spatial_relations\": [\n    \"instruments positioned near tissue\",\n    \"tissue surrounded by organs\"\n  ],\n  \"temporal_events\": [\n    \"sequence of cutting and clipping actions\",\n    \"transition to new surgical maneuver\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"uncertain\"\n}"
+  },
+  "69": {
+    "id": 69,
+    "question_id": "69",
+    "domain": "surgery",
+    "question_type": "not_visible",
+    "question": "Which surgical instrument is NOT visible in the video segment from 0.00s to 60.00s?",
+    "visual_notes": {
+      "visible_objects": [
+        "surgical instrument with serrated edge",
+        "surgical instrument with blunt tip",
+        "tissue with blood vessels",
+        "tissue with yellowish substance",
+        "dark red tissue",
+        "light pink tissue",
+        "fluid"
+      ],
+      "main_actions": [
+        "surgical instrument manipulating tissue",
+        "surgical instrument applying pressure",
+        "tissue being retracted",
+        "tissue being cut or separated"
+      ],
+      "spatial_relations": [
+        "surgical instrument positioned above tissue",
+        "surgical instrument adjacent to tissue",
+        "tissue located beneath surgical instrument",
+        "tissue overlapping with other tissue"
+      ],
+      "temporal_events": [
+        "surgical instrument moving into frame",
+        "surgical instrument adjusting position",
+        "tissue being manipulated",
+        "fluid appearing on tissue surface"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"surgical instrument with serrated edge\",\n    \"surgical instrument with blunt tip\",\n    \"tissue with blood vessels\",\n    \"tissue with yellowish substance\",\n    \"dark red tissue\",\n    \"light pink tissue\",\n    \"fluid\"\n  ],\n  \"main_actions\": [\n    \"surgical instrument manipulating tissue\",\n    \"surgical instrument applying pressure\",\n    \"tissue being retracted\",\n    \"tissue being cut or separated\"\n  ],\n  \"spatial_relations\": [\n    \"surgical instrument positioned above tissue\",\n    \"surgical instrument adjacent to tissue\",\n    \"tissue located beneath surgical instrument\",\n    \"tissue overlapping with other tissue\"\n  ],\n  \"temporal_events\": [\n    \"surgical instrument moving into frame\",\n    \"surgical instrument adjusting position\",\n    \"tissue being manipulated\",\n    \"fluid appearing on tissue surface\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "70": {
+    "id": 70,
+    "question_id": "70",
+    "domain": "surgery",
+    "question_type": "counting",
+    "question": "How many distinct types of surgical instruments were fully or partially visible in the video segment from 0.00s to 10.00s?",
+    "visual_notes": {
+      "visible_objects": [
+        "surgical instrument with serrated edge",
+        "surgical instrument with rounded tip"
+      ],
+      "main_actions": [
+        "surgical instrument with serrated edge is held steady",
+        "surgical instrument with rounded tip enters the field of view"
+      ],
+      "spatial_relations": [
+        "surgical instrument with serrated edge is positioned to the left of the surgical instrument with rounded tip",
+        "surgical instrument with rounded tip approaches the tissue from the right"
+      ],
+      "temporal_events": [
+        "surgical instrument with serrated edge remains stationary throughout the segment",
+        "surgical instrument with rounded tip enters the frame at 10.00s"
+      ],
+      "counting_cues": [
+        "two distinct surgical instruments are visible at different times"
+      ],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"surgical instrument with serrated edge\",\n    \"surgical instrument with rounded tip\"\n  ],\n  \"main_actions\": [\n    \"surgical instrument with serrated edge is held steady\",\n    \"surgical instrument with rounded tip enters the field of view\"\n  ],\n  \"spatial_relations\": [\n    \"surgical instrument with serrated edge is positioned to the left of the surgical instrument with rounded tip\",\n    \"surgical instrument with rounded tip approaches the tissue from the right\"\n  ],\n  \"temporal_events\": [\n    \"surgical instrument with serrated edge remains stationary throughout the segment\",\n    \"surgical instrument with rounded tip enters the frame at 10.00s\"\n  ],\n  \"counting_cues\": [\n    \"two distinct surgical instruments are visible at different times\"\n  ],\n  \"uncertainty\": \"\"\n}"
+  },
+  "71": {
+    "id": 71,
+    "question_id": "71",
+    "domain": "surgery",
+    "question_type": "not_visible",
+    "question": "Which of the following objects was NOT visible in the video segment from 0.0s to 44s?",
+    "visual_notes": {
+      "visible_objects": [
+        "gloved hands",
+        "surgical instruments",
+        "patient",
+        "blue surgical drapes",
+        "tissue",
+        "blood",
+        "tongue depressor",
+        "nasal speculum"
+      ],
+      "main_actions": [
+        "surgical procedure",
+        "manipulating tissue",
+        "removing tissue",
+        "holding instruments",
+        "applying pressure"
+      ],
+      "spatial_relations": [
+        "gloved hands positioned around surgical site",
+        "instruments held by gloved hands",
+        "patient's face and neck exposed",
+        "drapes covering patient's body",
+        "instruments inserted into surgical site"
+      ],
+      "temporal_events": [
+        "surgical instruments in use",
+        "tissue manipulation over time",
+        "blood visible at surgical site",
+        "instruments repositioned"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"gloved hands\",\n    \"surgical instruments\",\n    \"patient\",\n    \"blue surgical drapes\",\n    \"tissue\",\n    \"blood\",\n    \"tongue depressor\",\n    \"nasal speculum\"\n  ],\n  \"main_actions\": [\n    \"surgical procedure\",\n    \"manipulating tissue\",\n    \"removing tissue\",\n    \"holding instruments\",\n    \"applying pressure\"\n  ],\n  \"spatial_relations\": [\n    \"gloved hands positioned around surgical site\",\n    \"instruments held by gloved hands\",\n    \"patient's face and neck exposed\",\n    \"drapes covering patient's body\",\n    \"instruments inserted into surgical site\"\n  ],\n  \"temporal_events\": [\n    \"surgical instruments in use\",\n    \"tissue manipulation over time\",\n    \"blood visible at surgical site\",\n    \"instruments repositioned\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "72": {
+    "id": 72,
+    "question_id": "72",
+    "domain": "surgery",
+    "question_type": "hand_tool_interaction",
+    "question": "Which tool was the operator's left hand predominantly interacting with in the video segment from 0s to 8s?",
+    "visual_notes": {
+      "visible_objects": [
+        "gloved hands",
+        "surgical syringe",
+        "tissue",
+        "surgical scissors",
+        "patient's face",
+        "blue surgical drapes"
+      ],
+      "main_actions": [
+        "holding tissue",
+        "positioning tissue near incision",
+        "injecting fluid with syringe"
+      ],
+      "spatial_relations": [
+        "left hand holding tissue near patient's incision",
+        "right hand holding syringe near incision",
+        "surgical scissors placed on drapes to the left of patient's face"
+      ],
+      "temporal_events": [
+        "operator's left hand consistently holds tissue throughout the segment",
+        "operator's right hand administers injection with syringe"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"gloved hands\",\n    \"surgical syringe\",\n    \"tissue\",\n    \"surgical scissors\",\n    \"patient's face\",\n    \"blue surgical drapes\"\n  ],\n  \"main_actions\": [\n    \"holding tissue\",\n    \"positioning tissue near incision\",\n    \"injecting fluid with syringe\"\n  ],\n  \"spatial_relations\": [\n    \"left hand holding tissue near patient's incision\",\n    \"right hand holding syringe near incision\",\n    \"surgical scissors placed on drapes to the left of patient's face\"\n  ],\n  \"temporal_events\": [\n    \"operator's left hand consistently holds tissue throughout the segment\",\n    \"operator's right hand administers injection with syringe\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "73": {
+    "id": 73,
+    "question_id": "73",
+    "domain": "surgery",
+    "question_type": "not_visible",
+    "question": "Which of the following objects was NOT visible in the video segment from 0.0s to 112s?",
+    "visual_notes": {
+      "visible_objects": [
+        "surgical gloves",
+        "syringe",
+        "scissors",
+        "gauze",
+        "surgical drapes",
+        "patient's skin",
+        "surgical instruments"
+      ],
+      "main_actions": [
+        "injecting fluid into a wound",
+        "wiping the wound with gauze",
+        "using surgical instruments to manipulate tissue",
+        "applying pressure to a wound"
+      ],
+      "spatial_relations": [
+        "surgical gloves are on hands",
+        "syringe is positioned near the wound",
+        "scissors are placed on drapes",
+        "gauze is held near the wound",
+        "surgical instruments are used to manipulate tissue"
+      ],
+      "temporal_events": [
+        "injection begins",
+        "gauze is applied to the wound",
+        "surgical instruments are introduced to the wound",
+        "tissue is manipulated with instruments"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"surgical gloves\",\n    \"syringe\",\n    \"scissors\",\n    \"gauze\",\n    \"surgical drapes\",\n    \"patient's skin\",\n    \"surgical instruments\"\n  ],\n  \"main_actions\": [\n    \"injecting fluid into a wound\",\n    \"wiping the wound with gauze\",\n    \"using surgical instruments to manipulate tissue\",\n    \"applying pressure to a wound\"\n  ],\n  \"spatial_relations\": [\n    \"surgical gloves are on hands\",\n    \"syringe is positioned near the wound\",\n    \"scissors are placed on drapes\",\n    \"gauze is held near the wound\",\n    \"surgical instruments are used to manipulate tissue\"\n  ],\n  \"temporal_events\": [\n    \"injection begins\",\n    \"gauze is applied to the wound\",\n    \"surgical instruments are introduced to the wound\",\n    \"tissue is manipulated with instruments\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "74": {
+    "id": 74,
+    "question_id": "74",
+    "domain": "surgery",
+    "question_type": "counting",
+    "question": "How many distinct types of objects (e.g., tools, instruments) were visible in the video segment from 0.0s to 12s?",
+    "visual_notes": {
+      "visible_objects": [
+        "gloved hands",
+        "metallic surgical instruments",
+        "blue surgical drapes",
+        "patient's face",
+        "nasal cannula",
+        "tape"
+      ],
+      "main_actions": [
+        "surgical instruments being manipulated",
+        "gloved hands holding and adjusting tools",
+        "patient's face being exposed and stabilized"
+      ],
+      "spatial_relations": [
+        "instruments positioned around the surgical site",
+        "gloved hands on either side of the patient's face",
+        "nasal cannula near the patient's nose",
+        "tape securing the patient's neck area"
+      ],
+      "temporal_events": [
+        "continuous surgical manipulation",
+        "tools being repositioned and adjusted",
+        "gloved hands maintaining steady control"
+      ],
+      "counting_cues": [
+        "multiple instruments visible at different positions",
+        "gloved hands consistently present",
+        "tools being used in coordinated manner"
+      ],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"gloved hands\",\n    \"metallic surgical instruments\",\n    \"blue surgical drapes\",\n    \"patient's face\",\n    \"nasal cannula\",\n    \"tape\"\n  ],\n  \"main_actions\": [\n    \"surgical instruments being manipulated\",\n    \"gloved hands holding and adjusting tools\",\n    \"patient's face being exposed and stabilized\"\n  ],\n  \"spatial_relations\": [\n    \"instruments positioned around the surgical site\",\n    \"gloved hands on either side of the patient's face\",\n    \"nasal cannula near the patient's nose\",\n    \"tape securing the patient's neck area\"\n  ],\n  \"temporal_events\": [\n    \"continuous surgical manipulation\",\n    \"tools being repositioned and adjusted\",\n    \"gloved hands maintaining steady control\"\n  ],\n  \"counting_cues\": [\n    \"multiple instruments visible at different positions\",\n    \"gloved hands consistently present\",\n    \"tools being used in coordinated manner\"\n  ],\n  \"uncertainty\": \"\"\n}"
+  },
+  "75": {
+    "id": 75,
+    "question_id": "75",
+    "domain": "surgery",
+    "question_type": "hand_tool_interaction",
+    "question": "Which tool was the operator's right hand predominantly interacting with in the video segment from 0s to 22s?",
+    "visual_notes": {
+      "visible_objects": [
+        "gloved hands",
+        "surgical instruments",
+        "patient's face",
+        "blue surgical drapes",
+        "white gauze"
+      ],
+      "main_actions": [
+        "gloved hands manipulating surgical instruments",
+        "surgical instruments being used on a wound",
+        "adjusting position of instruments",
+        "holding and moving instruments near wound"
+      ],
+      "spatial_relations": [
+        "gloved hands positioned around the patient's face",
+        "instruments held close to the wound",
+        "gloved hands working in coordination",
+        "instruments held in different orientations relative to each other"
+      ],
+      "temporal_events": [
+        "instruments are consistently used on the wound",
+        "hands adjust grip and position of instruments over time",
+        "movement of instruments is continuous and precise"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"gloved hands\",\n    \"surgical instruments\",\n    \"patient's face\",\n    \"blue surgical drapes\",\n    \"white gauze\"\n  ],\n  \"main_actions\": [\n    \"gloved hands manipulating surgical instruments\",\n    \"surgical instruments being used on a wound\",\n    \"adjusting position of instruments\",\n    \"holding and moving instruments near wound\"\n  ],\n  \"spatial_relations\": [\n    \"gloved hands positioned around the patient's face\",\n    \"instruments held close to the wound\",\n    \"gloved hands working in coordination\",\n    \"instruments held in different orientations relative to each other\"\n  ],\n  \"temporal_events\": [\n    \"instruments are consistently used on the wound\",\n    \"hands adjust grip and position of instruments over time\",\n    \"movement of instruments is continuous and precise\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "76": {
+    "id": 76,
+    "question_id": "76",
+    "domain": "surgery",
+    "question_type": "spatial_region",
+    "question": "Approximately in which region of the view was the 'Suction Cannula' located when the operator's left hand was interacting with it (around timestamp 16s) in the segment from 0s to 26s?",
+    "visual_notes": {
+      "visible_objects": [
+        "Suction Cannula",
+        "Operator's left hand",
+        "Surgical instruments",
+        "Patient's face",
+        "Blue surgical drapes"
+      ],
+      "main_actions": [
+        "Operator's left hand interacting with surgical instruments",
+        "Suction Cannula being manipulated",
+        "Surgical instruments being used on the patient's face"
+      ],
+      "spatial_relations": [
+        "Operator's left hand is positioned near the suction cannula",
+        "Suction Cannula is located within the surgical field near the patient's face",
+        "Surgical instruments are held by multiple hands around the surgical site"
+      ],
+      "temporal_events": [
+        "The operator's left hand is interacting with the suction cannula around timestamp 16s"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"Suction Cannula\",\n    \"Operator's left hand\",\n    \"Surgical instruments\",\n    \"Patient's face\",\n    \"Blue surgical drapes\"\n  ],\n  \"main_actions\": [\n    \"Operator's left hand interacting with surgical instruments\",\n    \"Suction Cannula being manipulated\",\n    \"Surgical instruments being used on the patient's face\"\n  ],\n  \"spatial_relations\": [\n    \"Operator's left hand is positioned near the suction cannula\",\n    \"Suction Cannula is located within the surgical field near the patient's face\",\n    \"Surgical instruments are held by multiple hands around the surgical site\"\n  ],\n  \"temporal_events\": [\n    \"The operator's left hand is interacting with the suction cannula around timestamp 16s\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "77": {
+    "id": 77,
+    "question_id": "77",
+    "domain": "surgery",
+    "question_type": "spatial_region",
+    "question": "Approximately in which region of the view was the 'Scissors' located when the operator's right hand was interacting with it (around timestamp 6s) in the segment from 0s to 24s?",
+    "visual_notes": {
+      "visible_objects": [
+        "Scissors",
+        "Gloved hands",
+        "Surgical instruments",
+        "Patient's skin",
+        "Blue surgical drapes"
+      ],
+      "main_actions": [
+        "Gloved hands manipulating surgical instruments",
+        "Interaction between right hand and scissors",
+        "Adjustment of surgical field"
+      ],
+      "spatial_relations": [
+        "Scissors positioned near the surgical site",
+        "Right hand holding or guiding the scissors",
+        "Other instruments surrounding the central surgical area"
+      ],
+      "temporal_events": [
+        "Operator's right hand interacting with scissors around timestamp 6s"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"Scissors\",\n    \"Gloved hands\",\n    \"Surgical instruments\",\n    \"Patient's skin\",\n    \"Blue surgical drapes\"\n  ],\n  \"main_actions\": [\n    \"Gloved hands manipulating surgical instruments\",\n    \"Interaction between right hand and scissors\",\n    \"Adjustment of surgical field\"\n  ],\n  \"spatial_relations\": [\n    \"Scissors positioned near the surgical site\",\n    \"Right hand holding or guiding the scissors\",\n    \"Other instruments surrounding the central surgical area\"\n  ],\n  \"temporal_events\": [\n    \"Operator's right hand interacting with scissors around timestamp 6s\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "78": {
+    "id": 78,
+    "question_id": "78",
+    "domain": "surgery",
+    "question_type": "counting",
+    "question": "How many distinct types of objects (e.g., tools, instruments) were visible in the video segment from 0.0s to 16s?",
+    "visual_notes": {
+      "visible_objects": [
+        "gloved hands",
+        "metallic surgical instruments",
+        "blue surgical drapes",
+        "patient's skin",
+        "blood"
+      ],
+      "main_actions": [
+        "gloved hands manipulating surgical instruments",
+        "instruments being inserted into a surgical site",
+        "instruments being adjusted and moved around the surgical area"
+      ],
+      "spatial_relations": [
+        "gloved hands positioned around the surgical site",
+        "instruments held by gloved hands near the patient's skin",
+        "blue drapes covering the patient's body and surrounding the surgical area"
+      ],
+      "temporal_events": [
+        "surgical instruments are introduced into the surgical site",
+        "instruments are moved and adjusted over time",
+        "the surgical site remains open and exposed throughout the frames"
+      ],
+      "counting_cues": [
+        "multiple gloved hands are visible",
+        "multiple metallic instruments are visible and in use",
+        "the same surgical site is consistently visible"
+      ],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"gloved hands\",\n    \"metallic surgical instruments\",\n    \"blue surgical drapes\",\n    \"patient's skin\",\n    \"blood\"\n  ],\n  \"main_actions\": [\n    \"gloved hands manipulating surgical instruments\",\n    \"instruments being inserted into a surgical site\",\n    \"instruments being adjusted and moved around the surgical area\"\n  ],\n  \"spatial_relations\": [\n    \"gloved hands positioned around the surgical site\",\n    \"instruments held by gloved hands near the patient's skin\",\n    \"blue drapes covering the patient's body and surrounding the surgical area\"\n  ],\n  \"temporal_events\": [\n    \"surgical instruments are introduced into the surgical site\",\n    \"instruments are moved and adjusted over time\",\n    \"the surgical site remains open and exposed throughout the frames\"\n  ],\n  \"counting_cues\": [\n    \"multiple gloved hands are visible\",\n    \"multiple metallic instruments are visible and in use\",\n    \"the same surgical site is consistently visible\"\n  ],\n  \"uncertainty\": \"\"\n}"
+  },
+  "79": {
+    "id": 79,
+    "question_id": "79",
+    "domain": "surgery",
+    "question_type": "hand_tool_interaction",
+    "question": "Which tool was the operator's left hand predominantly interacting with in the video segment from 0s to 16s?",
+    "visual_notes": {
+      "visible_objects": [
+        "gloved hands",
+        "surgical instruments",
+        "patient's face",
+        "blue surgical drapes"
+      ],
+      "main_actions": [
+        "gloved hands manipulating surgical instruments",
+        "surgical instruments being inserted into the patient's mouth",
+        "blood visible around the surgical site"
+      ],
+      "spatial_relations": [
+        "left hand holding a long, thin instrument",
+        "right hand holding a different instrument",
+        "instruments positioned near the patient's oral cavity"
+      ],
+      "temporal_events": [
+        "instruments remain in position throughout the segment",
+        "minor adjustments to instrument positions occur"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"gloved hands\",\n    \"surgical instruments\",\n    \"patient's face\",\n    \"blue surgical drapes\"\n  ],\n  \"main_actions\": [\n    \"gloved hands manipulating surgical instruments\",\n    \"surgical instruments being inserted into the patient's mouth\",\n    \"blood visible around the surgical site\"\n  ],\n  \"spatial_relations\": [\n    \"left hand holding a long, thin instrument\",\n    \"right hand holding a different instrument\",\n    \"instruments positioned near the patient's oral cavity\"\n  ],\n  \"temporal_events\": [\n    \"instruments remain in position throughout the segment\",\n    \"minor adjustments to instrument positions occur\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  },
+  "80": {
+    "id": 80,
+    "question_id": "80",
+    "domain": "surgery",
+    "question_type": "hand_tool_interaction",
+    "question": "Which tool was the operator's right hand predominantly interacting with in the video segment from 0s to 14s?",
+    "visual_notes": {
+      "visible_objects": [
+        "gloved hands",
+        "metal surgical instruments",
+        "open surgical site with blood",
+        "blue surgical drapes"
+      ],
+      "main_actions": [
+        "gloved hands manipulating surgical instruments",
+        "instrument insertion into surgical site",
+        "instrument adjustment near surgical site"
+      ],
+      "spatial_relations": [
+        "right hand positioned near surgical site",
+        "instruments held by right hand are close to open wound",
+        "left hand holds instrument on opposite side of surgical site"
+      ],
+      "temporal_events": [
+        "surgical instruments are actively used in the area from 0s to 14s",
+        "position of instruments changes slightly over time"
+      ],
+      "counting_cues": [],
+      "uncertainty": ""
+    },
+    "raw_output": "{\n  \"visible_objects\": [\n    \"gloved hands\",\n    \"metal surgical instruments\",\n    \"open surgical site with blood\",\n    \"blue surgical drapes\"\n  ],\n  \"main_actions\": [\n    \"gloved hands manipulating surgical instruments\",\n    \"instrument insertion into surgical site\",\n    \"instrument adjustment near surgical site\"\n  ],\n  \"spatial_relations\": [\n    \"right hand positioned near surgical site\",\n    \"instruments held by right hand are close to open wound\",\n    \"left hand holds instrument on opposite side of surgical site\"\n  ],\n  \"temporal_events\": [\n    \"surgical instruments are actively used in the area from 0s to 14s\",\n    \"position of instruments changes slightly over time\"\n  ],\n  \"counting_cues\": [],\n  \"uncertainty\": \"\"\n}"
+  }
+}

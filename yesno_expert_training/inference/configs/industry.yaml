@@ -1,0 +1,28 @@
+# Industry-only Yes/No expert inference config.
+
+domain: industry
+
+# Use the merged model produced by yesno_expert_training/configs/industry.yaml.
+# If you only kept the LoRA adapter, this may also point to the adapter dir:
+# /share/home/group5/workspace_egocross/output/yesno_experts_lora/industry
+model_dir: /share/home/group5/workspace_egocross/output/yesno_experts_merged/industry
+
+# Full test JSON. The launcher filters this to industry-only samples first.
+input_json: /share/home/group5/workspace_egocross/EgoCross_test/egocross_testbed/test.json
+filtered_input_json: /share/home/group5/workspace_egocross/yesno_expert_training/inference/generated/industry_test.json
+output_json: /share/home/group5/workspace_egocross/output/yesno_experts_test_eval/industry_predictions.json
+
+# In the test JSON, industry samples are usually marked as ENIGMA.
+dataset_names: ENIGMA,industry
+
+# Match the Yes/No listwise training scorer.
+max_frames: 32
+detail_max_frames: 32
+text_prior: false
+score_mode: next-token
+save_details: true
+max_samples: 0
+
+# Candidate spelling must match training defaults.
+yes_candidates: Yes, Yes
+no_candidates: No, No

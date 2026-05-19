@@ -1,0 +1,1031 @@
+{
+  "ENIGMA/107": {
+    "stable_objects": [
+      {
+        "name": "board",
+        "typical_region": "center-bottom",
+        "support_mentions": 12
+      },
+      {
+        "name": "oscilloscope",
+        "typical_region": "center-right",
+        "support_mentions": 12
+      },
+      {
+        "name": "socket",
+        "typical_region": "left wall",
+        "support_mentions": 10
+      },
+      {
+        "name": "electric screwdriver",
+        "typical_region": "right-side",
+        "support_mentions": 6
+      },
+      {
+        "name": "power supply cables",
+        "typical_region": "",
+        "support_mentions": 6
+      },
+      {
+        "name": "power supply",
+        "typical_region": "left",
+        "support_mentions": 6
+      },
+      {
+        "name": "components",
+        "typical_region": "",
+        "support_mentions": 4
+      },
+      {
+        "name": "button",
+        "typical_region": "center-left",
+        "support_mentions": 4
+      },
+      {
+        "name": "screw",
+        "typical_region": "",
+        "support_mentions": 2
+      },
+      {
+        "name": "welder station",
+        "typical_region": "top right",
+        "support_mentions": 2
+      },
+      {
+        "name": "hand",
+        "typical_region": "",
+        "support_mentions": 2
+      },
+      {
+        "name": "screwdriver",
+        "typical_region": "center-right",
+        "support_mentions": 2
+      },
+      {
+        "name": "pliers",
+        "typical_region": "center-right",
+        "support_mentions": 2
+      }
+    ]
+  },
+  "ENIGMA/131": {
+    "stable_objects": [
+      {
+        "name": "oscilloscope",
+        "typical_region": "right",
+        "support_mentions": 10
+      },
+      {
+        "name": "board",
+        "typical_region": "center-right",
+        "support_mentions": 10
+      },
+      {
+        "name": "pliers",
+        "typical_region": "bottom-left",
+        "support_mentions": 10
+      },
+      {
+        "name": "socket",
+        "typical_region": "",
+        "support_mentions": 6
+      },
+      {
+        "name": "screen",
+        "typical_region": "top-right",
+        "support_mentions": 6
+      },
+      {
+        "name": "electric screwdriver",
+        "typical_region": "center-left",
+        "support_mentions": 6
+      },
+      {
+        "name": "welder station",
+        "typical_region": "left",
+        "support_mentions": 6
+      },
+      {
+        "name": "power supply",
+        "typical_region": "left",
+        "support_mentions": 4
+      },
+      {
+        "name": "battery",
+        "typical_region": "center",
+        "support_mentions": 4
+      },
+      {
+        "name": "components",
+        "typical_region": "bottom right",
+        "support_mentions": 4
+      },
+      {
+        "name": "button",
+        "typical_region": "center-right",
+        "support_mentions": 2
+      },
+      {
+        "name": "screwdriver",
+        "typical_region": "bottom center",
+        "support_mentions": 2
+      },
+      {
+        "name": "welder station b",
+        "typical_region": "",
+        "support_mentions": 2
+      }
+    ]
+  },
+  "ENIGMA/141": {
+    "stable_objects": [
+      {
+        "name": "board",
+        "typical_region": "center-bottom",
+        "support_mentions": 12
+      },
+      {
+        "name": "oscilloscope",
+        "typical_region": "left side of table",
+        "support_mentions": 12
+      },
+      {
+        "name": "power supply",
+        "typical_region": "right side of table",
+        "support_mentions": 10
+      },
+      {
+        "name": "screwdriver",
+        "typical_region": "right hand",
+        "support_mentions": 8
+      },
+      {
+        "name": "welder station",
+        "typical_region": "right",
+        "support_mentions": 8
+      },
+      {
+        "name": "components",
+        "typical_region": "",
+        "support_mentions": 6
+      },
+      {
+        "name": "socket",
+        "typical_region": "wall behind table",
+        "support_mentions": 4
+      },
+      {
+        "name": "pliers",
+        "typical_region": "",
+        "support_mentions": 2
+      },
+      {
+        "name": "button",
+        "typical_region": "center-right of board",
+        "support_mentions": 2
+      }
+    ]
+  },
+  "ENIGMA/143": {
+    "stable_objects": [
+      {
+        "name": "oscilloscope",
+        "typical_region": "center-left",
+        "support_mentions": 12
+      },
+      {
+        "name": "board",
+        "typical_region": "center-right",
+        "support_mentions": 12
+      },
+      {
+        "name": "power supply",
+        "typical_region": "left-center",
+        "support_mentions": 10
+      },
+      {
+        "name": "screwdriver",
+        "typical_region": "center-right of frame",
+        "support_mentions": 10
+      },
+      {
+        "name": "components",
+        "typical_region": "center of frame",
+        "support_mentions": 8
+      },
+      {
+        "name": "welder station",
+        "typical_region": "right-center",
+        "support_mentions": 8
+      },
+      {
+        "name": "battery",
+        "typical_region": "",
+        "support_mentions": 4
+      },
+      {
+        "name": "socket",
+        "typical_region": "",
+        "support_mentions": 2
+      },
+      {
+        "name": "pliers",
+        "typical_region": "",
+        "support_mentions": 2
+      },
+      {
+        "name": "electric screwdriver",
+        "typical_region": "",
+        "support_mentions": 2
+      },
+      {
+        "name": "screen",
+        "typical_region": "",
+        "support_mentions": 2
+      },
+      {
+        "name": "button",
+        "typical_region": "",
+        "support_mentions": 2
+      },
+      {
+        "name": "screws",
+        "typical_region": "",
+        "support_mentions": 2
+      },
+      {
+        "name": "power supply cables",
+        "typical_region": "",
+        "support_mentions": 2
+      }
+    ]
+  },
+  "ENIGMA/144": {
+    "stable_objects": [
+      {
+        "name": "board",
+        "typical_region": "center",
+        "support_mentions": 16
+      },
+      {
+        "name": "oscilloscope",
+        "typical_region": "top-left",
+        "support_mentions": 14
+      },
+      {
+        "name": "electric screwdriver",
+        "typical_region": "right side of table, near battery",
+        "support_mentions": 12
+      },
+      {
+        "name": "welder station",
+        "typical_region": "right side of table",
+        "support_mentions": 12
+      },
+      {
+        "name": "pliers",
+        "typical_region": "center of table, near board",
+        "support_mentions": 8
+      },
+      {
+        "name": "power supply",
+        "typical_region": "left side of table",
+        "support_mentions": 6
+      },
+      {
+        "name": "battery",
+        "typical_region": "right side of the table, near the electric screwdriver",
+        "support_mentions": 6
+      },
+      {
+        "name": "screen",
+        "typical_region": "center",
+        "support_mentions": 6
+      },
+      {
+        "name": "screwdriver",
+        "typical_region": "left side of table, near hand",
+        "support_mentions": 6
+      },
+      {
+        "name": "components",
+        "typical_region": "center",
+        "support_mentions": 4
+      },
+      {
+        "name": "button",
+        "typical_region": "center-right of panel",
+        "support_mentions": 4
+      },
+      {
+        "name": "screw",
+        "typical_region": "left hand",
+        "support_mentions": 2
+      },
+      {
+        "name": "socket",
+        "typical_region": "wall",
+        "support_mentions": 2
+      },
+      {
+        "name": "power supply cables",
+        "typical_region": "",
+        "support_mentions": 2
+      },
+      {
+        "name": "fire extinguisher",
+        "typical_region": "",
+        "support_mentions": 2
+      }
+    ]
+  },
+  "ENIGMA/46": {
+    "stable_objects": [
+      {
+        "name": "board",
+        "typical_region": "center-bottom of the table",
+        "support_mentions": 8
+      },
+      {
+        "name": "oscilloscope",
+        "typical_region": "left side of table",
+        "support_mentions": 8
+      },
+      {
+        "name": "pliers",
+        "typical_region": "center-left of table",
+        "support_mentions": 8
+      },
+      {
+        "name": "welder station",
+        "typical_region": "right side of table",
+        "support_mentions": 8
+      },
+      {
+        "name": "electric screwdriver",
+        "typical_region": "center-right of table",
+        "support_mentions": 6
+      },
+      {
+        "name": "components",
+        "typical_region": "center",
+        "support_mentions": 4
+      },
+      {
+        "name": "screen",
+        "typical_region": "center-bottom",
+        "support_mentions": 4
+      },
+      {
+        "name": "battery",
+        "typical_region": "right side of the table, near the electric screwdriver",
+        "support_mentions": 4
+      },
+      {
+        "name": "power supply",
+        "typical_region": "top right",
+        "support_mentions": 2
+      },
+      {
+        "name": "welder station b",
+        "typical_region": "top-right",
+        "support_mentions": 2
+      }
+    ]
+  },
+  "ENIGMA/47": {
+    "stable_objects": [
+      {
+        "name": "oscilloscope",
+        "typical_region": "left side of table",
+        "support_mentions": 12
+      },
+      {
+        "name": "board",
+        "typical_region": "center of table",
+        "support_mentions": 12
+      },
+      {
+        "name": "welder station",
+        "typical_region": "right side of table",
+        "support_mentions": 10
+      },
+      {
+        "name": "power supply",
+        "typical_region": "left",
+        "support_mentions": 10
+      },
+      {
+        "name": "components",
+        "typical_region": "center-right",
+        "support_mentions": 8
+      },
+      {
+        "name": "pliers",
+        "typical_region": "right side of table",
+        "support_mentions": 8
+      },
+      {
+        "name": "screen",
+        "typical_region": "left-center",
+        "support_mentions": 8
+      },
+      {
+        "name": "socket",
+        "typical_region": "wall",
+        "support_mentions": 6
+      },
+      {
+        "name": "screwdriver",
+        "typical_region": "right hand",
+        "support_mentions": 4
+      },
+      {
+        "name": "button",
+        "typical_region": "oscilloscope",
+        "support_mentions": 4
+      },
+      {
+        "name": "electric screwdriver",
+        "typical_region": "center-left",
+        "support_mentions": 4
+      },
+      {
+        "name": "battery",
+        "typical_region": "right side of board",
+        "support_mentions": 2
+      },
+      {
+        "name": "welder station b",
+        "typical_region": "",
+        "support_mentions": 2
+      }
+    ]
+  },
+  "ENIGMA/49": {
+    "stable_objects": [
+      {
+        "name": "board",
+        "typical_region": "center of table",
+        "support_mentions": 10
+      },
+      {
+        "name": "oscilloscope",
+        "typical_region": "right side of table",
+        "support_mentions": 10
+      },
+      {
+        "name": "power supply",
+        "typical_region": "left side of table",
+        "support_mentions": 8
+      },
+      {
+        "name": "electric screwdriver",
+        "typical_region": "right",
+        "support_mentions": 6
+      },
+      {
+        "name": "pliers",
+        "typical_region": "right",
+        "support_mentions": 6
+      },
+      {
+        "name": "components",
+        "typical_region": "center",
+        "support_mentions": 6
+      },
+      {
+        "name": "socket",
+        "typical_region": "",
+        "support_mentions": 6
+      },
+      {
+        "name": "welder station",
+        "typical_region": "right",
+        "support_mentions": 4
+      },
+      {
+        "name": "power supply cables",
+        "typical_region": "",
+        "support_mentions": 4
+      },
+      {
+        "name": "button",
+        "typical_region": "center-right",
+        "support_mentions": 2
+      },
+      {
+        "name": "battery",
+        "typical_region": "",
+        "support_mentions": 2
+      },
+      {
+        "name": "screwdriver",
+        "typical_region": "",
+        "support_mentions": 2
+      },
+      {
+        "name": "screen",
+        "typical_region": "",
+        "support_mentions": 2
+      }
+    ]
+  },
+  "ENIGMA/53": {
+    "stable_objects": [
+      {
+        "name": "board",
+        "typical_region": "right side of the view",
+        "support_mentions": 8
+      },
+      {
+        "name": "screen",
+        "typical_region": "right side of the view",
+        "support_mentions": 8
+      },
+      {
+        "name": "screwdriver",
+        "typical_region": "right hand holding screwdriver, interacting with board",
+        "support_mentions": 6
+      },
+      {
+        "name": "pliers",
+        "typical_region": "on white surface, not in use",
+        "support_mentions": 6
+      },
+      {
+        "name": "battery",
+        "typical_region": "right side of the view",
+        "support_mentions": 6
+      },
+      {
+        "name": "components",
+        "typical_region": "",
+        "support_mentions": 6
+      },
+      {
+        "name": "power supply",
+        "typical_region": "left side of the view",
+        "support_mentions": 4
+      },
+      {
+        "name": "oscilloscope",
+        "typical_region": "top center of the view",
+        "support_mentions": 4
+      },
+      {
+        "name": "socket",
+        "typical_region": "top center of the view",
+        "support_mentions": 2
+      },
+      {
+        "name": "power supply cables",
+        "typical_region": "",
+        "support_mentions": 2
+      }
+    ]
+  },
+  "ENIGMA/65": {
+    "stable_objects": [
+      {
+        "name": "board",
+        "typical_region": "center",
+        "support_mentions": 4
+      },
+      {
+        "name": "battery",
+        "typical_region": "bottom center",
+        "support_mentions": 4
+      },
+      {
+        "name": "oscilloscope",
+        "typical_region": "top center",
+        "support_mentions": 4
+      },
+      {
+        "name": "screwdriver",
+        "typical_region": "left",
+        "support_mentions": 4
+      },
+      {
+        "name": "pliers",
+        "typical_region": "top right",
+        "support_mentions": 4
+      },
+      {
+        "name": "power supply",
+        "typical_region": "left side of the frame, behind the oscilloscope",
+        "support_mentions": 4
+      },
+      {
+        "name": "components",
+        "typical_region": "",
+        "support_mentions": 2
+      },
+      {
+        "name": "electric screwdriver",
+        "typical_region": "",
+        "support_mentions": 2
+      },
+      {
+        "name": "welder station",
+        "typical_region": "",
+        "support_mentions": 2
+      },
+      {
+        "name": "welder station b",
+        "typical_region": "",
+        "support_mentions": 2
+      }
+    ]
+  },
+  "ENIGMA/66": {
+    "stable_objects": [
+      {
+        "name": "board",
+        "typical_region": "center",
+        "support_mentions": 6
+      },
+      {
+        "name": "screwdriver",
+        "typical_region": "left",
+        "support_mentions": 6
+      },
+      {
+        "name": "pliers",
+        "typical_region": "right",
+        "support_mentions": 6
+      },
+      {
+        "name": "oscilloscope",
+        "typical_region": "top",
+        "support_mentions": 6
+      },
+      {
+        "name": "electric screwdriver",
+        "typical_region": "right",
+        "support_mentions": 6
+      },
+      {
+        "name": "screen",
+        "typical_region": "center",
+        "support_mentions": 4
+      },
+      {
+        "name": "welder station",
+        "typical_region": "top right background",
+        "support_mentions": 2
+      }
+    ]
+  },
+  "ENIGMA/85": {
+    "stable_objects": [
+      {
+        "name": "board",
+        "typical_region": "center-bottom",
+        "support_mentions": 18
+      },
+      {
+        "name": "oscilloscope",
+        "typical_region": "left",
+        "support_mentions": 18
+      },
+      {
+        "name": "pliers",
+        "typical_region": "right",
+        "support_mentions": 16
+      },
+      {
+        "name": "power supply",
+        "typical_region": "left",
+        "support_mentions": 12
+      },
+      {
+        "name": "electric screwdriver",
+        "typical_region": "right",
+        "support_mentions": 10
+      },
+      {
+        "name": "screwdriver",
+        "typical_region": "right-center",
+        "support_mentions": 6
+      },
+      {
+        "name": "button",
+        "typical_region": "top-left",
+        "support_mentions": 6
+      },
+      {
+        "name": "screen",
+        "typical_region": "center-left",
+        "support_mentions": 6
+      },
+      {
+        "name": "welder station",
+        "typical_region": "right side of table",
+        "support_mentions": 6
+      },
+      {
+        "name": "socket",
+        "typical_region": "",
+        "support_mentions": 4
+      },
+      {
+        "name": "clips",
+        "typical_region": "",
+        "support_mentions": 2
+      },
+      {
+        "name": "power supply cables",
+        "typical_region": "",
+        "support_mentions": 2
+      },
+      {
+        "name": "battery",
+        "typical_region": "",
+        "support_mentions": 2
+      },
+      {
+        "name": "components",
+        "typical_region": "",
+        "support_mentions": 2
+      }
+    ]
+  },
+  "ENIGMA/86": {
+    "stable_objects": [
+      {
+        "name": "oscilloscope",
+        "typical_region": "center-left",
+        "support_mentions": 18
+      },
+      {
+        "name": "board",
+        "typical_region": "center of table",
+        "support_mentions": 18
+      },
+      {
+        "name": "power supply",
+        "typical_region": "left",
+        "support_mentions": 16
+      },
+      {
+        "name": "pliers",
+        "typical_region": "center-left of table",
+        "support_mentions": 12
+      },
+      {
+        "name": "screen",
+        "typical_region": "center of board",
+        "support_mentions": 12
+      },
+      {
+        "name": "components",
+        "typical_region": "center-bottom",
+        "support_mentions": 8
+      },
+      {
+        "name": "welder station",
+        "typical_region": "right",
+        "support_mentions": 8
+      },
+      {
+        "name": "button",
+        "typical_region": "top center of control panel",
+        "support_mentions": 8
+      },
+      {
+        "name": "electric screwdriver",
+        "typical_region": "right side of table",
+        "support_mentions": 8
+      },
+      {
+        "name": "screwdriver",
+        "typical_region": "center-right of frame",
+        "support_mentions": 6
+      },
+      {
+        "name": "socket",
+        "typical_region": "top-left",
+        "support_mentions": 6
+      },
+      {
+        "name": "welder station b",
+        "typical_region": "",
+        "support_mentions": 2
+      }
+    ]
+  },
+  "ENIGMA/88": {
+    "stable_objects": [
+      {
+        "name": "board",
+        "typical_region": "center-right",
+        "support_mentions": 12
+      },
+      {
+        "name": "power supply",
+        "typical_region": "top-left",
+        "support_mentions": 12
+      },
+      {
+        "name": "oscilloscope",
+        "typical_region": "top-center",
+        "support_mentions": 12
+      },
+      {
+        "name": "welder station",
+        "typical_region": "bottom-right",
+        "support_mentions": 8
+      },
+      {
+        "name": "socket",
+        "typical_region": "top-right",
+        "support_mentions": 6
+      },
+      {
+        "name": "pliers",
+        "typical_region": "center-right",
+        "support_mentions": 6
+      },
+      {
+        "name": "electric screwdriver",
+        "typical_region": "right side",
+        "support_mentions": 6
+      },
+      {
+        "name": "components",
+        "typical_region": "board",
+        "support_mentions": 4
+      },
+      {
+        "name": "power supply cables",
+        "typical_region": "left side",
+        "support_mentions": 4
+      },
+      {
+        "name": "button",
+        "typical_region": "center-right",
+        "support_mentions": 4
+      },
+      {
+        "name": "battery",
+        "typical_region": "center-right of the view",
+        "support_mentions": 4
+      },
+      {
+        "name": "screwdriver",
+        "typical_region": "bottom-center of the view",
+        "support_mentions": 4
+      },
+      {
+        "name": "probe",
+        "typical_region": "",
+        "support_mentions": 2
+      },
+      {
+        "name": "whiteboard",
+        "typical_region": "",
+        "support_mentions": 2
+      }
+    ]
+  },
+  "ENIGMA/89": {
+    "stable_objects": [
+      {
+        "name": "board",
+        "typical_region": "center-right",
+        "support_mentions": 12
+      },
+      {
+        "name": "oscilloscope",
+        "typical_region": "center-left",
+        "support_mentions": 10
+      },
+      {
+        "name": "screwdriver",
+        "typical_region": "right",
+        "support_mentions": 10
+      },
+      {
+        "name": "pliers",
+        "typical_region": "right",
+        "support_mentions": 10
+      },
+      {
+        "name": "power supply",
+        "typical_region": "center-left",
+        "support_mentions": 8
+      },
+      {
+        "name": "electric screwdriver",
+        "typical_region": "right side of table",
+        "support_mentions": 8
+      },
+      {
+        "name": "screen",
+        "typical_region": "right side of board",
+        "support_mentions": 6
+      },
+      {
+        "name": "welder station",
+        "typical_region": "right side of table",
+        "support_mentions": 4
+      },
+      {
+        "name": "battery",
+        "typical_region": "top-left",
+        "support_mentions": 4
+      },
+      {
+        "name": "components",
+        "typical_region": "center-right",
+        "support_mentions": 4
+      },
+      {
+        "name": "hand",
+        "typical_region": "",
+        "support_mentions": 2
+      },
+      {
+        "name": "button",
+        "typical_region": "top-center",
+        "support_mentions": 2
+      },
+      {
+        "name": "socket",
+        "typical_region": "center-left",
+        "support_mentions": 2
+      }
+    ]
+  },
+  "ENIGMA/95": {
+    "stable_objects": [
+      {
+        "name": "board",
+        "typical_region": "center-bottom",
+        "support_mentions": 20
+      },
+      {
+        "name": "oscilloscope",
+        "typical_region": "top-left",
+        "support_mentions": 20
+      },
+      {
+        "name": "screwdriver",
+        "typical_region": "right hand",
+        "support_mentions": 14
+      },
+      {
+        "name": "components",
+        "typical_region": "board",
+        "support_mentions": 14
+      },
+      {
+        "name": "power supply",
+        "typical_region": "left side of table",
+        "support_mentions": 14
+      },
+      {
+        "name": "pliers",
+        "typical_region": "right",
+        "support_mentions": 8
+      },
+      {
+        "name": "battery",
+        "typical_region": "center-right",
+        "support_mentions": 6
+      },
+      {
+        "name": "button",
+        "typical_region": "top center of control panel",
+        "support_mentions": 6
+      },
+      {
+        "name": "power supply cables",
+        "typical_region": "",
+        "support_mentions": 2
+      },
+      {
+        "name": "hand",
+        "typical_region": "",
+        "support_mentions": 2
+      },
+      {
+        "name": "socket",
+        "typical_region": "top center",
+        "support_mentions": 2
+      },
+      {
+        "name": "screen",
+        "typical_region": "oscilloscope",
+        "support_mentions": 2
+      },
+      {
+        "name": "welder station",
+        "typical_region": "",
+        "support_mentions": 2
+      }
+    ]
+  }
+}

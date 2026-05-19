@@ -1,0 +1,4082 @@
+[
+  {
+    "source_id": 1,
+    "variant": "raw",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 1,
+    "variant": "raw",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "B",
+      "C": "D",
+      "D": "A"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 1,
+    "variant": "raw",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "C",
+      "C": "A",
+      "D": "B"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 1,
+    "variant": "raw",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "D",
+      "C": "C",
+      "D": "A"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 1,
+    "variant": "type",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 1,
+    "variant": "type",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "C",
+      "C": "A",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 1,
+    "variant": "type",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "C",
+      "C": "D",
+      "D": "A"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 1,
+    "variant": "type",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "D",
+      "C": "C",
+      "D": "A"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 1,
+    "variant": "enhanced",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 1,
+    "variant": "enhanced",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "B",
+      "C": "A",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 1,
+    "variant": "enhanced",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "D",
+      "C": "A",
+      "D": "C"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 1,
+    "variant": "enhanced",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "C",
+      "C": "B",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 2,
+    "variant": "raw",
+    "shuffle_copy": 0,
+    "original_answer": "C",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 2,
+    "variant": "raw",
+    "shuffle_copy": 1,
+    "original_answer": "C",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "D",
+      "C": "A",
+      "D": "B"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 2,
+    "variant": "raw",
+    "shuffle_copy": 2,
+    "original_answer": "C",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "B",
+      "C": "D",
+      "D": "A"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 2,
+    "variant": "raw",
+    "shuffle_copy": 3,
+    "original_answer": "C",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "C",
+      "C": "B",
+      "D": "A"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 2,
+    "variant": "type",
+    "shuffle_copy": 0,
+    "original_answer": "C",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 2,
+    "variant": "type",
+    "shuffle_copy": 1,
+    "original_answer": "C",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "B",
+      "C": "A",
+      "D": "C"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 2,
+    "variant": "type",
+    "shuffle_copy": 2,
+    "original_answer": "C",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "D",
+      "C": "B",
+      "D": "A"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 2,
+    "variant": "type",
+    "shuffle_copy": 3,
+    "original_answer": "C",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "D",
+      "D": "C"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 2,
+    "variant": "enhanced",
+    "shuffle_copy": 0,
+    "original_answer": "C",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 2,
+    "variant": "enhanced",
+    "shuffle_copy": 1,
+    "original_answer": "C",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "A",
+      "C": "C",
+      "D": "B"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 2,
+    "variant": "enhanced",
+    "shuffle_copy": 2,
+    "original_answer": "C",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "D",
+      "C": "C",
+      "D": "A"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 2,
+    "variant": "enhanced",
+    "shuffle_copy": 3,
+    "original_answer": "C",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "D",
+      "C": "A",
+      "D": "C"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 3,
+    "variant": "raw",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 3,
+    "variant": "raw",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "C",
+      "C": "B",
+      "D": "A"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 3,
+    "variant": "raw",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 3,
+    "variant": "raw",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "C",
+      "C": "D",
+      "D": "B"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 3,
+    "variant": "type",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 3,
+    "variant": "type",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "D",
+      "C": "C",
+      "D": "B"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 3,
+    "variant": "type",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "D",
+      "C": "C",
+      "D": "A"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 3,
+    "variant": "type",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "D",
+      "C": "A",
+      "D": "B"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 3,
+    "variant": "enhanced",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 3,
+    "variant": "enhanced",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "A",
+      "C": "B",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 3,
+    "variant": "enhanced",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "D",
+      "C": "A",
+      "D": "C"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 3,
+    "variant": "enhanced",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "C",
+      "C": "B",
+      "D": "A"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 4,
+    "variant": "raw",
+    "shuffle_copy": 0,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 4,
+    "variant": "raw",
+    "shuffle_copy": 1,
+    "original_answer": "A",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "D",
+      "C": "A",
+      "D": "C"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 4,
+    "variant": "raw",
+    "shuffle_copy": 2,
+    "original_answer": "A",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "B",
+      "C": "A",
+      "D": "C"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 4,
+    "variant": "raw",
+    "shuffle_copy": 3,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 4,
+    "variant": "type",
+    "shuffle_copy": 0,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 4,
+    "variant": "type",
+    "shuffle_copy": 1,
+    "original_answer": "A",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "A",
+      "C": "D",
+      "D": "B"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 4,
+    "variant": "type",
+    "shuffle_copy": 2,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "D",
+      "C": "C",
+      "D": "B"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 4,
+    "variant": "type",
+    "shuffle_copy": 3,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 4,
+    "variant": "enhanced",
+    "shuffle_copy": 0,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 4,
+    "variant": "enhanced",
+    "shuffle_copy": 1,
+    "original_answer": "A",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "D",
+      "C": "A",
+      "D": "C"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 4,
+    "variant": "enhanced",
+    "shuffle_copy": 2,
+    "original_answer": "A",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "C",
+      "C": "A",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 4,
+    "variant": "enhanced",
+    "shuffle_copy": 3,
+    "original_answer": "A",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "C",
+      "C": "D",
+      "D": "A"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 5,
+    "variant": "raw",
+    "shuffle_copy": 0,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 5,
+    "variant": "raw",
+    "shuffle_copy": 1,
+    "original_answer": "A",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "A",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 5,
+    "variant": "raw",
+    "shuffle_copy": 2,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "C",
+      "C": "B",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 5,
+    "variant": "raw",
+    "shuffle_copy": 3,
+    "original_answer": "A",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "A",
+      "C": "D",
+      "D": "C"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 5,
+    "variant": "type",
+    "shuffle_copy": 0,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 5,
+    "variant": "type",
+    "shuffle_copy": 1,
+    "original_answer": "A",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "B",
+      "C": "C",
+      "D": "A"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 5,
+    "variant": "type",
+    "shuffle_copy": 2,
+    "original_answer": "A",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "B",
+      "C": "A",
+      "D": "C"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 5,
+    "variant": "type",
+    "shuffle_copy": 3,
+    "original_answer": "A",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "B",
+      "C": "A",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 5,
+    "variant": "enhanced",
+    "shuffle_copy": 0,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 5,
+    "variant": "enhanced",
+    "shuffle_copy": 1,
+    "original_answer": "A",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "B",
+      "C": "C",
+      "D": "A"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 5,
+    "variant": "enhanced",
+    "shuffle_copy": 2,
+    "original_answer": "A",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "A",
+      "C": "C",
+      "D": "B"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 5,
+    "variant": "enhanced",
+    "shuffle_copy": 3,
+    "original_answer": "A",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "A",
+      "C": "D",
+      "D": "C"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 6,
+    "variant": "raw",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 6,
+    "variant": "raw",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "A",
+      "C": "D",
+      "D": "B"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 6,
+    "variant": "raw",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "B",
+      "C": "C",
+      "D": "A"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 6,
+    "variant": "raw",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "C",
+      "C": "A",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 6,
+    "variant": "type",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 6,
+    "variant": "type",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 6,
+    "variant": "type",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "C",
+      "C": "D",
+      "D": "A"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 6,
+    "variant": "type",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "B",
+      "C": "C",
+      "D": "A"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 6,
+    "variant": "enhanced",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 6,
+    "variant": "enhanced",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "D",
+      "C": "C",
+      "D": "A"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 6,
+    "variant": "enhanced",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "D",
+      "C": "C",
+      "D": "B"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 6,
+    "variant": "enhanced",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "C",
+      "C": "D",
+      "D": "B"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 7,
+    "variant": "raw",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "timestamp_localization",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 7,
+    "variant": "raw",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "A",
+      "C": "C",
+      "D": "B"
+    },
+    "question_type": "timestamp_localization",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 7,
+    "variant": "raw",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "D",
+      "C": "B",
+      "D": "C"
+    },
+    "question_type": "timestamp_localization",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 7,
+    "variant": "raw",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "timestamp_localization",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 7,
+    "variant": "type",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "timestamp_localization",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 7,
+    "variant": "type",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "C",
+      "C": "D",
+      "D": "A"
+    },
+    "question_type": "timestamp_localization",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 7,
+    "variant": "type",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "D",
+      "C": "B",
+      "D": "A"
+    },
+    "question_type": "timestamp_localization",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 7,
+    "variant": "type",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "A",
+      "C": "C",
+      "D": "B"
+    },
+    "question_type": "timestamp_localization",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 7,
+    "variant": "enhanced",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "timestamp_localization",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 7,
+    "variant": "enhanced",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "C",
+      "C": "D",
+      "D": "A"
+    },
+    "question_type": "timestamp_localization",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 7,
+    "variant": "enhanced",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "C",
+      "C": "A",
+      "D": "B"
+    },
+    "question_type": "timestamp_localization",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 7,
+    "variant": "enhanced",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "D",
+      "C": "A",
+      "D": "C"
+    },
+    "question_type": "timestamp_localization",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 8,
+    "variant": "raw",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 8,
+    "variant": "raw",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "D",
+      "D": "C"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 8,
+    "variant": "raw",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "A",
+      "C": "C",
+      "D": "B"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 8,
+    "variant": "raw",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "B",
+      "C": "A",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 8,
+    "variant": "type",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 8,
+    "variant": "type",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "C",
+      "C": "A",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 8,
+    "variant": "type",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "B",
+      "C": "C",
+      "D": "A"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 8,
+    "variant": "type",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "D",
+      "C": "B",
+      "D": "C"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 8,
+    "variant": "enhanced",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 8,
+    "variant": "enhanced",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "A",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 8,
+    "variant": "enhanced",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "B",
+      "C": "D",
+      "D": "A"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 8,
+    "variant": "enhanced",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "D",
+      "C": "A",
+      "D": "C"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 9,
+    "variant": "raw",
+    "shuffle_copy": 0,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 9,
+    "variant": "raw",
+    "shuffle_copy": 1,
+    "original_answer": "A",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "D",
+      "C": "A",
+      "D": "B"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 9,
+    "variant": "raw",
+    "shuffle_copy": 2,
+    "original_answer": "A",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "A",
+      "C": "D",
+      "D": "B"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 9,
+    "variant": "raw",
+    "shuffle_copy": 3,
+    "original_answer": "A",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 9,
+    "variant": "type",
+    "shuffle_copy": 0,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 9,
+    "variant": "type",
+    "shuffle_copy": 1,
+    "original_answer": "A",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "D",
+      "C": "B",
+      "D": "A"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 9,
+    "variant": "type",
+    "shuffle_copy": 2,
+    "original_answer": "A",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "D",
+      "C": "C",
+      "D": "A"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 9,
+    "variant": "type",
+    "shuffle_copy": 3,
+    "original_answer": "A",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "C",
+      "C": "D",
+      "D": "A"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 9,
+    "variant": "enhanced",
+    "shuffle_copy": 0,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 9,
+    "variant": "enhanced",
+    "shuffle_copy": 1,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "C",
+      "C": "B",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 9,
+    "variant": "enhanced",
+    "shuffle_copy": 2,
+    "original_answer": "A",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "A",
+      "C": "D",
+      "D": "B"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 9,
+    "variant": "enhanced",
+    "shuffle_copy": 3,
+    "original_answer": "A",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "A",
+      "C": "D",
+      "D": "B"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 10,
+    "variant": "raw",
+    "shuffle_copy": 0,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 10,
+    "variant": "raw",
+    "shuffle_copy": 1,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "C",
+      "C": "B",
+      "D": "D"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 10,
+    "variant": "raw",
+    "shuffle_copy": 2,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "D",
+      "C": "B",
+      "D": "C"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 10,
+    "variant": "raw",
+    "shuffle_copy": 3,
+    "original_answer": "A",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "D",
+      "C": "A",
+      "D": "B"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 10,
+    "variant": "type",
+    "shuffle_copy": 0,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 10,
+    "variant": "type",
+    "shuffle_copy": 1,
+    "original_answer": "A",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "C",
+      "C": "A",
+      "D": "B"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 10,
+    "variant": "type",
+    "shuffle_copy": 2,
+    "original_answer": "A",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "D",
+      "C": "A",
+      "D": "C"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 10,
+    "variant": "type",
+    "shuffle_copy": 3,
+    "original_answer": "A",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "A",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 10,
+    "variant": "enhanced",
+    "shuffle_copy": 0,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 10,
+    "variant": "enhanced",
+    "shuffle_copy": 1,
+    "original_answer": "A",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "D",
+      "C": "C",
+      "D": "A"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 10,
+    "variant": "enhanced",
+    "shuffle_copy": 2,
+    "original_answer": "A",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "C",
+      "C": "A",
+      "D": "B"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 10,
+    "variant": "enhanced",
+    "shuffle_copy": 3,
+    "original_answer": "A",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "A",
+      "C": "D",
+      "D": "B"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 11,
+    "variant": "raw",
+    "shuffle_copy": 0,
+    "original_answer": "C",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 11,
+    "variant": "raw",
+    "shuffle_copy": 1,
+    "original_answer": "C",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "A",
+      "C": "C",
+      "D": "B"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 11,
+    "variant": "raw",
+    "shuffle_copy": 2,
+    "original_answer": "C",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "C",
+      "C": "B",
+      "D": "A"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 11,
+    "variant": "raw",
+    "shuffle_copy": 3,
+    "original_answer": "C",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "B",
+      "C": "A",
+      "D": "C"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 11,
+    "variant": "type",
+    "shuffle_copy": 0,
+    "original_answer": "C",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 11,
+    "variant": "type",
+    "shuffle_copy": 1,
+    "original_answer": "C",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "C",
+      "C": "D",
+      "D": "B"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 11,
+    "variant": "type",
+    "shuffle_copy": 2,
+    "original_answer": "C",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "D",
+      "C": "C",
+      "D": "B"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 11,
+    "variant": "type",
+    "shuffle_copy": 3,
+    "original_answer": "C",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "A",
+      "C": "B",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 11,
+    "variant": "enhanced",
+    "shuffle_copy": 0,
+    "original_answer": "C",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 11,
+    "variant": "enhanced",
+    "shuffle_copy": 1,
+    "original_answer": "C",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "D",
+      "C": "B",
+      "D": "A"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 11,
+    "variant": "enhanced",
+    "shuffle_copy": 2,
+    "original_answer": "C",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "D",
+      "C": "C",
+      "D": "A"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 11,
+    "variant": "enhanced",
+    "shuffle_copy": 3,
+    "original_answer": "C",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "B",
+      "C": "A",
+      "D": "C"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 12,
+    "variant": "raw",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 12,
+    "variant": "raw",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "B",
+      "C": "D",
+      "D": "A"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 12,
+    "variant": "raw",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "B",
+      "C": "A",
+      "D": "C"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 12,
+    "variant": "raw",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "A",
+      "C": "D",
+      "D": "C"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 12,
+    "variant": "type",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 12,
+    "variant": "type",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "A",
+      "C": "D",
+      "D": "C"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 12,
+    "variant": "type",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "A",
+      "C": "D",
+      "D": "B"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 12,
+    "variant": "type",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "D",
+      "C": "C",
+      "D": "A"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 12,
+    "variant": "enhanced",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 12,
+    "variant": "enhanced",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 12,
+    "variant": "enhanced",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "B",
+      "C": "A",
+      "D": "C"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 12,
+    "variant": "enhanced",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "A",
+      "C": "B",
+      "D": "D"
+    },
+    "question_type": "spatial_region",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 13,
+    "variant": "raw",
+    "shuffle_copy": 0,
+    "original_answer": "B",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 13,
+    "variant": "raw",
+    "shuffle_copy": 1,
+    "original_answer": "B",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "B",
+      "C": "C",
+      "D": "A"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 13,
+    "variant": "raw",
+    "shuffle_copy": 2,
+    "original_answer": "B",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "D",
+      "C": "A",
+      "D": "C"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 13,
+    "variant": "raw",
+    "shuffle_copy": 3,
+    "original_answer": "B",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "B",
+      "C": "A",
+      "D": "C"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 13,
+    "variant": "type",
+    "shuffle_copy": 0,
+    "original_answer": "B",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 13,
+    "variant": "type",
+    "shuffle_copy": 1,
+    "original_answer": "B",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "D",
+      "C": "C",
+      "D": "B"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 13,
+    "variant": "type",
+    "shuffle_copy": 2,
+    "original_answer": "B",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "A",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 13,
+    "variant": "type",
+    "shuffle_copy": 3,
+    "original_answer": "B",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "C",
+      "C": "D",
+      "D": "A"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 13,
+    "variant": "enhanced",
+    "shuffle_copy": 0,
+    "original_answer": "B",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 13,
+    "variant": "enhanced",
+    "shuffle_copy": 1,
+    "original_answer": "B",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "D",
+      "C": "B",
+      "D": "A"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 13,
+    "variant": "enhanced",
+    "shuffle_copy": 2,
+    "original_answer": "B",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "C",
+      "C": "A",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 13,
+    "variant": "enhanced",
+    "shuffle_copy": 3,
+    "original_answer": "B",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 14,
+    "variant": "raw",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 14,
+    "variant": "raw",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "D",
+      "C": "A",
+      "D": "C"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 14,
+    "variant": "raw",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "C",
+      "C": "B",
+      "D": "A"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 14,
+    "variant": "raw",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "C",
+      "C": "A",
+      "D": "B"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 14,
+    "variant": "type",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 14,
+    "variant": "type",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "A",
+      "C": "D",
+      "D": "B"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 14,
+    "variant": "type",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "D",
+      "C": "C",
+      "D": "B"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 14,
+    "variant": "type",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "A",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 14,
+    "variant": "enhanced",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 14,
+    "variant": "enhanced",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "D",
+      "C": "A",
+      "D": "C"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 14,
+    "variant": "enhanced",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "B",
+      "C": "A",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 14,
+    "variant": "enhanced",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "D",
+      "C": "A",
+      "D": "B"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 15,
+    "variant": "raw",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 15,
+    "variant": "raw",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 15,
+    "variant": "raw",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "C",
+      "C": "A",
+      "D": "B"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 15,
+    "variant": "raw",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "C",
+      "C": "B",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 15,
+    "variant": "type",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 15,
+    "variant": "type",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "C",
+      "C": "B",
+      "D": "A"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 15,
+    "variant": "type",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 15,
+    "variant": "type",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "B",
+      "C": "D",
+      "D": "A"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 15,
+    "variant": "enhanced",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 15,
+    "variant": "enhanced",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "D",
+      "C": "C",
+      "D": "B"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 15,
+    "variant": "enhanced",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "B",
+      "C": "D",
+      "D": "A"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 15,
+    "variant": "enhanced",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "D",
+      "D": "C"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 16,
+    "variant": "raw",
+    "shuffle_copy": 0,
+    "original_answer": "B",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "timestamp_localization",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 16,
+    "variant": "raw",
+    "shuffle_copy": 1,
+    "original_answer": "B",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "A",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "timestamp_localization",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 16,
+    "variant": "raw",
+    "shuffle_copy": 2,
+    "original_answer": "B",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "A",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "timestamp_localization",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 16,
+    "variant": "raw",
+    "shuffle_copy": 3,
+    "original_answer": "B",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "B",
+      "C": "A",
+      "D": "C"
+    },
+    "question_type": "timestamp_localization",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 16,
+    "variant": "type",
+    "shuffle_copy": 0,
+    "original_answer": "B",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "timestamp_localization",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 16,
+    "variant": "type",
+    "shuffle_copy": 1,
+    "original_answer": "B",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "D",
+      "C": "C",
+      "D": "A"
+    },
+    "question_type": "timestamp_localization",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 16,
+    "variant": "type",
+    "shuffle_copy": 2,
+    "original_answer": "B",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "question_type": "timestamp_localization",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 16,
+    "variant": "type",
+    "shuffle_copy": 3,
+    "original_answer": "B",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "D",
+      "D": "C"
+    },
+    "question_type": "timestamp_localization",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 16,
+    "variant": "enhanced",
+    "shuffle_copy": 0,
+    "original_answer": "B",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "timestamp_localization",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 16,
+    "variant": "enhanced",
+    "shuffle_copy": 1,
+    "original_answer": "B",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "B",
+      "C": "C",
+      "D": "A"
+    },
+    "question_type": "timestamp_localization",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 16,
+    "variant": "enhanced",
+    "shuffle_copy": 2,
+    "original_answer": "B",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "D",
+      "D": "C"
+    },
+    "question_type": "timestamp_localization",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 16,
+    "variant": "enhanced",
+    "shuffle_copy": 3,
+    "original_answer": "B",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "D",
+      "C": "B",
+      "D": "C"
+    },
+    "question_type": "timestamp_localization",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 17,
+    "variant": "raw",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 17,
+    "variant": "raw",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "D",
+      "C": "A",
+      "D": "B"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 17,
+    "variant": "raw",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "A",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 17,
+    "variant": "raw",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 17,
+    "variant": "type",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 17,
+    "variant": "type",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 17,
+    "variant": "type",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 17,
+    "variant": "type",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "C",
+      "C": "B",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 17,
+    "variant": "enhanced",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 17,
+    "variant": "enhanced",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "D",
+      "C": "C",
+      "D": "B"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 17,
+    "variant": "enhanced",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "A",
+      "C": "C",
+      "D": "B"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 17,
+    "variant": "enhanced",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "D",
+      "D": "C"
+    },
+    "question_type": "counting",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 18,
+    "variant": "raw",
+    "shuffle_copy": 0,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "not_visible",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 18,
+    "variant": "raw",
+    "shuffle_copy": 1,
+    "original_answer": "A",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "B",
+      "C": "D",
+      "D": "A"
+    },
+    "question_type": "not_visible",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 18,
+    "variant": "raw",
+    "shuffle_copy": 2,
+    "original_answer": "A",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "C",
+      "C": "A",
+      "D": "B"
+    },
+    "question_type": "not_visible",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 18,
+    "variant": "raw",
+    "shuffle_copy": 3,
+    "original_answer": "A",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "C",
+      "C": "D",
+      "D": "A"
+    },
+    "question_type": "not_visible",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 18,
+    "variant": "type",
+    "shuffle_copy": 0,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "not_visible",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 18,
+    "variant": "type",
+    "shuffle_copy": 1,
+    "original_answer": "A",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "A",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "not_visible",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 18,
+    "variant": "type",
+    "shuffle_copy": 2,
+    "original_answer": "A",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "A",
+      "C": "B",
+      "D": "D"
+    },
+    "question_type": "not_visible",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 18,
+    "variant": "type",
+    "shuffle_copy": 3,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "C",
+      "C": "B",
+      "D": "D"
+    },
+    "question_type": "not_visible",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 18,
+    "variant": "enhanced",
+    "shuffle_copy": 0,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "not_visible",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 18,
+    "variant": "enhanced",
+    "shuffle_copy": 1,
+    "original_answer": "A",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "C",
+      "C": "A",
+      "D": "B"
+    },
+    "question_type": "not_visible",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 18,
+    "variant": "enhanced",
+    "shuffle_copy": 2,
+    "original_answer": "A",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "D",
+      "C": "B",
+      "D": "A"
+    },
+    "question_type": "not_visible",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 18,
+    "variant": "enhanced",
+    "shuffle_copy": 3,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "D",
+      "C": "C",
+      "D": "B"
+    },
+    "question_type": "not_visible",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 19,
+    "variant": "raw",
+    "shuffle_copy": 0,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "not_visible",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 19,
+    "variant": "raw",
+    "shuffle_copy": 1,
+    "original_answer": "A",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "D",
+      "C": "C",
+      "D": "A"
+    },
+    "question_type": "not_visible",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 19,
+    "variant": "raw",
+    "shuffle_copy": 2,
+    "original_answer": "A",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "D",
+      "C": "B",
+      "D": "A"
+    },
+    "question_type": "not_visible",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 19,
+    "variant": "raw",
+    "shuffle_copy": 3,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "not_visible",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 19,
+    "variant": "type",
+    "shuffle_copy": 0,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "not_visible",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 19,
+    "variant": "type",
+    "shuffle_copy": 1,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "not_visible",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 19,
+    "variant": "type",
+    "shuffle_copy": 2,
+    "original_answer": "A",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "B",
+      "C": "A",
+      "D": "D"
+    },
+    "question_type": "not_visible",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 19,
+    "variant": "type",
+    "shuffle_copy": 3,
+    "original_answer": "A",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "A",
+      "C": "B",
+      "D": "D"
+    },
+    "question_type": "not_visible",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 19,
+    "variant": "enhanced",
+    "shuffle_copy": 0,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "not_visible",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 19,
+    "variant": "enhanced",
+    "shuffle_copy": 1,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "D",
+      "D": "C"
+    },
+    "question_type": "not_visible",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 19,
+    "variant": "enhanced",
+    "shuffle_copy": 2,
+    "original_answer": "A",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "C",
+      "C": "D",
+      "D": "B"
+    },
+    "question_type": "not_visible",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 19,
+    "variant": "enhanced",
+    "shuffle_copy": 3,
+    "original_answer": "A",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "B",
+      "C": "C",
+      "D": "A"
+    },
+    "question_type": "not_visible",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 20,
+    "variant": "raw",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 20,
+    "variant": "raw",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "C",
+      "C": "D",
+      "D": "B"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 20,
+    "variant": "raw",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "C",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "A",
+      "C": "D",
+      "D": "C"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 20,
+    "variant": "raw",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "A",
+    "new_label_to_old_label": {
+      "A": "D",
+      "B": "C",
+      "C": "A",
+      "D": "B"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 20,
+    "variant": "type",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 20,
+    "variant": "type",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "A",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 20,
+    "variant": "type",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "B",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "D",
+      "C": "A",
+      "D": "B"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 20,
+    "variant": "type",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "C",
+      "C": "B",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 20,
+    "variant": "enhanced",
+    "shuffle_copy": 0,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 20,
+    "variant": "enhanced",
+    "shuffle_copy": 1,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "B",
+      "B": "C",
+      "C": "A",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 20,
+    "variant": "enhanced",
+    "shuffle_copy": 2,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "A",
+      "C": "B",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  },
+  {
+    "source_id": 20,
+    "variant": "enhanced",
+    "shuffle_copy": 3,
+    "original_answer": "D",
+    "answer": "D",
+    "new_label_to_old_label": {
+      "A": "C",
+      "B": "A",
+      "C": "B",
+      "D": "D"
+    },
+    "question_type": "next_interaction_prediction",
+    "question_type_source": "regex",
+    "has_visual_notes": true,
+    "has_industry_memory": true
+  }
+]

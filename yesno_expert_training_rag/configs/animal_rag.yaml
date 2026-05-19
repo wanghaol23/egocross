@@ -1,0 +1,43 @@
+# Animal Yes/No listwise LoRA config with RAG prompt enhancement.
+
+domain: animal_rag
+model_name_or_path: /share/home/group5/workspace_egocross/output/merged_qwen3vl_4b/animal
+dataset: egocross_animal
+dataset_dir: /share/home/group5/workspace_egocross/data/support
+
+adapter_output_dir: /share/home/group5/workspace_egocross/output/yesno_experts_lora_rag/animal
+merged_output_dir: /share/home/group5/workspace_egocross/output/yesno_experts_merged_rag/animal
+support_pred_json: /share/home/group5/workspace_egocross/output/yesno_experts_support_eval_rag/animal_support_predictions.json
+
+prompt_mode: enhanced
+question_type_cache: /share/home/group5/workspace_egocross/rag_utlis/cache/question_types_support.json
+visual_notes_cache: /share/home/group5/workspace_egocross/rag_utlis/cache/visual_notes_train_all.json
+industry_memory_cache: /share/home/group5/workspace_egocross/rag_utlis/cache/industry_memory_support/industry_memory.json
+
+max_frames: 8
+global_frames: 8
+detail_frames: 8
+temporal_frames: 12
+prediction_frames: 12
+eval_max_frames: 8
+
+epochs: 3
+lr: 1.0e-5
+grad_accum: 2
+lora_rank: 8
+lora_alpha: 16
+lora_dropout: 0.1
+lora_targets: q_proj,v_proj
+yesno_weight: 1.0
+listwise_weight: 1.0
+ranking_loss: listwise_ce
+pairwise_margin: 2.0
+base_kl_weight: 0.0
+base_kl_temperature: 1.0
+early_stop_patience: 2
+early_stop_min_delta: 0.0
+early_stop_metric: acc
+score_mode: next-token
+
+skip_eval: false
+merge_after_train: true

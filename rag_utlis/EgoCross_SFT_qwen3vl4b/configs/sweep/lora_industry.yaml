@@ -1,0 +1,37 @@
+model_name_or_path: /share/home/group5/workspace_egocross/output/merged_qwen3vl_4b/industry
+trust_remote_code: true
+
+stage: sft
+do_train: true
+finetuning_type: lora
+
+lora_rank: 8
+lora_alpha: 16
+lora_dropout: 0.1
+lora_target: q_proj,k_proj,v_proj,o_proj
+
+dataset: egocross_industry
+dataset_dir: "/share/home/group5/workspace_egocross/data/support"
+template: qwen3_vl
+cutoff_len: 16384
+preprocessing_num_workers: 16
+
+image_max_pixels: 49152
+video_max_pixels: 8192
+image_min_pixels: 3136
+
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+learning_rate: 1.0e-4
+weight_decay: 0.01
+num_train_epochs: 10
+lr_scheduler_type: cosine
+warmup_ratio: 0.1
+bf16: true
+gradient_checkpointing: true
+ddp_timeout: 180000000
+
+output_dir: ./output/sweep/epoch_10/lora_industry
+logging_steps: 5
+save_steps: 999999
+save_total_limit: 1

@@ -1,0 +1,40 @@
+# Installed after `conda env create -f environment.yml`.
+#
+# Torch is installed separately in scripts/setup_environment.sh from the PyTorch
+# CUDA wheel index. Keep this file focused on framework/runtime packages.
+
+# Qwen3-VL support. Avoid the exact 4.57.0 release because the local
+# LLaMA-Factory pyproject explicitly excludes it.
+transformers>=4.57.1,<5.0.0
+qwen-vl-utils>=0.0.14
+
+# Training/runtime utilities used by baseline, custom ranking scripts, and
+# LLaMA-Factory.
+accelerate>=1.3.0,<=1.11.0
+datasets>=2.16.0,<=4.0.0
+peft>=0.18.0,<=0.18.1
+trl>=0.18.0,<=0.24.0
+torchdata>=0.10.0,<=0.11.0
+modelscope
+sentencepiece
+tiktoken
+safetensors
+einops
+av>=10.0.0,<=16.0.0
+Pillow
+opencv-python-headless
+numpy
+pandas
+scipy
+pyyaml
+omegaconf
+tqdm
+rich
+orjson
+
+# Optional but useful for the official full-SFT path. Candidate-ranking LoRA
+# does not require DeepSpeed.
+deepspeed>=0.10.0,<=0.18.4
+
+# Optional QLoRA / 8-bit experiments.
+bitsandbytes>=0.43.1

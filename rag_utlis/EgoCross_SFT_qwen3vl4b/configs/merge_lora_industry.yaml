@@ -1,0 +1,13 @@
+### Note: DO NOT use quantized model or quantization_bit when merging lora adapters
+
+### model
+model_name_or_path: /share/home/group5/workspace_egocross/output/merged_qwen3vl_4b/industry
+adapter_name_or_path: ./output/lora_industry
+template: qwen3_vl
+trust_remote_code: true
+
+### export
+export_dir: /share/home/group5/workspace_egocross/output/merged_qwen3vl_4b_v2/industry
+export_size: 5
+export_device: auto  # choices: [cpu, auto]
+export_legacy_format: false

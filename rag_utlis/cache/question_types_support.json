@@ -1,0 +1,938 @@
+{
+  "1": {
+    "id": 1,
+    "question_id": "1",
+    "domain": "animal",
+    "question": "What type of animal is featured in this egocentric video segment?",
+    "question_type": "animal_identity",
+    "regex_question_type": "animal_identity",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "2": {
+    "id": 2,
+    "question_id": "2",
+    "domain": "animal",
+    "question": "What type of animal is featured in this egocentric video segment?",
+    "question_type": "animal_identity",
+    "regex_question_type": "animal_identity",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "3": {
+    "id": 3,
+    "question_id": "3",
+    "domain": "animal",
+    "question": "What object is the cat interacting with in this video segment?",
+    "question_type": "interaction_object",
+    "regex_question_type": "interaction_object",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "4": {
+    "id": 4,
+    "question_id": "4",
+    "domain": "animal",
+    "question": "What type of animal is featured in this egocentric video segment?",
+    "question_type": "animal_identity",
+    "regex_question_type": "animal_identity",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "5": {
+    "id": 5,
+    "question_id": "5",
+    "domain": "animal",
+    "question": "What object is the cat interacting with in this video segment?",
+    "question_type": "interaction_object",
+    "regex_question_type": "interaction_object",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "6": {
+    "id": 6,
+    "question_id": "6",
+    "domain": "animal",
+    "question": "When does the cat first interact with the plant in this video clip?",
+    "question_type": "temporal_first_interaction",
+    "regex_question_type": "temporal_first_interaction",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "7": {
+    "id": 7,
+    "question_id": "7",
+    "domain": "animal",
+    "question": "When does the cat first interact with the other animal in this video clip?",
+    "question_type": "temporal_first_interaction",
+    "regex_question_type": "temporal_first_interaction",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "8": {
+    "id": 8,
+    "question_id": "8",
+    "domain": "animal",
+    "question": "What object is the cat interacting with in this video segment?",
+    "question_type": "interaction_object",
+    "regex_question_type": "interaction_object",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "9": {
+    "id": 9,
+    "question_id": "9",
+    "domain": "animal",
+    "question": "What object is the cat interacting with in this video segment?",
+    "question_type": "interaction_object",
+    "regex_question_type": "interaction_object",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "10": {
+    "id": 10,
+    "question_id": "10",
+    "domain": "animal",
+    "question": "When does the cat first interact with the cat in this video clip?",
+    "question_type": "temporal_first_interaction",
+    "regex_question_type": "temporal_first_interaction",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "11": {
+    "id": 11,
+    "question_id": "11",
+    "domain": "animal",
+    "question": "What object is the cat interacting with in this video segment?",
+    "question_type": "interaction_object",
+    "regex_question_type": "interaction_object",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "12": {
+    "id": 12,
+    "question_id": "12",
+    "domain": "animal",
+    "question": "What object is the cat interacting with in this video segment?",
+    "question_type": "interaction_object",
+    "regex_question_type": "interaction_object",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "13": {
+    "id": 13,
+    "question_id": "13",
+    "domain": "animal",
+    "question": "What object is the cat interacting with in this video segment?",
+    "question_type": "interaction_object",
+    "regex_question_type": "interaction_object",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "14": {
+    "id": 14,
+    "question_id": "14",
+    "domain": "animal",
+    "question": "What object is the cat interacting with in this video segment?",
+    "question_type": "interaction_object",
+    "regex_question_type": "interaction_object",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "15": {
+    "id": 15,
+    "question_id": "15",
+    "domain": "animal",
+    "question": "What object is the cat interacting with in this video segment?",
+    "question_type": "interaction_object",
+    "regex_question_type": "interaction_object",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "16": {
+    "id": 16,
+    "question_id": "16",
+    "domain": "animal",
+    "question": "When does the cat first interact with the cat in this video clip?",
+    "question_type": "temporal_first_interaction",
+    "regex_question_type": "temporal_first_interaction",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "17": {
+    "id": 17,
+    "question_id": "17",
+    "domain": "animal",
+    "question": "What object is the cat interacting with in this video segment?",
+    "question_type": "interaction_object",
+    "regex_question_type": "interaction_object",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "18": {
+    "id": 18,
+    "question_id": "18",
+    "domain": "animal",
+    "question": "When does the cat first interact with the cat in this video clip?",
+    "question_type": "temporal_first_interaction",
+    "regex_question_type": "temporal_first_interaction",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "19": {
+    "id": 19,
+    "question_id": "19",
+    "domain": "animal",
+    "question": "When does the cat first interact with the cat in this video clip?",
+    "question_type": "temporal_first_interaction",
+    "regex_question_type": "temporal_first_interaction",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "20": {
+    "id": 20,
+    "question_id": "20",
+    "domain": "animal",
+    "question": "What type of animal is featured in this egocentric video segment?",
+    "question_type": "animal_identity",
+    "regex_question_type": "animal_identity",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "21": {
+    "id": 21,
+    "question_id": "21",
+    "domain": "industry",
+    "question": "How many distinct types of objects (e.g. tools, components, buttons as a single category) were visible in the video segment from 0.00s to 10.00s?",
+    "question_type": "counting",
+    "regex_question_type": "counting",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "22": {
+    "id": 22,
+    "question_id": "22",
+    "domain": "industry",
+    "question": "Approximately in which region of the view was the socket located when the operator's right hand was in contact with it around timestamp 4.83s (within segment 0.00s-10.00s)?",
+    "question_type": "spatial_region",
+    "regex_question_type": "spatial_region",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "23": {
+    "id": 23,
+    "question_id": "23",
+    "domain": "industry",
+    "question": "Based on the activity observed up to 30.00s, what is the predicted next type of interaction for the operator?",
+    "question_type": "next_interaction_prediction",
+    "regex_question_type": "next_interaction_prediction",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "24": {
+    "id": 24,
+    "question_id": "24",
+    "domain": "industry",
+    "question": "Based on the activity observed up to 30.00s, what is the predicted next type of interaction for the operator's left hand?",
+    "question_type": "next_interaction_prediction",
+    "regex_question_type": "next_interaction_prediction",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "25": {
+    "id": 25,
+    "question_id": "25",
+    "domain": "industry",
+    "question": "How many distinct types of objects (e.g. tools, components, buttons as a single category) were visible in the video segment from 0.00s to 10.00s?",
+    "question_type": "counting",
+    "regex_question_type": "counting",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "26": {
+    "id": 26,
+    "question_id": "26",
+    "domain": "industry",
+    "question": "How many distinct types of objects (e.g. tools, components, buttons as a single category) were visible in the video segment from 0.00s to 10.00s?",
+    "question_type": "counting",
+    "regex_question_type": "counting",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "27": {
+    "id": 27,
+    "question_id": "27",
+    "domain": "industry",
+    "question": "At what approximate timestamp did the operator's right hand first perform 'contact' with the screwdriver within the video segment from 0.00s to 15.00s?",
+    "question_type": "timestamp_localization",
+    "regex_question_type": "timestamp_localization",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "28": {
+    "id": 28,
+    "question_id": "28",
+    "domain": "industry",
+    "question": "How many distinct types of objects (e.g. tools, components, buttons as a single category) were visible in the video segment from 0.00s to 10.00s?",
+    "question_type": "counting",
+    "regex_question_type": "counting",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "29": {
+    "id": 29,
+    "question_id": "29",
+    "domain": "industry",
+    "question": "Based on the activity observed up to 30.00s, what is the predicted next type of interaction for the operator's left hand?",
+    "question_type": "next_interaction_prediction",
+    "regex_question_type": "next_interaction_prediction",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "30": {
+    "id": 30,
+    "question_id": "30",
+    "domain": "industry",
+    "question": "Approximately in which region of the view was the button located when the operator's right hand was in contact with it around timestamp 1.20s (within segment 0.00s-10.00s)?",
+    "question_type": "spatial_region",
+    "regex_question_type": "spatial_region",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "31": {
+    "id": 31,
+    "question_id": "31",
+    "domain": "industry",
+    "question": "Based on the activity observed up to 30.00s, what is the predicted next type of interaction for the operator?",
+    "question_type": "next_interaction_prediction",
+    "regex_question_type": "next_interaction_prediction",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "32": {
+    "id": 32,
+    "question_id": "32",
+    "domain": "industry",
+    "question": "Approximately in which region of the view was the screwdriver located when the operator's left hand was in contact with it around timestamp 3.60s (within segment 0.00s-10.00s)?",
+    "question_type": "spatial_region",
+    "regex_question_type": "spatial_region",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "33": {
+    "id": 33,
+    "question_id": "33",
+    "domain": "industry",
+    "question": "How many distinct types of objects (e.g. tools, components, buttons as a single category) were visible in the video segment from 0.00s to 10.00s?",
+    "question_type": "counting",
+    "regex_question_type": "counting",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "34": {
+    "id": 34,
+    "question_id": "34",
+    "domain": "industry",
+    "question": "How many distinct types of objects (e.g. tools, components, buttons as a single category) were visible in the video segment from 0.00s to 10.00s?",
+    "question_type": "counting",
+    "regex_question_type": "counting",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "35": {
+    "id": 35,
+    "question_id": "35",
+    "domain": "industry",
+    "question": "Based on the activity observed up to 30.00s, what is the predicted next type of interaction for the operator's left hand?",
+    "question_type": "next_interaction_prediction",
+    "regex_question_type": "next_interaction_prediction",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "36": {
+    "id": 36,
+    "question_id": "36",
+    "domain": "industry",
+    "question": "At what approximate timestamp did the operator's right hand first perform 'contact' with the socket within the video segment from 0.00s to 15.00s?",
+    "question_type": "timestamp_localization",
+    "regex_question_type": "timestamp_localization",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "37": {
+    "id": 37,
+    "question_id": "37",
+    "domain": "industry",
+    "question": "How many distinct types of objects (e.g. tools, components, buttons as a single category) were visible in the video segment from 0.00s to 10.00s?",
+    "question_type": "counting",
+    "regex_question_type": "counting",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "38": {
+    "id": 38,
+    "question_id": "38",
+    "domain": "industry",
+    "question": "Which of the following objects (using refined categories like 'button' for all buttons) was NOT visible in the video segment from 0.00s to 10.00s?",
+    "question_type": "not_visible",
+    "regex_question_type": "not_visible",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "39": {
+    "id": 39,
+    "question_id": "39",
+    "domain": "industry",
+    "question": "Which of the following objects (using refined categories like 'button' for all buttons) was NOT visible in the video segment from 0.00s to 10.00s?",
+    "question_type": "not_visible",
+    "regex_question_type": "not_visible",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "40": {
+    "id": 40,
+    "question_id": "40",
+    "domain": "industry",
+    "question": "Based on the activity observed up to 30.00s, what is the predicted next type of interaction for the operator?",
+    "question_type": "next_interaction_prediction",
+    "regex_question_type": "next_interaction_prediction",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "41": {
+    "id": 41,
+    "question_id": "41",
+    "domain": "xsports",
+    "question": "Based on the video segment, what is the next direction of movement?",
+    "question_type": "movement_direction",
+    "regex_question_type": "movement_direction",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "42": {
+    "id": 42,
+    "question_id": "42",
+    "domain": "xsports",
+    "question": "What extreme sport is being performed in the video segment?",
+    "question_type": "sport_identity",
+    "regex_question_type": "generic",
+    "source": "model",
+    "model_output": {
+      "question_type": "sport_identity",
+      "confidence": 0.0,
+      "matched_clues": []
+    },
+    "raw_output": "{\n  \"question_type\": \"sport_identity\",\n  \"confidence\": 0.0,\n  \"matched_clues\": []\n}"
+  },
+  "43": {
+    "id": 43,
+    "question_id": "43",
+    "domain": "xsports",
+    "question": "What action is being performed in the video segment from 0s to 2s?",
+    "question_type": "sports_action",
+    "regex_question_type": "sports_action",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "44": {
+    "id": 44,
+    "question_id": "44",
+    "domain": "xsports",
+    "question": "What action is being performed in the video segment from 3s to 6s?",
+    "question_type": "sports_action",
+    "regex_question_type": "sports_action",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "45": {
+    "id": 45,
+    "question_id": "45",
+    "domain": "xsports",
+    "question": "Based on the video segment, what is the next direction of movement?",
+    "question_type": "movement_direction",
+    "regex_question_type": "movement_direction",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "46": {
+    "id": 46,
+    "question_id": "46",
+    "domain": "xsports",
+    "question": "What action is being performed in the video segment from 3s to 5s?",
+    "question_type": "sports_action",
+    "regex_question_type": "sports_action",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "47": {
+    "id": 47,
+    "question_id": "47",
+    "domain": "xsports",
+    "question": "At what approximate time does the 'jump' action begin in this video segment?",
+    "question_type": "timestamp_localization",
+    "regex_question_type": "generic",
+    "source": "model",
+    "model_output": {
+      "question_type": "timestamp_localization",
+      "confidence": 0.0,
+      "matched_clues": []
+    },
+    "raw_output": "{\n  \"question_type\": \"timestamp_localization\",\n  \"confidence\": 0.0,\n  \"matched_clues\": []\n}"
+  },
+  "48": {
+    "id": 48,
+    "question_id": "48",
+    "domain": "xsports",
+    "question": "What action is being performed in the video segment from 1s to 3s?",
+    "question_type": "sports_action",
+    "regex_question_type": "sports_action",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "49": {
+    "id": 49,
+    "question_id": "49",
+    "domain": "xsports",
+    "question": "What sequence of actions is performed in the time segment from 0s to 41s?",
+    "question_type": "temporal_first_interaction",
+    "regex_question_type": "generic",
+    "source": "model",
+    "model_output": {
+      "question_type": "temporal_first_interaction",
+      "confidence": 0.0,
+      "matched_clues": []
+    },
+    "raw_output": "{\n  \"question_type\": \"temporal_first_interaction\",\n  \"confidence\": 0.0,\n  \"matched_clues\": []\n}"
+  },
+  "50": {
+    "id": 50,
+    "question_id": "50",
+    "domain": "xsports",
+    "question": "What extreme sport is being performed in the video segment?",
+    "question_type": "sport_identity",
+    "regex_question_type": "generic",
+    "source": "model",
+    "model_output": {
+      "question_type": "sport_identity",
+      "confidence": 0.0,
+      "matched_clues": []
+    },
+    "raw_output": "{\n  \"question_type\": \"sport_identity\",\n  \"confidence\": 0.0,\n  \"matched_clues\": []\n}"
+  },
+  "51": {
+    "id": 51,
+    "question_id": "51",
+    "domain": "xsports",
+    "question": "What sequence of actions is performed in the time segment from 0s to 20s?",
+    "question_type": "temporal_first_interaction",
+    "regex_question_type": "generic",
+    "source": "model",
+    "model_output": {
+      "question_type": "temporal_first_interaction",
+      "confidence": 0.0,
+      "matched_clues": []
+    },
+    "raw_output": "{\n  \"question_type\": \"temporal_first_interaction\",\n  \"confidence\": 0.0,\n  \"matched_clues\": []\n}"
+  },
+  "52": {
+    "id": 52,
+    "question_id": "52",
+    "domain": "xsports",
+    "question": "What action is being performed in the video segment from 2s to 6s?",
+    "question_type": "sports_action",
+    "regex_question_type": "sports_action",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "53": {
+    "id": 53,
+    "question_id": "53",
+    "domain": "xsports",
+    "question": "At what approximate time does the 'curveleft' action begin in this video segment?",
+    "question_type": "timestamp_localization",
+    "regex_question_type": "generic",
+    "source": "model",
+    "model_output": {
+      "question_type": "timestamp_localization",
+      "confidence": 0.0,
+      "matched_clues": []
+    },
+    "raw_output": "{\n  \"question_type\": \"timestamp_localization\",\n  \"confidence\": 0.0,\n  \"matched_clues\": []\n}"
+  },
+  "54": {
+    "id": 54,
+    "question_id": "54",
+    "domain": "xsports",
+    "question": "At what approximate time does the 'climb' action begin in this video segment?",
+    "question_type": "timestamp_localization",
+    "regex_question_type": "generic",
+    "source": "model",
+    "model_output": {
+      "question_type": "timestamp_localization",
+      "confidence": 0.0,
+      "matched_clues": []
+    },
+    "raw_output": "{\n  \"question_type\": \"timestamp_localization\",\n  \"confidence\": 0.0,\n  \"matched_clues\": []\n}"
+  },
+  "55": {
+    "id": 55,
+    "question_id": "55",
+    "domain": "xsports",
+    "question": "What sequence of actions is performed in the time segment from 3s to 12s?",
+    "question_type": "next_interaction_prediction",
+    "regex_question_type": "generic",
+    "source": "model",
+    "model_output": {
+      "question_type": "next_interaction_prediction",
+      "confidence": 0.0,
+      "matched_clues": []
+    },
+    "raw_output": "{\n  \"question_type\": \"next_interaction_prediction\",\n  \"confidence\": 0.0,\n  \"matched_clues\": []\n}"
+  },
+  "56": {
+    "id": 56,
+    "question_id": "56",
+    "domain": "xsports",
+    "question": "What sequence of actions is performed in the time segment from 0s to 9s?",
+    "question_type": "temporal_first_interaction",
+    "regex_question_type": "generic",
+    "source": "model",
+    "model_output": {
+      "question_type": "temporal_first_interaction",
+      "confidence": 0.0,
+      "matched_clues": []
+    },
+    "raw_output": "{\n  \"question_type\": \"temporal_first_interaction\",\n  \"confidence\": 0.0,\n  \"matched_clues\": []\n}"
+  },
+  "57": {
+    "id": 57,
+    "question_id": "57",
+    "domain": "xsports",
+    "question": "At what approximate time does the 'walk' action begin in this video segment?",
+    "question_type": "timestamp_localization",
+    "regex_question_type": "generic",
+    "source": "model",
+    "model_output": {
+      "question_type": "timestamp_localization",
+      "confidence": 0.0,
+      "matched_clues": []
+    },
+    "raw_output": "{\n  \"question_type\": \"timestamp_localization\",\n  \"confidence\": 0.0,\n  \"matched_clues\": []\n}"
+  },
+  "58": {
+    "id": 58,
+    "question_id": "58",
+    "domain": "xsports",
+    "question": "Based on the video segment, what is the next direction of movement?",
+    "question_type": "movement_direction",
+    "regex_question_type": "movement_direction",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "59": {
+    "id": 59,
+    "question_id": "59",
+    "domain": "xsports",
+    "question": "At what approximate time does the 'flip' action begin in this video segment?",
+    "question_type": "timestamp_localization",
+    "regex_question_type": "generic",
+    "source": "model",
+    "model_output": {
+      "question_type": "timestamp_localization",
+      "confidence": 0.0,
+      "matched_clues": []
+    },
+    "raw_output": "{\n  \"question_type\": \"timestamp_localization\",\n  \"confidence\": 0.0,\n  \"matched_clues\": []\n}"
+  },
+  "60": {
+    "id": 60,
+    "question_id": "60",
+    "domain": "xsports",
+    "question": "At what approximate time does the 'jump' action begin in this video segment?",
+    "question_type": "timestamp_localization",
+    "regex_question_type": "generic",
+    "source": "model",
+    "model_output": {
+      "question_type": "timestamp_localization",
+      "confidence": 0.0,
+      "matched_clues": []
+    },
+    "raw_output": "{\n  \"question_type\": \"timestamp_localization\",\n  \"confidence\": 0.0,\n  \"matched_clues\": []\n}"
+  },
+  "61": {
+    "id": 61,
+    "question_id": "61",
+    "domain": "surgery",
+    "question": "Which surgical instrument is NOT visible in the video segment from 0.00s to 60.00s?",
+    "question_type": "not_visible",
+    "regex_question_type": "not_visible",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "62": {
+    "id": 62,
+    "question_id": "62",
+    "domain": "surgery",
+    "question": "Following the conclusion of the 'gallbladder dissection' phase shown in the clip, what is the predicted key action that will begin the next phase?",
+    "question_type": "next_interaction_prediction",
+    "regex_question_type": "next_interaction_prediction",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "63": {
+    "id": 63,
+    "question_id": "63",
+    "domain": "surgery",
+    "question": "Based on the surgical activity shown in this clip, which surgical phase immediately follows the 'clipping and cutting' phase?",
+    "question_type": "next_interaction_prediction",
+    "regex_question_type": "generic",
+    "source": "model",
+    "model_output": {
+      "question_type": "next_interaction_prediction",
+      "confidence": 0.0,
+      "matched_clues": []
+    },
+    "raw_output": "{\n  \"question_type\": \"next_interaction_prediction\",\n  \"confidence\": 0.0,\n  \"matched_clues\": []\n}"
+  },
+  "64": {
+    "id": 64,
+    "question_id": "64",
+    "domain": "surgery",
+    "question": "Approximately in which region of the view was the 'grasper' (operated by assistant surgeon right hand) located around timestamp 0.00s?",
+    "question_type": "spatial_region",
+    "regex_question_type": "spatial_region",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "65": {
+    "id": 65,
+    "question_id": "65",
+    "domain": "surgery",
+    "question": "Approximately in which region of the view was the 'hook' (operated by main surgeon right hand) located around timestamp 9.89s?",
+    "question_type": "spatial_region",
+    "regex_question_type": "spatial_region",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "66": {
+    "id": 66,
+    "question_id": "66",
+    "domain": "surgery",
+    "question": "Following the conclusion of the 'preparation' phase shown in the clip, what is the predicted key action that will begin the next phase?",
+    "question_type": "next_interaction_prediction",
+    "regex_question_type": "next_interaction_prediction",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "67": {
+    "id": 67,
+    "question_id": "67",
+    "domain": "surgery",
+    "question": "Based on the surgical activity shown in this clip, which surgical phase immediately follows the 'preparation' phase?",
+    "question_type": "next_interaction_prediction",
+    "regex_question_type": "generic",
+    "source": "model",
+    "model_output": {
+      "question_type": "next_interaction_prediction",
+      "confidence": 0.0,
+      "matched_clues": []
+    },
+    "raw_output": "{\n  \"question_type\": \"next_interaction_prediction\",\n  \"confidence\": 0.0,\n  \"matched_clues\": []\n}"
+  },
+  "68": {
+    "id": 68,
+    "question_id": "68",
+    "domain": "surgery",
+    "question": "Following the conclusion of the 'clipping and cutting' phase shown in the clip, what is the predicted key action that will begin the next phase?",
+    "question_type": "next_interaction_prediction",
+    "regex_question_type": "next_interaction_prediction",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "69": {
+    "id": 69,
+    "question_id": "69",
+    "domain": "surgery",
+    "question": "Which surgical instrument is NOT visible in the video segment from 0.00s to 60.00s?",
+    "question_type": "not_visible",
+    "regex_question_type": "not_visible",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "70": {
+    "id": 70,
+    "question_id": "70",
+    "domain": "surgery",
+    "question": "How many distinct types of surgical instruments were fully or partially visible in the video segment from 0.00s to 10.00s?",
+    "question_type": "counting",
+    "regex_question_type": "counting",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "71": {
+    "id": 71,
+    "question_id": "71",
+    "domain": "surgery",
+    "question": "Which of the following objects was NOT visible in the video segment from 0.0s to 44s?",
+    "question_type": "not_visible",
+    "regex_question_type": "not_visible",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "72": {
+    "id": 72,
+    "question_id": "72",
+    "domain": "surgery",
+    "question": "Which tool was the operator's left hand predominantly interacting with in the video segment from 0s to 8s?",
+    "question_type": "hand_tool_interaction",
+    "regex_question_type": "hand_tool_interaction",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "73": {
+    "id": 73,
+    "question_id": "73",
+    "domain": "surgery",
+    "question": "Which of the following objects was NOT visible in the video segment from 0.0s to 112s?",
+    "question_type": "not_visible",
+    "regex_question_type": "not_visible",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "74": {
+    "id": 74,
+    "question_id": "74",
+    "domain": "surgery",
+    "question": "How many distinct types of objects (e.g., tools, instruments) were visible in the video segment from 0.0s to 12s?",
+    "question_type": "counting",
+    "regex_question_type": "counting",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "75": {
+    "id": 75,
+    "question_id": "75",
+    "domain": "surgery",
+    "question": "Which tool was the operator's right hand predominantly interacting with in the video segment from 0s to 22s?",
+    "question_type": "hand_tool_interaction",
+    "regex_question_type": "hand_tool_interaction",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "76": {
+    "id": 76,
+    "question_id": "76",
+    "domain": "surgery",
+    "question": "Approximately in which region of the view was the 'Suction Cannula' located when the operator's left hand was interacting with it (around timestamp 16s) in the segment from 0s to 26s?",
+    "question_type": "spatial_region",
+    "regex_question_type": "spatial_region",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "77": {
+    "id": 77,
+    "question_id": "77",
+    "domain": "surgery",
+    "question": "Approximately in which region of the view was the 'Scissors' located when the operator's right hand was interacting with it (around timestamp 6s) in the segment from 0s to 24s?",
+    "question_type": "spatial_region",
+    "regex_question_type": "spatial_region",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "78": {
+    "id": 78,
+    "question_id": "78",
+    "domain": "surgery",
+    "question": "How many distinct types of objects (e.g., tools, instruments) were visible in the video segment from 0.0s to 16s?",
+    "question_type": "counting",
+    "regex_question_type": "counting",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "79": {
+    "id": 79,
+    "question_id": "79",
+    "domain": "surgery",
+    "question": "Which tool was the operator's left hand predominantly interacting with in the video segment from 0s to 16s?",
+    "question_type": "hand_tool_interaction",
+    "regex_question_type": "hand_tool_interaction",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  },
+  "80": {
+    "id": 80,
+    "question_id": "80",
+    "domain": "surgery",
+    "question": "Which tool was the operator's right hand predominantly interacting with in the video segment from 0s to 14s?",
+    "question_type": "hand_tool_interaction",
+    "regex_question_type": "hand_tool_interaction",
+    "source": "regex",
+    "model_output": {},
+    "raw_output": ""
+  }
+}
